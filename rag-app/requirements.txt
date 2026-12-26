@@ -1,0 +1,7 @@
+fastapi==0.168.5
+llama_cpp_python==0.3.38
+numpy==2.5.5
+onnxruntime==1.32.0
+qdrant-client==1.21.0
+tokenizers==1.0.1
+uvicorn==0.58.0

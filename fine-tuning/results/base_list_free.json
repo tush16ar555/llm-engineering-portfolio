@@ -1,0 +1,16 @@
+{
+  "name": "base_list_free",
+  "prompt": "list",
+  "constrained": false,
+  "four_bit": false,
+  "weights_mb": 495.155712,
+  "messages_per_second": 8.325361139643345,
+  "n": 3080,
+  "accuracy": 0.021753246753246754,
+  "accuracy_ci95": [
+    0.016558441558441557,
+    0.026948051948051947
+  ],
+  "macro_f1": 0.030612773794279853,
+  "valid_label_rate": 0.04935064935064935
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEBI circular assistant</title>
+<style>
+:root { color-scheme: light dark; --line: light-dark(#d5d9de, #3a4048); --muted: light-dark(#5a636e, #a2abb6);
+  --accent: light-dark(#0b5a4a, #6fd0b8); --panel: light-dark(#f6f7f8, #1d2126); }
+body { font: 16px/1.55 system-ui, sans-serif; max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem;
+  background: light-dark(#fff, #14171a); color: light-dark(#1b1f24, #e8ebee); }
+h1 { font-size: 1.4rem; margin: 0; }
+p.sub { color: var(--muted); margin: .25rem 0 1.5rem; }
+form { display: grid; grid-template-columns: 1fr auto; gap: .5rem; }
+label { font-size: .85rem; color: var(--muted); }
+input, select, button { font: inherit; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: 6px;
+  background: transparent; color: inherit; min-width: 0; }
+form > label { grid-column: 1 / -1; }
+form > select { grid-column: 1 / -1; }
+button { background: var(--accent); color: light-dark(#fff, #0d1513); border: 0; cursor: pointer; }
+button:disabled { opacity: .6; cursor: default; }
+#answer { margin: 1.5rem 0 .5rem; white-space: pre-wrap; min-height: 1.5rem; }
+#check { font-size: .9rem; color: var(--muted); }
+article { border: 1px solid var(--line); border-radius: 6px; padding: .75rem .9rem; margin-top: .75rem; background: var(--panel); }
+article.cited { border-color: var(--accent); }
+article h2 { font-size: .95rem; margin: 0; }
+article a { color: var(--accent); }
+article details p { white-space: pre-wrap; font-size: .9rem; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<h1>SEBI circular assistant</h1>
+<p class="sub">Answers come only from the indexed master circulars. Check the linked page before relying on one.</p>
+<form id="form">
+  <label for="question">Question</label>
+  <input id="question" required minlength="3" maxlength="500" placeholder="How soon must redemption money be paid?">
+  <button id="go">Ask</button>
+  <label for="doc">Search in</label>
+  <select id="doc"><option value="">All circulars</option></select>
+</form>
+<div id="answer" aria-live="polite"></div>
+<div id="check"></div>
+<div id="passages"></div>
+<script>
+const $ = id => document.getElementById(id);
+fetch("documents").then(r => r.json()).then(docs => docs.forEach(d => $("doc").add(new Option(`${d.title} (${d.date})`, d.id))));
+
+function showPassages(passages) {
+  $("passages").replaceChildren(...passages.map(p => {
+    const card = document.createElement("article"), title = document.createElement("h2"), link = document.createElement("a");
+    card.id = `p${p.ref}`;
+    title.textContent = `[${p.ref}] ${p.title}`;
+    link.href = p.url; link.target = "_blank"; link.rel = "noopener"; link.textContent = `Open page ${p.page_start}`;
+    const more = document.createElement("details"), summary = document.createElement("summary"), text = document.createElement("p");
+    summary.textContent = p.section || "Passage text"; text.textContent = p.text;
+    more.append(summary, text); card.append(title, link, more);
+    return card;
+  }));
+}
+
+function showCheck(c) {
+  c.citations.forEach(n => $(`p${n}`)?.classList.add("cited"));
+  if (!c.found) return $("check").textContent = "No answer found in the indexed circulars.";
+  const notes = [];
+  if (!c.citations.length) notes.push("The answer cites no passage.");
+  if (c.invalid_citations.length) notes.push("The answer cites a passage that was not supplied.");
+  if (c.unsupported_numbers.length) notes.push(`Figures not found in the cited passages: ${c.unsupported_numbers.join(", ")}.`);
+  $("check").textContent = notes.length ? "Check this answer. " + notes.join(" ") : "Every figure appears in the cited passages.";
+}
+
+$("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  $("go").disabled = true; $("check").textContent = ""; $("passages").replaceChildren(); $("answer").textContent = "Searching…";
+  try {
+    const res = await fetch("ask/stream", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question: $("question").value, doc: $("doc").value || null }) });
+    if (!res.ok) throw new Error(`request failed (${res.status})`);
+    const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+    let buffer = "", started = false;
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += value;
+      const lines = buffer.split("\n"); buffer = lines.pop();
+      for (const line of lines) {
+        const m = JSON.parse(line);
+        if (m.passages) { showPassages(m.passages); $("answer").textContent = "Reading the passages…"; }
+        if (m.text) { $("answer").textContent = (started ? $("answer").textContent : "") + m.text; started = true; }
+        if (m.check) showCheck(m.check);
+      }
+    }
+  } catch (err) { $("answer").textContent = `Could not answer: ${err.message}`; }
+  $("go").disabled = false;
+});
+</script>
+</body>
+</html>

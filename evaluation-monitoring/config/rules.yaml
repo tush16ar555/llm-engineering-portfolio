@@ -1,0 +1,15 @@
+# Rules are checked every 5 requests and must fail twice in a row to open an alert.
+# Thresholds were set on simulation seeds 1000 and up; reported results use seeds 0 to 199.
+monitor: {every: 5, confirm: 2}
+rules:
+  # sudden faults: last 30 requests
+  - {name: high_latency,       signal: latency_s,         kind: ratio, direction: up,   ratio: 1.4, severity: warning}
+  - {name: unusually_fast,     signal: latency_s,         kind: ratio, direction: down, ratio: 1.6, severity: warning}   # often a different model or cached replies
+  - {name: error_rate,         signal: error,             direction: up,   z: 3.0, min_change: 0.05, severity: critical}
+  - {name: long_answers,       signal: output_tokens,     direction: up,   z: 5.0, min_change: 10,   severity: warning}
+  - {name: retrieval_mismatch, signal: retrieval_overlap, direction: down, z: 4.5, min_change: 0.05, severity: critical}
+  - {name: topic_drift,        signal: top_score,         direction: down, z: 4.5, min_change: 0.03, severity: warning}
+  # smaller changes in quality: last 100 requests, of which about half are judged
+  - {name: retrieval_drift,    signal: retrieval_overlap, direction: down, z: 4.0, min_change: 0.03, window: 100, min_count: 60, severity: warning}
+  - {name: groundedness_drop,  signal: groundedness,      direction: down, z: 3.0, min_change: 0.10, window: 100, min_count: 30, severity: critical}
+  - {name: refusal_spike,      signal: refusal,           direction: up,   z: 4.0, min_change: 0.10, window: 100, min_count: 60, severity: warning}

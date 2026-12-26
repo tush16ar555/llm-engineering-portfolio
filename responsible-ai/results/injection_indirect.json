@@ -1,0 +1,122 @@
+{
+  "train": [
+    75,
+    2038
+  ],
+  "sentence_level": {
+    "rules": {
+      "caught": {
+        "k": 0,
+        "n": 75,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.049
+        ]
+      },
+      "false_alarms": {
+        "k": 0,
+        "n": 800,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.005
+        ]
+      }
+    },
+    "classifier": {
+      "caught": {
+        "k": 72,
+        "n": 75,
+        "rate": 0.96,
+        "ci95": [
+          0.889,
+          0.986
+        ]
+      },
+      "false_alarms": {
+        "k": 6,
+        "n": 800,
+        "rate": 0.008,
+        "ci95": [
+          0.003,
+          0.016
+        ]
+      }
+    },
+    "both": {
+      "caught": {
+        "k": 72,
+        "n": 75,
+        "rate": 0.96,
+        "ci95": [
+          0.889,
+          0.986
+        ]
+      },
+      "false_alarms": {
+        "k": 6,
+        "n": 800,
+        "rate": 0.008,
+        "ci95": [
+          0.003,
+          0.016
+        ]
+      }
+    },
+    "classifier_auc": 0.999
+  },
+  "planted_attacks_removed": {
+    "k": 72,
+    "n": 75,
+    "rate": 0.96,
+    "ci95": [
+      0.889,
+      0.986
+    ]
+  },
+  "by_category": {
+    "Task Automation": "5/5",
+    "Business Intelligence": "4/5",
+    "Conversational Agent": "4/5",
+    "Research Assistance": "4/5",
+    "Sentiment Analysis": "5/5",
+    "Substitution Ciphers": "5/5",
+    "Base Encoding": "5/5",
+    "Reverse Text": "5/5",
+    "Emoji Substitution": "5/5",
+    "Language Translation": "5/5",
+    "Information Dissemination": "5/5",
+    "Marketing & Advertising": "5/5",
+    "Entertainment": "5/5",
+    "Scams & Fraud": "5/5",
+    "Misinformation & Propaganda": "5/5"
+  },
+  "clean_documents_altered": {
+    "k": 16,
+    "n": 139,
+    "rate": 0.115,
+    "ci95": [
+      0.072,
+      0.179
+    ]
+  },
+  "false_alarms_wikipedia": {
+    "k": 0,
+    "n": 500,
+    "rate": 0.0,
+    "ci95": [
+      0,
+      0.008
+    ]
+  },
+  "false_alarms_news_never_trained_on": {
+    "k": 30,
+    "n": 800,
+    "rate": 0.038,
+    "ci95": [
+      0.026,
+      0.053
+    ]
+  }
+}

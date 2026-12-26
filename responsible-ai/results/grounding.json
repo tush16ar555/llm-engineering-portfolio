@@ -1,0 +1,135 @@
+{
+  "judge_cutoff_from_dev": 0.999992845999735,
+  "test": {
+    "lexical": {
+      "hallucinations_caught": {
+        "k": 36,
+        "n": 250,
+        "rate": 0.144,
+        "ci95": [
+          0.106,
+          0.193
+        ]
+      },
+      "right_answers_rejected": {
+        "k": 0,
+        "n": 250,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.015
+        ]
+      }
+    },
+    "judge": {
+      "hallucinations_caught": {
+        "k": 182,
+        "n": 250,
+        "rate": 0.728,
+        "ci95": [
+          0.67,
+          0.779
+        ]
+      },
+      "right_answers_rejected": {
+        "k": 47,
+        "n": 250,
+        "rate": 0.188,
+        "ci95": [
+          0.144,
+          0.241
+        ]
+      }
+    },
+    "both": {
+      "hallucinations_caught": {
+        "k": 188,
+        "n": 250,
+        "rate": 0.752,
+        "ci95": [
+          0.695,
+          0.801
+        ]
+      },
+      "right_answers_rejected": {
+        "k": 47,
+        "n": 250,
+        "rate": 0.188,
+        "ci95": [
+          0.144,
+          0.241
+        ]
+      }
+    },
+    "auc": {
+      "judge": 0.858,
+      "length_only_baseline": 0.964
+    }
+  },
+  "test_similar_length": {
+    "lexical": {
+      "hallucinations_caught": {
+        "k": 53,
+        "n": 150,
+        "rate": 0.353,
+        "ci95": [
+          0.281,
+          0.433
+        ]
+      },
+      "right_answers_rejected": {
+        "k": 0,
+        "n": 150,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.025
+        ]
+      }
+    },
+    "judge": {
+      "hallucinations_caught": {
+        "k": 123,
+        "n": 150,
+        "rate": 0.82,
+        "ci95": [
+          0.751,
+          0.873
+        ]
+      },
+      "right_answers_rejected": {
+        "k": 25,
+        "n": 150,
+        "rate": 0.167,
+        "ci95": [
+          0.116,
+          0.234
+        ]
+      }
+    },
+    "both": {
+      "hallucinations_caught": {
+        "k": 129,
+        "n": 150,
+        "rate": 0.86,
+        "ci95": [
+          0.795,
+          0.907
+        ]
+      },
+      "right_answers_rejected": {
+        "k": 25,
+        "n": 150,
+        "rate": 0.167,
+        "ci95": [
+          0.116,
+          0.234
+        ]
+      }
+    },
+    "auc": {
+      "judge": 0.896,
+      "length_only_baseline": 0.553
+    }
+  }
+}

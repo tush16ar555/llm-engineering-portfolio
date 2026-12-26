@@ -1,0 +1,9 @@
+numpy==2.5.5
+scikit-learn==1.10.0
+spacy==3.8.21
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4
+llama-cpp-python==0.3.38
+pytest==9.2.0
+en_core_web_lg @ https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl

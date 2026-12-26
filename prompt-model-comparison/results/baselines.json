@@ -1,0 +1,9 @@
+{
+  "banking": {
+    "logistic regression on all 9,926 pool messages": 0.9025974025974026,
+    "majority vote of the 10 retrieved examples": 0.7727272727272727,
+    "label of the closest retrieved example": 0.6948051948051948
+  },
+  "retrieval_hit_rate": 0.961038961038961,
+  "billing_always_correct_verdict": 0.4
+}

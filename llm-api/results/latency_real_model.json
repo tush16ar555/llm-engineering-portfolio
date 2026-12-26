@@ -1,0 +1,23 @@
+{
+ "model": "qwen3-1.7b-q4_K_M",
+ "simulated": false,
+ "n": 8,
+ "uncached": {
+  "median_ms": 6202.7,
+  "max_ms": 8490.5,
+  "median_plan_ms": 2588.2,
+  "median_backend_ms": 1.9,
+  "median_answer_ms": 3388.7,
+  "median_tokens": 659.5
+ },
+ "cached": {
+  "median_ms": 3.5,
+  "max_ms": 4.7
+ },
+ "streamed": {
+  "n": 4,
+  "median_ms_to_figures": 2348.8,
+  "median_ms_to_first_word": 2485.1,
+  "median_ms_to_end": 6100.1
+ }
+}

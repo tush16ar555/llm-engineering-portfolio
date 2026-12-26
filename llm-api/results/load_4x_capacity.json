@@ -1,0 +1,32 @@
+{
+ "offered_rps": 96.0,
+ "seconds": 15.0,
+ "sent": 1440,
+ "outcomes": {
+  "503 overloaded": 1039,
+  "200": 401
+ },
+ "providers": {
+  "simulated": 401
+ },
+ "completed_rps": 24.18,
+ "ok": {
+  "n": 401,
+  "p50_ms": 1996.4,
+  "p95_ms": 2006.7,
+  "max_ms": 2012.1
+ },
+ "ok_from_cache": null,
+ "ok_using_model": {
+  "n": 401,
+  "p50_ms": 1996.4,
+  "p95_ms": 2006.7,
+  "max_ms": 2012.1
+ },
+ "not_ok": {
+  "n": 1039,
+  "p50_ms": 4.8,
+  "p95_ms": 6.2,
+  "max_ms": 22.0
+ }
+}

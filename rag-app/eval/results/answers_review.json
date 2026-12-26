@@ -1,0 +1,11 @@
+{
+ "reviewer": "Claude (AI assistant), reading each answer against the source text; not checked by a person",
+ "automatic_pass": 30,
+ "passed_automatically_but_judged_wrong": {
+  "q39": "Opens with 'No', then describes the 3-day window in which it is allowed.",
+  "q44": "Leads with the 21-day online conciliation step instead of the registrar's own 21-day duty.",
+  "q54": "2.5% is right, but it says this can be charged in addition to a fixed fee, which the circular does not allow."
+ },
+ "reviewed_correct": "27/40",
+ "unanswerable_answered": {"u08": "Applied the investment adviser deposit table to research analysts."}
+}

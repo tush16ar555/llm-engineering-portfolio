@@ -1,0 +1,6 @@
+numpy
+scikit-learn>=1.10
+matplotlib
+PyYAML
+pytest
+anthropic>=1.0  # only needed for the Claude adapter

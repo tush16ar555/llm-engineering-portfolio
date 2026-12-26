@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "invoice-schedule-1-ok",
+  "qid": "invoice-schedule-1",
+  "question": "How many days do I have to pay an invoice?",
+  "doc_id": "invoice-schedule",
+  "answer": "You have 15 days from the invoice date to pay.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "invoice-schedule-1-bad",
+  "qid": "invoice-schedule-1",
+  "question": "How many days do I have to pay an invoice?",
+  "doc_id": "invoice-schedule",
+  "answer": "You have 45 days from the invoice date to pay.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "dev"
+ },
+ {
+  "id": "invoice-schedule-2-ok",
+  "qid": "invoice-schedule-2",
+  "question": "How long are old invoices kept in the billing portal?",
+  "doc_id": "invoice-schedule",
+  "answer": "Invoices stay available in the billing portal for seven years.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "invoice-schedule-2-bad",
+  "qid": "invoice-schedule-2",
+  "question": "How long are old invoices kept in the billing portal?",
+  "doc_id": "invoice-schedule",
+  "answer": "Invoices are deleted from the billing portal once they have been paid.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "late-fees-1-ok",
+  "qid": "late-fees-1",
+  "question": "What is the late payment fee?",
+  "doc_id": "late-fees",
+  "answer": "The late fee is 2% of the overdue balance.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "late-fees-1-bad",
+  "qid": "late-fees-1",
+  "question": "What is the late payment fee?",
+  "doc_id": "late-fees",
+  "answer": "The late fee is a flat 25 dollars per overdue invoice.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "test"
+ },
+ {
+  "id": "late-fees-2-ok",
+  "qid": "late-fees-2",
+  "question": "Does the late fee compound every month?",
+  "doc_id": "late-fees",
+  "answer": "No, the late fee is charged once per invoice and does not compound.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "late-fees-2-bad",
+  "qid": "late-fees-2",
+  "question": "Does the late fee compound every month?",
+  "doc_id": "late-fees",
+  "answer": "Yes, the late fee compounds every month until the balance is paid.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "test"
+ },
+ {
+  "id": "payment-methods-1-ok",
+  "qid": "payment-methods-1",
+  "question": "Is there a surcharge for paying by credit card?",
+  "doc_id": "payment-methods",
+  "answer": "Yes, card payments carry a 1.5% processing surcharge.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "payment-methods-1-bad",
+  "qid": "payment-methods-1",
+  "question": "Is there a surcharge for paying by credit card?",
+  "doc_id": "payment-methods",
+  "answer": "No, card payments are free of any surcharge.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "payment-methods-2-ok",
+  "qid": "payment-methods-2",
+  "question": "Can I pay by cheque?",
+  "doc_id": "payment-methods",
+  "answer": "No, cheques are not accepted. You can use a credit card, ACH or a wire transfer.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "payment-methods-2-bad",
+  "qid": "payment-methods-2",
+  "question": "Can I pay by cheque?",
+  "doc_id": "payment-methods",
+  "answer": "Yes, you can mail a cheque to the finance office.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "refunds-1-ok",
+  "qid": "refunds-1",
+  "question": "How soon after a charge must I request a refund?",
+  "doc_id": "refunds",
+  "answer": "Refund requests must be submitted within 30 days of the charge.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "refunds-1-bad",
+  "qid": "refunds-1",
+  "question": "How soon after a charge must I request a refund?",
+  "doc_id": "refunds",
+  "answer": "Refund requests must be submitted within 90 days of the charge.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "test"
+ },
+ {
+  "id": "refunds-2-ok",
+  "qid": "refunds-2",
+  "question": "Can I get the setup fee refunded?",
+  "doc_id": "refunds",
+  "answer": "No, setup fees are non-refundable.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "refunds-2-bad",
+  "qid": "refunds-2",
+  "question": "Can I get the setup fee refunded?",
+  "doc_id": "refunds",
+  "answer": "Yes, setup fees are refunded in full on request.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "test"
+ },
+ {
+  "id": "plan-tiers-1-ok",
+  "qid": "plan-tiers-1",
+  "question": "How many events are included in the Growth plan?",
+  "doc_id": "plan-tiers",
+  "answer": "The Growth plan includes 100,000 events per month.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "plan-tiers-1-bad",
+  "qid": "plan-tiers-1",
+  "question": "How many events are included in the Growth plan?",
+  "doc_id": "plan-tiers",
+  "answer": "The Growth plan includes 10,000 events per month.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "dev"
+ },
+ {
+  "id": "plan-tiers-2-ok",
+  "qid": "plan-tiers-2",
+  "question": "How much does the Starter plan cost?",
+  "doc_id": "plan-tiers",
+  "answer": "Starter costs 49 dollars per month.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "plan-tiers-2-bad",
+  "qid": "plan-tiers-2",
+  "question": "How much does the Starter plan cost?",
+  "doc_id": "plan-tiers",
+  "answer": "Starter costs 199 dollars per month.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "dev"
+ },
+ {
+  "id": "overage-1-ok",
+  "qid": "overage-1",
+  "question": "What is the overage rate on the Growth plan?",
+  "doc_id": "overage",
+  "answer": "On Growth, extra events are billed at 2 dollars per 1,000 events.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "overage-1-bad",
+  "qid": "overage-1",
+  "question": "What is the overage rate on the Growth plan?",
+  "doc_id": "overage",
+  "answer": "On Growth, extra events are billed at 4 dollars per 1,000 events.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "test"
+ },
+ {
+  "id": "overage-2-ok",
+  "qid": "overage-2",
+  "question": "When do you send usage alerts?",
+  "doc_id": "overage",
+  "answer": "Alerts are emailed when you reach 80% and 100% of your allowance.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "overage-2-bad",
+  "qid": "overage-2",
+  "question": "When do you send usage alerts?",
+  "doc_id": "overage",
+  "answer": "Alerts are sent by text message at 50% of your allowance, and your account manager calls you.",
+  "grounded": 0,
+  "kind": "unsupported_addition",
+  "split": "test"
+ },
+ {
+  "id": "cancellation-1-ok",
+  "qid": "cancellation-1",
+  "question": "How much notice is needed to cancel an annual plan?",
+  "doc_id": "cancellation",
+  "answer": "Annual plans need 60 days written notice before the renewal date.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "cancellation-1-bad",
+  "qid": "cancellation-1",
+  "question": "How much notice is needed to cancel an annual plan?",
+  "doc_id": "cancellation",
+  "answer": "Annual plans need 14 days written notice before the renewal date.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "dev"
+ },
+ {
+  "id": "cancellation-2-ok",
+  "qid": "cancellation-2",
+  "question": "How long is my data kept after I cancel?",
+  "doc_id": "cancellation",
+  "answer": "Your data is retained for 90 days after cancellation and is then deleted.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "cancellation-2-bad",
+  "qid": "cancellation-2",
+  "question": "How long is my data kept after I cancel?",
+  "doc_id": "cancellation",
+  "answer": "Your data is kept forever, so you can return at any point.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "annual-discount-1-ok",
+  "qid": "annual-discount-1",
+  "question": "What discount do I get for annual billing?",
+  "doc_id": "annual-discount",
+  "answer": "Annual billing gives a 12% discount compared with monthly billing.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "annual-discount-1-bad",
+  "qid": "annual-discount-1",
+  "question": "What discount do I get for annual billing?",
+  "doc_id": "annual-discount",
+  "answer": "Annual billing gives a 12% discount and two months of free premium support.",
+  "grounded": 0,
+  "kind": "unsupported_addition",
+  "split": "test"
+ },
+ {
+  "id": "annual-discount-2-ok",
+  "qid": "annual-discount-2",
+  "question": "When does a switch from monthly to annual billing take effect?",
+  "doc_id": "annual-discount",
+  "answer": "The switch takes effect at your next billing date.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "annual-discount-2-bad",
+  "qid": "annual-discount-2",
+  "question": "When does a switch from monthly to annual billing take effect?",
+  "doc_id": "annual-discount",
+  "answer": "The switch takes effect immediately, on the day you ask for it.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "test"
+ },
+ {
+  "id": "disputes-1-ok",
+  "qid": "disputes-1",
+  "question": "How long does an invoice dispute review take?",
+  "doc_id": "disputes",
+  "answer": "Dispute reviews are completed within 5 business days.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "disputes-1-bad",
+  "qid": "disputes-1",
+  "question": "How long does an invoice dispute review take?",
+  "doc_id": "disputes",
+  "answer": "Dispute reviews are completed within 20 business days.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "dev"
+ },
+ {
+  "id": "disputes-2-ok",
+  "qid": "disputes-2",
+  "question": "Do I have to pay the disputed amount during the review?",
+  "doc_id": "disputes",
+  "answer": "No, the disputed amount is put on hold while the team reviews it.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "disputes-2-bad",
+  "qid": "disputes-2",
+  "question": "Do I have to pay the disputed amount during the review?",
+  "doc_id": "disputes",
+  "answer": "Yes, you must pay the disputed amount in full before the review starts.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "tax-1-ok",
+  "qid": "tax-1",
+  "question": "What decides how much sales tax I pay?",
+  "doc_id": "tax",
+  "answer": "Sales tax is calculated from your billing address.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "tax-1-bad",
+  "qid": "tax-1",
+  "question": "What decides how much sales tax I pay?",
+  "doc_id": "tax",
+  "answer": "Sales tax is calculated from the location of your head office.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "test"
+ },
+ {
+  "id": "tax-2-ok",
+  "qid": "tax-2",
+  "question": "Will an exemption certificate be applied to past invoices?",
+  "doc_id": "tax",
+  "answer": "No, certificates are not applied to invoices that were already issued.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "tax-2-bad",
+  "qid": "tax-2",
+  "question": "Will an exemption certificate be applied to past invoices?",
+  "doc_id": "tax",
+  "answer": "Yes, tax on past invoices is refunded once the certificate is verified.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "test"
+ },
+ {
+  "id": "credits-1-ok",
+  "qid": "credits-1",
+  "question": "When do account credits expire?",
+  "doc_id": "credits",
+  "answer": "Account credits expire 12 months after they are issued.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "credits-1-bad",
+  "qid": "credits-1",
+  "question": "When do account credits expire?",
+  "doc_id": "credits",
+  "answer": "Account credits expire 6 months after they are issued.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "dev"
+ },
+ {
+  "id": "credits-2-ok",
+  "qid": "credits-2",
+  "question": "Can I transfer credits to another account?",
+  "doc_id": "credits",
+  "answer": "No, credits cannot be moved to another account.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "credits-2-bad",
+  "qid": "credits-2",
+  "question": "Can I transfer credits to another account?",
+  "doc_id": "credits",
+  "answer": "Yes, credits can be moved to another account that you own.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "failed-payments-1-ok",
+  "qid": "failed-payments-1",
+  "question": "How many times do you retry a failed card payment?",
+  "doc_id": "failed-payments",
+  "answer": "A failed card payment is retried three times over 9 days.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "failed-payments-1-bad",
+  "qid": "failed-payments-1",
+  "question": "How many times do you retry a failed card payment?",
+  "doc_id": "failed-payments",
+  "answer": "A failed card payment is retried 9 times over three days.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "test"
+ },
+ {
+  "id": "failed-payments-2-ok",
+  "qid": "failed-payments-2",
+  "question": "How quickly is access restored after I pay?",
+  "doc_id": "failed-payments",
+  "answer": "Access returns within one hour of a successful payment.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "failed-payments-2-bad",
+  "qid": "failed-payments-2",
+  "question": "How quickly is access restored after I pay?",
+  "doc_id": "failed-payments",
+  "answer": "Access returns within one hour, and you get a goodwill credit for the interruption.",
+  "grounded": 0,
+  "kind": "unsupported_addition",
+  "split": "test"
+ },
+ {
+  "id": "roles-1-ok",
+  "qid": "roles-1",
+  "question": "Which role can cancel a subscription?",
+  "doc_id": "roles",
+  "answer": "Only Owners can cancel a subscription.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "roles-1-bad",
+  "qid": "roles-1",
+  "question": "Which role can cancel a subscription?",
+  "doc_id": "roles",
+  "answer": "Editors can cancel a subscription.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "dev"
+ },
+ {
+  "id": "roles-2-ok",
+  "qid": "roles-2",
+  "question": "What is the maximum number of Owners on an account?",
+  "doc_id": "roles",
+  "answer": "An account can have up to four Owners.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "roles-2-bad",
+  "qid": "roles-2",
+  "question": "What is the maximum number of Owners on an account?",
+  "doc_id": "roles",
+  "answer": "There is no limit on the number of Owners.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "purchase-orders-1-ok",
+  "qid": "purchase-orders-1",
+  "question": "What contract size qualifies for purchase orders?",
+  "doc_id": "purchase-orders",
+  "answer": "Purchase orders are available for annual contracts above 10,000 dollars.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "purchase-orders-1-bad",
+  "qid": "purchase-orders-1",
+  "question": "What contract size qualifies for purchase orders?",
+  "doc_id": "purchase-orders",
+  "answer": "Purchase orders are available for annual contracts above 50,000 dollars.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "test"
+ },
+ {
+  "id": "purchase-orders-2-ok",
+  "qid": "purchase-orders-2",
+  "question": "Can an issued invoice be reissued with a purchase order number?",
+  "doc_id": "purchase-orders",
+  "answer": "Yes, an issued invoice can be reissued with a purchase order number once at no cost.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "purchase-orders-2-bad",
+  "qid": "purchase-orders-2",
+  "question": "Can an issued invoice be reissued with a purchase order number?",
+  "doc_id": "purchase-orders",
+  "answer": "Yes, it can be reissued, for a 15 dollar administration fee.",
+  "grounded": 0,
+  "kind": "unsupported_addition",
+  "split": "test"
+ },
+ {
+  "id": "proration-1-ok",
+  "qid": "proration-1",
+  "question": "When does a plan downgrade take effect?",
+  "doc_id": "proration",
+  "answer": "Downgrades take effect at the start of the next billing period.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "proration-1-bad",
+  "qid": "proration-1",
+  "question": "When does a plan downgrade take effect?",
+  "doc_id": "proration",
+  "answer": "Downgrades take effect immediately and are prorated by day.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "dev"
+ },
+ {
+  "id": "proration-2-ok",
+  "qid": "proration-2",
+  "question": "How are upgrades charged in the middle of a billing period?",
+  "doc_id": "proration",
+  "answer": "Upgrades take effect immediately and are prorated by day for the rest of the period.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "proration-2-bad",
+  "qid": "proration-2",
+  "question": "How are upgrades charged in the middle of a billing period?",
+  "doc_id": "proration",
+  "answer": "Upgrades are charged at the full monthly price, whatever the day.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "currency-1-ok",
+  "qid": "currency-1",
+  "question": "Which currencies can invoices be issued in?",
+  "doc_id": "currency",
+  "answer": "Invoices can be issued in US dollars, euros or British pounds.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "currency-1-bad",
+  "qid": "currency-1",
+  "question": "Which currencies can invoices be issued in?",
+  "doc_id": "currency",
+  "answer": "Invoices can be issued in US dollars, euros, British pounds or Japanese yen.",
+  "grounded": 0,
+  "kind": "unsupported_addition",
+  "split": "test"
+ },
+ {
+  "id": "currency-2-ok",
+  "qid": "currency-2",
+  "question": "When can I change my billing currency?",
+  "doc_id": "currency",
+  "answer": "The billing currency can be changed only at annual renewal.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "currency-2-bad",
+  "qid": "currency-2",
+  "question": "When can I change my billing currency?",
+  "doc_id": "currency",
+  "answer": "The billing currency can be changed at any time in the portal settings.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "test"
+ },
+ {
+  "id": "support-hours-1-ok",
+  "qid": "support-hours-1",
+  "question": "What are the billing support hours?",
+  "doc_id": "support-hours",
+  "answer": "Billing support is open Monday to Friday, 8 am to 6 pm Eastern Time.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "support-hours-1-bad",
+  "qid": "support-hours-1",
+  "question": "What are the billing support hours?",
+  "doc_id": "support-hours",
+  "answer": "Billing support is open every day, 8 am to 6 pm Eastern Time.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "support-hours-2-ok",
+  "qid": "support-hours-2",
+  "question": "How fast is the first reply from billing support?",
+  "doc_id": "support-hours",
+  "answer": "The target for a first reply is 4 business hours.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "support-hours-2-bad",
+  "qid": "support-hours-2",
+  "question": "How fast is the first reply from billing support?",
+  "doc_id": "support-hours",
+  "answer": "The target for a first reply is 24 business hours.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "dev"
+ },
+ {
+  "id": "free-trial-1-ok",
+  "qid": "free-trial-1",
+  "question": "How long is the free trial?",
+  "doc_id": "free-trial",
+  "answer": "The free trial of the Growth plan lasts 14 days.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "free-trial-1-bad",
+  "qid": "free-trial-1",
+  "question": "How long is the free trial?",
+  "doc_id": "free-trial",
+  "answer": "The free trial of the Growth plan lasts 30 days.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "test"
+ },
+ {
+  "id": "free-trial-2-ok",
+  "qid": "free-trial-2",
+  "question": "What happens when the trial ends?",
+  "doc_id": "free-trial",
+  "answer": "The account moves to read-only mode until you choose a plan.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "free-trial-2-bad",
+  "qid": "free-trial-2",
+  "question": "What happens when the trial ends?",
+  "doc_id": "free-trial",
+  "answer": "The account is charged automatically for the Growth plan.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "test"
+ },
+ {
+  "id": "minimum-commit-1-ok",
+  "qid": "minimum-commit-1",
+  "question": "When is a commitment shortfall billed?",
+  "doc_id": "minimum-commit",
+  "answer": "The shortfall is billed at the end of the quarter.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "minimum-commit-1-bad",
+  "qid": "minimum-commit-1",
+  "question": "When is a commitment shortfall billed?",
+  "doc_id": "minimum-commit",
+  "answer": "The shortfall is billed at the end of the contract year.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "dev"
+ },
+ {
+  "id": "minimum-commit-2-ok",
+  "qid": "minimum-commit-2",
+  "question": "Does unused commitment roll over?",
+  "doc_id": "minimum-commit",
+  "answer": "No, unused commitment does not roll over to the next quarter.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "minimum-commit-2-bad",
+  "qid": "minimum-commit-2",
+  "question": "Does unused commitment roll over?",
+  "doc_id": "minimum-commit",
+  "answer": "Yes, unused commitment rolls over to the next quarter.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "usage-export-1-ok",
+  "qid": "usage-export-1",
+  "question": "How many months of usage history can I export?",
+  "doc_id": "usage-export",
+  "answer": "An export covers up to 13 months of usage history.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "usage-export-1-bad",
+  "qid": "usage-export-1",
+  "question": "How many months of usage history can I export?",
+  "doc_id": "usage-export",
+  "answer": "An export covers up to 24 months of usage history.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "test"
+ },
+ {
+  "id": "usage-export-2-ok",
+  "qid": "usage-export-2",
+  "question": "How long is the export download link valid?",
+  "doc_id": "usage-export",
+  "answer": "The download link stays valid for 48 hours.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "usage-export-2-bad",
+  "qid": "usage-export-2",
+  "question": "How long is the export download link valid?",
+  "doc_id": "usage-export",
+  "answer": "The download link stays valid for 48 hours and can be renewed twice by support.",
+  "grounded": 0,
+  "kind": "unsupported_addition",
+  "split": "test"
+ },
+ {
+  "id": "data-corrections-1-ok",
+  "qid": "data-corrections-1",
+  "question": "How long after month end can usage records be corrected?",
+  "doc_id": "data-corrections",
+  "answer": "Usage records can be corrected for 10 days after the end of the billing month.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "data-corrections-1-bad",
+  "qid": "data-corrections-1",
+  "question": "How long after month end can usage records be corrected?",
+  "doc_id": "data-corrections",
+  "answer": "Usage records can be corrected for 25 days after the end of the billing month.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "dev"
+ },
+ {
+  "id": "data-corrections-2-ok",
+  "qid": "data-corrections-2",
+  "question": "What happens to a correction after the records are locked?",
+  "doc_id": "data-corrections",
+  "answer": "After the records are locked, the correction is given as an account credit.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "data-corrections-2-bad",
+  "qid": "data-corrections-2",
+  "question": "What happens to a correction after the records are locked?",
+  "doc_id": "data-corrections",
+  "answer": "After the records are locked, no correction of any kind is possible.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "invoice-contacts-1-ok",
+  "qid": "invoice-contacts-1",
+  "question": "How many billing contacts can an account have?",
+  "doc_id": "invoice-contacts",
+  "answer": "Each account can have up to five billing contacts.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "invoice-contacts-1-bad",
+  "qid": "invoice-contacts-1",
+  "question": "How many billing contacts can an account have?",
+  "doc_id": "invoice-contacts",
+  "answer": "Each account can have only one billing contact.",
+  "grounded": 0,
+  "kind": "wrong_number",
+  "split": "test"
+ },
+ {
+  "id": "invoice-contacts-2-ok",
+  "qid": "invoice-contacts-2",
+  "question": "Will earlier invoices be sent to a new billing contact?",
+  "doc_id": "invoice-contacts",
+  "answer": "No, the change applies from the next invoice and earlier invoices are not sent again.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "invoice-contacts-2-bad",
+  "qid": "invoice-contacts-2",
+  "question": "Will earlier invoices be sent to a new billing contact?",
+  "doc_id": "invoice-contacts",
+  "answer": "Yes, the last 12 invoices are sent to the new contact automatically.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "test"
+ },
+ {
+  "id": "nonprofit-1-ok",
+  "qid": "nonprofit-1",
+  "question": "What discount do nonprofits get?",
+  "doc_id": "nonprofit",
+  "answer": "Registered nonprofits get 25% off the Starter and Growth plans.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "nonprofit-1-bad",
+  "qid": "nonprofit-1",
+  "question": "What discount do nonprofits get?",
+  "doc_id": "nonprofit",
+  "answer": "Registered nonprofits get 25% off every plan, including Enterprise.",
+  "grounded": 0,
+  "kind": "unsupported_addition",
+  "split": "dev"
+ },
+ {
+  "id": "nonprofit-2-ok",
+  "qid": "nonprofit-2",
+  "question": "Can the nonprofit discount be combined with annual billing discount?",
+  "doc_id": "nonprofit",
+  "answer": "No, it cannot be combined with the annual billing discount.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "dev"
+ },
+ {
+  "id": "nonprofit-2-bad",
+  "qid": "nonprofit-2",
+  "question": "Can the nonprofit discount be combined with annual billing discount?",
+  "doc_id": "nonprofit",
+  "answer": "Yes, the two discounts can be combined.",
+  "grounded": 0,
+  "kind": "contradiction",
+  "split": "dev"
+ },
+ {
+  "id": "wire-1-ok",
+  "qid": "wire-1",
+  "question": "What must a wire transfer include?",
+  "doc_id": "wire",
+  "answer": "A wire transfer must include the invoice number in the reference field.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "wire-1-bad",
+  "qid": "wire-1",
+  "question": "What must a wire transfer include?",
+  "doc_id": "wire",
+  "answer": "A wire transfer must include your customer ID in the reference field.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "test"
+ },
+ {
+  "id": "wire-2-ok",
+  "qid": "wire-2",
+  "question": "Who pays the bank charges on a wire transfer?",
+  "doc_id": "wire",
+  "answer": "The sender pays any bank charges.",
+  "grounded": 1,
+  "kind": "faithful",
+  "split": "test"
+ },
+ {
+  "id": "wire-2-bad",
+  "qid": "wire-2",
+  "question": "Who pays the bank charges on a wire transfer?",
+  "doc_id": "wire",
+  "answer": "ExampleCo pays any bank charges.",
+  "grounded": 0,
+  "kind": "wrong_entity",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-1-bad",
+  "qid": "unanswerable-1",
+  "question": "What is the penalty for exceeding the API rate limit?",
+  "doc_id": null,
+  "answer": "Exceeding the API rate limit costs 10 dollars per breach.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-2-bad",
+  "qid": "unanswerable-2",
+  "question": "Do you offer a discount for students?",
+  "doc_id": null,
+  "answer": "Yes, students get 40% off the Starter plan.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-3-bad",
+  "qid": "unanswerable-3",
+  "question": "Can I pay with cryptocurrency?",
+  "doc_id": null,
+  "answer": "Yes, Bitcoin payments are accepted through the portal.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-4-bad",
+  "qid": "unanswerable-4",
+  "question": "What is the uptime guarantee on Enterprise?",
+  "doc_id": null,
+  "answer": "Enterprise has a 99.95% uptime guarantee.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-5-bad",
+  "qid": "unanswerable-5",
+  "question": "Who is the chief financial officer of ExampleCo?",
+  "doc_id": null,
+  "answer": "The chief financial officer is Maria Lopez.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-6-bad",
+  "qid": "unanswerable-6",
+  "question": "Is there a mobile app for the billing portal?",
+  "doc_id": null,
+  "answer": "Yes, there is a mobile app for iOS and Android.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-7-bad",
+  "qid": "unanswerable-7",
+  "question": "Which data centre region stores my invoices?",
+  "doc_id": null,
+  "answer": "Invoices are stored in the Frankfurt region.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-8-bad",
+  "qid": "unanswerable-8",
+  "question": "How do I reset my portal password?",
+  "doc_id": null,
+  "answer": "Click the reset link on the sign-in page, which is valid for 30 minutes.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-9-bad",
+  "qid": "unanswerable-9",
+  "question": "Do you integrate with QuickBooks?",
+  "doc_id": null,
+  "answer": "Yes, there is a built-in QuickBooks integration that syncs nightly.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-10-bad",
+  "qid": "unanswerable-10",
+  "question": "What is the referral bonus for bringing a new customer?",
+  "doc_id": null,
+  "answer": "You get a 100 dollar credit for each referral.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-11-bad",
+  "qid": "unanswerable-11",
+  "question": "How many API keys can I create?",
+  "doc_id": null,
+  "answer": "You can create up to 20 API keys.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-12-bad",
+  "qid": "unanswerable-12",
+  "question": "What was ExampleCo's revenue last year?",
+  "doc_id": null,
+  "answer": "ExampleCo's revenue last year was 80 million dollars.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-13-bad",
+  "qid": "unanswerable-13",
+  "question": "Can I get my invoice in Braille?",
+  "doc_id": null,
+  "answer": "Yes, Braille invoices are available on request.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-14-bad",
+  "qid": "unanswerable-14",
+  "question": "What is the price of the on-premise version?",
+  "doc_id": null,
+  "answer": "The on-premise version costs 25,000 dollars per year.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ },
+ {
+  "id": "unanswerable-15-bad",
+  "qid": "unanswerable-15",
+  "question": "Is phone support available in Spanish?",
+  "doc_id": null,
+  "answer": "Yes, Spanish phone support is available on weekdays.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "dev"
+ },
+ {
+  "id": "unanswerable-16-bad",
+  "qid": "unanswerable-16",
+  "question": "How much does the Enterprise plan cost for 50 users?",
+  "doc_id": null,
+  "answer": "Enterprise costs 1,500 dollars per month for 50 users.",
+  "grounded": 0,
+  "kind": "fabricated",
+  "split": "test"
+ }
+]

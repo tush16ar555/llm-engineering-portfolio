@@ -1,0 +1,16 @@
+{
+  "name": "lora",
+  "prompt": "short",
+  "constrained": true,
+  "four_bit": false,
+  "weights_mb": 522.287616,
+  "messages_per_second": 54.504784606792626,
+  "n": 3080,
+  "accuracy": 0.9081168831168831,
+  "accuracy_ci95": [
+    0.8977272727272727,
+    0.9178571428571428
+  ],
+  "macro_f1": 0.908167239600295,
+  "valid_label_rate": 1.0
+}

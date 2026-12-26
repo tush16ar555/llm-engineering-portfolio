@@ -1,0 +1,115 @@
+{
+ "runs_per_fault": 100,
+ "judge_sample": 0.5,
+ "false_alarm_share_per_200_clean_requests": 0.005,
+ "faults": {
+  "Provider twice as slow": {
+   "expected_rule": "high_latency",
+   "detected": 1.0,
+   "expected_rule_fired": 1.0,
+   "median_requests_to_alert": 25.0,
+   "p90_requests_to_alert": 25.0,
+   "first_alert": {
+    "high_latency": 100
+   },
+   "runs_with_false_alarm_before_fault": 0.01,
+   "false_alarm_rules": {
+    "groundedness_drop": 1
+   }
+  },
+  "15% of calls fail": {
+   "expected_rule": "error_rate",
+   "detected": 1.0,
+   "expected_rule_fired": 1.0,
+   "median_requests_to_alert": 20.0,
+   "p90_requests_to_alert": 30.0,
+   "first_alert": {
+    "error_rate": 100
+   },
+   "runs_with_false_alarm_before_fault": 0.0,
+   "false_alarm_rules": {}
+  },
+  "Search index broken": {
+   "expected_rule": "retrieval_mismatch",
+   "detected": 1.0,
+   "expected_rule_fired": 0.99,
+   "median_requests_to_alert": 35.0,
+   "p90_requests_to_alert": 70.0,
+   "first_alert": {
+    "groundedness_drop": 6,
+    "retrieval_mismatch": 77,
+    "retrieval_drift": 17
+   },
+   "runs_with_false_alarm_before_fault": 0.02,
+   "false_alarm_rules": {
+    "groundedness_drop": 3
+   }
+  },
+  "Search index broken for 30%": {
+   "expected_rule": "retrieval_drift",
+   "detected": 0.23,
+   "expected_rule_fired": 0.15,
+   "median_requests_to_alert": 135.0,
+   "p90_requests_to_alert": 191.0,
+   "first_alert": {
+    "groundedness_drop": 7,
+    "retrieval_drift": 14,
+    "retrieval_mismatch": 2
+   },
+   "runs_with_false_alarm_before_fault": 0.0,
+   "false_alarm_rules": {}
+  },
+  "Swapped to a smaller model": {
+   "expected_rule": "unusually_fast",
+   "detected": 1.0,
+   "expected_rule_fired": 1.0,
+   "median_requests_to_alert": 20.0,
+   "p90_requests_to_alert": 25.0,
+   "first_alert": {
+    "unusually_fast": 100
+   },
+   "runs_with_false_alarm_before_fault": 0.0,
+   "false_alarm_rules": {}
+  },
+  "Prompt change, long answers": {
+   "expected_rule": "long_answers",
+   "detected": 1.0,
+   "expected_rule_fired": 1.0,
+   "median_requests_to_alert": 10.0,
+   "p90_requests_to_alert": 10.0,
+   "first_alert": {
+    "long_answers": 100
+   },
+   "runs_with_false_alarm_before_fault": 0.0,
+   "false_alarm_rules": {}
+  },
+  "40% of questions off topic": {
+   "expected_rule": "topic_drift",
+   "detected": 1.0,
+   "expected_rule_fired": 1.0,
+   "median_requests_to_alert": 35.0,
+   "p90_requests_to_alert": 60.50000000000004,
+   "first_alert": {
+    "topic_drift": 95,
+    "long_answers": 4,
+    "high_latency": 1
+   },
+   "runs_with_false_alarm_before_fault": 0.0,
+   "false_alarm_rules": {}
+  },
+  "No fault": {
+   "expected_rule": null,
+   "detected": 0.03,
+   "expected_rule_fired": null,
+   "median_requests_to_alert": 165.0,
+   "p90_requests_to_alert": 177.0,
+   "first_alert": {
+    "groundedness_drop": 3
+   },
+   "runs_with_false_alarm_before_fault": 0.01,
+   "false_alarm_rules": {
+    "groundedness_drop": 3
+   }
+  }
+ }
+}

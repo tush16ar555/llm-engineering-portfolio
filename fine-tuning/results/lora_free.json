@@ -1,0 +1,16 @@
+{
+  "name": "lora_free",
+  "prompt": "short",
+  "constrained": false,
+  "four_bit": false,
+  "weights_mb": 522.287616,
+  "messages_per_second": 50.824975609260186,
+  "n": 3080,
+  "accuracy": 0.9077922077922078,
+  "accuracy_ci95": [
+    0.8974025974025974,
+    0.9175324675324675
+  ],
+  "macro_f1": 0.9084269753953179,
+  "valid_label_rate": 0.9987012987012988
+}

@@ -1,0 +1,32 @@
+{
+ "offered_rps": 12.0,
+ "seconds": 14.0,
+ "sent": 168,
+ "outcomes": {
+  "200": 167,
+  "502 from gateway": 1
+ },
+ "providers": {
+  "simulated": 167
+ },
+ "completed_rps": 3.36,
+ "ok": {
+  "n": 167,
+  "p50_ms": 1009.5,
+  "p95_ms": 1012.2,
+  "max_ms": 1029.1
+ },
+ "ok_from_cache": null,
+ "ok_using_model": {
+  "n": 167,
+  "p50_ms": 1009.5,
+  "p95_ms": 1012.2,
+  "max_ms": 1029.1
+ },
+ "not_ok": {
+  "n": 1,
+  "p50_ms": 38680.9,
+  "p95_ms": 38680.9,
+  "max_ms": 38680.9
+ }
+}

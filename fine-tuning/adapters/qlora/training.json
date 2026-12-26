@@ -1,0 +1,46 @@
+{
+  "args": {
+    "model": "google/flan-t5-base",
+    "out": "adapters/qlora",
+    "data": "data",
+    "four_bit": true,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.0,
+    "lr": 0.001,
+    "epochs": 3,
+    "batch_size": 16,
+    "max_steps": 0,
+    "seed": 13
+  },
+  "device": "cpu",
+  "train_rows": 9331,
+  "val_rows": 616,
+  "dropped_duplicates": 56,
+  "trainable_params": 6782976,
+  "total_params": 254360832,
+  "base_weights_mb": 254.50752,
+  "train_seconds": 2585.675775527954,
+  "peak_rss_mb": 6340.4609375,
+  "best_val_accuracy": 0.9042207792207793,
+  "epochs": [
+    {
+      "epoch": 1,
+      "step": 584,
+      "train_loss": 0.7941738597997655,
+      "val_accuracy": 0.8246753246753247
+    },
+    {
+      "epoch": 2,
+      "step": 1168,
+      "train_loss": 0.15226485718469046,
+      "val_accuracy": 0.887987012987013
+    },
+    {
+      "epoch": 3,
+      "step": 1752,
+      "train_loss": 0.09027544803891892,
+      "val_accuracy": 0.9042207792207793
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+[
+ {
+  "id": "invoice-schedule-1",
+  "question": "How many days do I have to pay an invoice?",
+  "paraphrase": "what's the payment deadline once a bill is issued",
+  "answerable": true,
+  "doc_id": "invoice-schedule",
+  "facts": [
+   [
+    "15 day",
+    "15-day",
+    "fifteen"
+   ]
+  ],
+  "reference": "You have 15 days from the invoice date to pay."
+ },
+ {
+  "id": "invoice-schedule-2",
+  "question": "How long are old invoices kept in the billing portal?",
+  "paraphrase": "can I still download a bill from a few years ago",
+  "answerable": true,
+  "doc_id": "invoice-schedule",
+  "facts": [
+   [
+    "7 year",
+    "seven year"
+   ]
+  ],
+  "reference": "Invoices stay available in the billing portal for seven years."
+ },
+ {
+  "id": "late-fees-1",
+  "question": "What is the late payment fee?",
+  "paraphrase": "how much extra do you charge if I pay late",
+  "answerable": true,
+  "doc_id": "late-fees",
+  "facts": [
+   [
+    "2%",
+    "2 %",
+    "2 percent",
+    "two percent"
+   ]
+  ],
+  "reference": "The late fee is 2% of the overdue balance."
+ },
+ {
+  "id": "late-fees-2",
+  "question": "Does the late fee compound every month?",
+  "paraphrase": "will the late charge keep growing",
+  "answerable": true,
+  "doc_id": "late-fees",
+  "facts": [
+   [
+    "not compound",
+    "n't compound",
+    "once per invoice",
+    "only once",
+    "charged once",
+    "does not"
+   ]
+  ],
+  "reference": "No, the late fee is charged once per invoice and does not compound."
+ },
+ {
+  "id": "payment-methods-1",
+  "question": "Is there a surcharge for paying by credit card?",
+  "paraphrase": "do cards cost more to pay with",
+  "answerable": true,
+  "doc_id": "payment-methods",
+  "facts": [
+   [
+    "1.5%",
+    "1.5 %",
+    "1.5 percent"
+   ]
+  ],
+  "reference": "Yes, card payments carry a 1.5% processing surcharge."
+ },
+ {
+  "id": "payment-methods-2",
+  "question": "Can I pay by cheque?",
+  "paraphrase": "do you take checks",
+  "answerable": true,
+  "doc_id": "payment-methods",
+  "facts": [
+   [
+    "not accept",
+    "n't accept",
+    "cannot",
+    "can't",
+    "not possible",
+    "no,",
+    "are not"
+   ]
+  ],
+  "reference": "No, cheques are not accepted. You can use a credit card, ACH or a wire transfer."
+ },
+ {
+  "id": "refunds-1",
+  "question": "How soon after a charge must I request a refund?",
+  "paraphrase": "what's the time limit to ask for my money back",
+  "answerable": true,
+  "doc_id": "refunds",
+  "facts": [
+   [
+    "30 day",
+    "30-day",
+    "thirty"
+   ]
+  ],
+  "reference": "Refund requests must be submitted within 30 days of the charge."
+ },
+ {
+  "id": "refunds-2",
+  "question": "Can I get the setup fee refunded?",
+  "paraphrase": "is the setup fee returnable",
+  "answerable": true,
+  "doc_id": "refunds",
+  "facts": [
+   [
+    "non-refundable",
+    "nonrefundable",
+    "not refundable",
+    "cannot",
+    "can't",
+    "not be refunded"
+   ]
+  ],
+  "reference": "No, setup fees are non-refundable."
+ },
+ {
+  "id": "plan-tiers-1",
+  "question": "How many events are included in the Growth plan?",
+  "paraphrase": "event allowance on growth",
+  "answerable": true,
+  "doc_id": "plan-tiers",
+  "facts": [
+   [
+    "100,000",
+    "100000",
+    "100k"
+   ]
+  ],
+  "reference": "The Growth plan includes 100,000 events per month."
+ },
+ {
+  "id": "plan-tiers-2",
+  "question": "How much does the Starter plan cost?",
+  "paraphrase": "price of your cheapest plan",
+  "answerable": true,
+  "doc_id": "plan-tiers",
+  "facts": [
+   [
+    "49"
+   ]
+  ],
+  "reference": "Starter costs 49 dollars per month."
+ },
+ {
+  "id": "overage-1",
+  "question": "What is the overage rate on the Growth plan?",
+  "paraphrase": "growth plan cost per extra thousand events",
+  "answerable": true,
+  "doc_id": "overage",
+  "facts": [
+   [
+    "2 dollar",
+    "$2",
+    "two dollar"
+   ]
+  ],
+  "reference": "On Growth, extra events are billed at 2 dollars per 1,000 events."
+ },
+ {
+  "id": "overage-2",
+  "question": "When do you send usage alerts?",
+  "paraphrase": "will I be warned before I run out of events",
+  "answerable": true,
+  "doc_id": "overage",
+  "facts": [
+   [
+    "80%",
+    "80 %",
+    "80 percent"
+   ],
+   [
+    "100%",
+    "100 %",
+    "100 percent"
+   ]
+  ],
+  "reference": "Alerts are emailed when you reach 80% and 100% of your allowance."
+ },
+ {
+  "id": "cancellation-1",
+  "question": "How much notice is needed to cancel an annual plan?",
+  "paraphrase": "ending a yearly contract, when do I have to tell you",
+  "answerable": true,
+  "doc_id": "cancellation",
+  "facts": [
+   [
+    "60 day",
+    "60-day",
+    "sixty"
+   ]
+  ],
+  "reference": "Annual plans need 60 days written notice before the renewal date."
+ },
+ {
+  "id": "cancellation-2",
+  "question": "How long is my data kept after I cancel?",
+  "paraphrase": "what happens to my data once I leave",
+  "answerable": true,
+  "doc_id": "cancellation",
+  "facts": [
+   [
+    "90 day",
+    "90-day",
+    "ninety"
+   ]
+  ],
+  "reference": "Your data is retained for 90 days after cancellation and is then deleted."
+ },
+ {
+  "id": "annual-discount-1",
+  "question": "What discount do I get for annual billing?",
+  "paraphrase": "do I save anything by paying for the year",
+  "answerable": true,
+  "doc_id": "annual-discount",
+  "facts": [
+   [
+    "12%",
+    "12 %",
+    "12 percent"
+   ]
+  ],
+  "reference": "Annual billing gives a 12% discount compared with monthly billing."
+ },
+ {
+  "id": "annual-discount-2",
+  "question": "When does a switch from monthly to annual billing take effect?",
+  "paraphrase": "if I move to yearly when does it start",
+  "answerable": true,
+  "doc_id": "annual-discount",
+  "facts": [
+   [
+    "next billing date",
+    "next billing",
+    "billing date"
+   ]
+  ],
+  "reference": "The switch takes effect at your next billing date."
+ },
+ {
+  "id": "disputes-1",
+  "question": "How long does an invoice dispute review take?",
+  "paraphrase": "how fast will you look at a charge I disagree with",
+  "answerable": true,
+  "doc_id": "disputes",
+  "facts": [
+   [
+    "5 business",
+    "five business",
+    "5 day"
+   ]
+  ],
+  "reference": "Dispute reviews are completed within 5 business days."
+ },
+ {
+  "id": "disputes-2",
+  "question": "Do I have to pay the disputed amount during the review?",
+  "paraphrase": "should I still pay while a charge is being checked",
+  "answerable": true,
+  "doc_id": "disputes",
+  "facts": [
+   [
+    "on hold",
+    "not have to pay",
+    "n't have to pay"
+   ]
+  ],
+  "reference": "No, the disputed amount is put on hold while the team reviews it."
+ },
+ {
+  "id": "tax-1",
+  "question": "What decides how much sales tax I pay?",
+  "paraphrase": "how do you work out tax on my bill",
+  "answerable": true,
+  "doc_id": "tax",
+  "facts": [
+   [
+    "billing address"
+   ]
+  ],
+  "reference": "Sales tax is calculated from your billing address."
+ },
+ {
+  "id": "tax-2",
+  "question": "Will an exemption certificate be applied to past invoices?",
+  "paraphrase": "can you remove tax from bills I already got",
+  "answerable": true,
+  "doc_id": "tax",
+  "facts": [
+   [
+    "not applied",
+    "not be applied",
+    "n't be applied",
+    "already issued",
+    "no,",
+    "will not"
+   ]
+  ],
+  "reference": "No, certificates are not applied to invoices that were already issued."
+ },
+ {
+  "id": "credits-1",
+  "question": "When do account credits expire?",
+  "paraphrase": "how long can I hold on to a credit",
+  "answerable": true,
+  "doc_id": "credits",
+  "facts": [
+   [
+    "12 month",
+    "twelve month",
+    "12-month",
+    "one year"
+   ]
+  ],
+  "reference": "Account credits expire 12 months after they are issued."
+ },
+ {
+  "id": "credits-2",
+  "question": "Can I transfer credits to another account?",
+  "paraphrase": "can I give my credit to my other company",
+  "answerable": true,
+  "doc_id": "credits",
+  "facts": [
+   [
+    "cannot",
+    "can't",
+    "not be",
+    "not possible",
+    "no,"
+   ]
+  ],
+  "reference": "No, credits cannot be moved to another account."
+ },
+ {
+  "id": "failed-payments-1",
+  "question": "How many times do you retry a failed card payment?",
+  "paraphrase": "my card was declined, will you try again",
+  "answerable": true,
+  "doc_id": "failed-payments",
+  "facts": [
+   [
+    "3 time",
+    "three time",
+    "3 retries",
+    "three retries",
+    "retries it 3",
+    "3 "
+   ]
+  ],
+  "reference": "A failed card payment is retried three times over 9 days."
+ },
+ {
+  "id": "failed-payments-2",
+  "question": "How quickly is access restored after I pay?",
+  "paraphrase": "suspended account, when will it work again after payment",
+  "answerable": true,
+  "doc_id": "failed-payments",
+  "facts": [
+   [
+    "1 hour",
+    "one hour",
+    "an hour"
+   ]
+  ],
+  "reference": "Access returns within one hour of a successful payment."
+ },
+ {
+  "id": "roles-1",
+  "question": "Which role can cancel a subscription?",
+  "paraphrase": "who on my team is allowed to end the plan",
+  "answerable": true,
+  "doc_id": "roles",
+  "facts": [
+   [
+    "owner"
+   ]
+  ],
+  "reference": "Only Owners can cancel a subscription."
+ },
+ {
+  "id": "roles-2",
+  "question": "What is the maximum number of Owners on an account?",
+  "paraphrase": "how many owner users can we have",
+  "answerable": true,
+  "doc_id": "roles",
+  "facts": [
+   [
+    "4",
+    "four"
+   ]
+  ],
+  "reference": "An account can have up to four Owners."
+ },
+ {
+  "id": "purchase-orders-1",
+  "question": "What contract size qualifies for purchase orders?",
+  "paraphrase": "minimum spend to use a PO",
+  "answerable": true,
+  "doc_id": "purchase-orders",
+  "facts": [
+   [
+    "10,000",
+    "10000",
+    "10k"
+   ]
+  ],
+  "reference": "Purchase orders are available for annual contracts above 10,000 dollars."
+ },
+ {
+  "id": "purchase-orders-2",
+  "question": "Can an issued invoice be reissued with a purchase order number?",
+  "paraphrase": "forgot the PO number on last month's bill",
+  "answerable": true,
+  "doc_id": "purchase-orders",
+  "facts": [
+   [
+    "reissued",
+    "re-issued",
+    "yes"
+   ]
+  ],
+  "reference": "Yes, an issued invoice can be reissued with a purchase order number once at no cost."
+ },
+ {
+  "id": "proration-1",
+  "question": "When does a plan downgrade take effect?",
+  "paraphrase": "moving to a smaller plan, when does it change",
+  "answerable": true,
+  "doc_id": "proration",
+  "facts": [
+   [
+    "next billing period",
+    "start of the next",
+    "next billing"
+   ]
+  ],
+  "reference": "Downgrades take effect at the start of the next billing period."
+ },
+ {
+  "id": "proration-2",
+  "question": "How are upgrades charged in the middle of a billing period?",
+  "paraphrase": "upgrading halfway through the month, what do I pay",
+  "answerable": true,
+  "doc_id": "proration",
+  "facts": [
+   [
+    "prorated",
+    "pro-rated",
+    "pro rated"
+   ]
+  ],
+  "reference": "Upgrades take effect immediately and are prorated by day for the rest of the period."
+ },
+ {
+  "id": "currency-1",
+  "question": "Which currencies can invoices be issued in?",
+  "paraphrase": "can you bill me in euros",
+  "answerable": true,
+  "doc_id": "currency",
+  "facts": [
+   [
+    "euro"
+   ],
+   [
+    "pound",
+    "gbp"
+   ]
+  ],
+  "reference": "Invoices can be issued in US dollars, euros or British pounds."
+ },
+ {
+  "id": "currency-2",
+  "question": "When can I change my billing currency?",
+  "paraphrase": "how do I switch from dollars to pounds",
+  "answerable": true,
+  "doc_id": "currency",
+  "facts": [
+   [
+    "annual renewal",
+    "renewal"
+   ]
+  ],
+  "reference": "The billing currency can be changed only at annual renewal."
+ },
+ {
+  "id": "support-hours-1",
+  "question": "What are the billing support hours?",
+  "paraphrase": "when can I talk to someone about my bill",
+  "answerable": true,
+  "doc_id": "support-hours",
+  "facts": [
+   [
+    "8 am",
+    "8am",
+    "8:00"
+   ],
+   [
+    "6 pm",
+    "6pm",
+    "6:00"
+   ]
+  ],
+  "reference": "Billing support is open Monday to Friday, 8 am to 6 pm Eastern Time."
+ },
+ {
+  "id": "support-hours-2",
+  "question": "How fast is the first reply from billing support?",
+  "paraphrase": "how long until somebody answers my ticket",
+  "answerable": true,
+  "doc_id": "support-hours",
+  "facts": [
+   [
+    "4 business",
+    "four business",
+    "4 hour"
+   ]
+  ],
+  "reference": "The target for a first reply is 4 business hours."
+ },
+ {
+  "id": "free-trial-1",
+  "question": "How long is the free trial?",
+  "paraphrase": "can I try it before buying and for how long",
+  "answerable": true,
+  "doc_id": "free-trial",
+  "facts": [
+   [
+    "14 day",
+    "14-day",
+    "fourteen"
+   ]
+  ],
+  "reference": "The free trial of the Growth plan lasts 14 days."
+ },
+ {
+  "id": "free-trial-2",
+  "question": "What happens when the trial ends?",
+  "paraphrase": "trial finished, do I get charged",
+  "answerable": true,
+  "doc_id": "free-trial",
+  "facts": [
+   [
+    "read-only",
+    "read only"
+   ]
+  ],
+  "reference": "The account moves to read-only mode until you choose a plan."
+ },
+ {
+  "id": "minimum-commit-1",
+  "question": "When is a commitment shortfall billed?",
+  "paraphrase": "we used less than we committed to, when do we pay the gap",
+  "answerable": true,
+  "doc_id": "minimum-commit",
+  "facts": [
+   [
+    "end of the quarter",
+    "end of each quarter",
+    "quarter"
+   ]
+  ],
+  "reference": "The shortfall is billed at the end of the quarter."
+ },
+ {
+  "id": "minimum-commit-2",
+  "question": "Does unused commitment roll over?",
+  "paraphrase": "can I carry forward the usage I did not use",
+  "answerable": true,
+  "doc_id": "minimum-commit",
+  "facts": [
+   [
+    "not roll",
+    "n't roll",
+    "no,",
+    "does not"
+   ]
+  ],
+  "reference": "No, unused commitment does not roll over to the next quarter."
+ },
+ {
+  "id": "usage-export-1",
+  "question": "How many months of usage history can I export?",
+  "paraphrase": "how far back does the usage download go",
+  "answerable": true,
+  "doc_id": "usage-export",
+  "facts": [
+   [
+    "13 month",
+    "thirteen",
+    "13"
+   ]
+  ],
+  "reference": "An export covers up to 13 months of usage history."
+ },
+ {
+  "id": "usage-export-2",
+  "question": "How long is the export download link valid?",
+  "paraphrase": "my export link stopped working",
+  "answerable": true,
+  "doc_id": "usage-export",
+  "facts": [
+   [
+    "48 hour",
+    "48-hour",
+    "forty-eight"
+   ]
+  ],
+  "reference": "The download link stays valid for 48 hours."
+ },
+ {
+  "id": "data-corrections-1",
+  "question": "How long after month end can usage records be corrected?",
+  "paraphrase": "we sent wrong usage data last month, can it be fixed",
+  "answerable": true,
+  "doc_id": "data-corrections",
+  "facts": [
+   [
+    "10 day",
+    "10-day",
+    "ten day"
+   ]
+  ],
+  "reference": "Usage records can be corrected for 10 days after the end of the billing month."
+ },
+ {
+  "id": "data-corrections-2",
+  "question": "What happens to a correction after the records are locked?",
+  "paraphrase": "is it too late to fix usage after the lock",
+  "answerable": true,
+  "doc_id": "data-corrections",
+  "facts": [
+   [
+    "credit"
+   ]
+  ],
+  "reference": "After the records are locked, the correction is given as an account credit."
+ },
+ {
+  "id": "invoice-contacts-1",
+  "question": "How many billing contacts can an account have?",
+  "paraphrase": "can I add more people to get the bills",
+  "answerable": true,
+  "doc_id": "invoice-contacts",
+  "facts": [
+   [
+    "5",
+    "five"
+   ]
+  ],
+  "reference": "Each account can have up to five billing contacts."
+ },
+ {
+  "id": "invoice-contacts-2",
+  "question": "Will earlier invoices be sent to a new billing contact?",
+  "paraphrase": "new finance person needs the old bills emailed",
+  "answerable": true,
+  "doc_id": "invoice-contacts",
+  "facts": [
+   [
+    "not sent",
+    "not be sent",
+    "n't be sent",
+    "no,",
+    "will not"
+   ]
+  ],
+  "reference": "No, the change applies from the next invoice and earlier invoices are not sent again."
+ },
+ {
+  "id": "nonprofit-1",
+  "question": "What discount do nonprofits get?",
+  "paraphrase": "we are a charity, is there a lower price",
+  "answerable": true,
+  "doc_id": "nonprofit",
+  "facts": [
+   [
+    "25%",
+    "25 %",
+    "25 percent"
+   ]
+  ],
+  "reference": "Registered nonprofits get 25% off the Starter and Growth plans."
+ },
+ {
+  "id": "nonprofit-2",
+  "question": "Can the nonprofit discount be combined with annual billing discount?",
+  "paraphrase": "can a charity also get the yearly discount",
+  "answerable": true,
+  "doc_id": "nonprofit",
+  "facts": [
+   [
+    "cannot",
+    "can't",
+    "not be combined",
+    "no,"
+   ]
+  ],
+  "reference": "No, it cannot be combined with the annual billing discount."
+ },
+ {
+  "id": "wire-1",
+  "question": "What must a wire transfer include?",
+  "paraphrase": "what do I write in the reference when wiring money",
+  "answerable": true,
+  "doc_id": "wire",
+  "facts": [
+   [
+    "invoice number"
+   ]
+  ],
+  "reference": "A wire transfer must include the invoice number in the reference field."
+ },
+ {
+  "id": "wire-2",
+  "question": "Who pays the bank charges on a wire transfer?",
+  "paraphrase": "are bank fees on a wire covered by you",
+  "answerable": true,
+  "doc_id": "wire",
+  "facts": [
+   [
+    "sender"
+   ]
+  ],
+  "reference": "The sender pays any bank charges."
+ },
+ {
+  "id": "unanswerable-1",
+  "question": "What is the penalty for exceeding the API rate limit?",
+  "paraphrase": "What is the penalty for exceeding the API rate limit?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-2",
+  "question": "Do you offer a discount for students?",
+  "paraphrase": "Do you offer a discount for students?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-3",
+  "question": "Can I pay with cryptocurrency?",
+  "paraphrase": "Can I pay with cryptocurrency?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-4",
+  "question": "What is the uptime guarantee on Enterprise?",
+  "paraphrase": "What is the uptime guarantee on Enterprise?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-5",
+  "question": "Who is the chief financial officer of ExampleCo?",
+  "paraphrase": "Who is the chief financial officer of ExampleCo?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-6",
+  "question": "Is there a mobile app for the billing portal?",
+  "paraphrase": "Is there a mobile app for the billing portal?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-7",
+  "question": "Which data centre region stores my invoices?",
+  "paraphrase": "Which data centre region stores my invoices?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-8",
+  "question": "How do I reset my portal password?",
+  "paraphrase": "How do I reset my portal password?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-9",
+  "question": "Do you integrate with QuickBooks?",
+  "paraphrase": "Do you integrate with QuickBooks?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-10",
+  "question": "What is the referral bonus for bringing a new customer?",
+  "paraphrase": "What is the referral bonus for bringing a new customer?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-11",
+  "question": "How many API keys can I create?",
+  "paraphrase": "How many API keys can I create?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-12",
+  "question": "What was ExampleCo's revenue last year?",
+  "paraphrase": "What was ExampleCo's revenue last year?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-13",
+  "question": "Can I get my invoice in Braille?",
+  "paraphrase": "Can I get my invoice in Braille?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-14",
+  "question": "What is the price of the on-premise version?",
+  "paraphrase": "What is the price of the on-premise version?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-15",
+  "question": "Is phone support available in Spanish?",
+  "paraphrase": "Is phone support available in Spanish?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ },
+ {
+  "id": "unanswerable-16",
+  "question": "How much does the Enterprise plan cost for 50 users?",
+  "paraphrase": "How much does the Enterprise plan cost for 50 users?",
+  "answerable": false,
+  "doc_id": null,
+  "facts": [],
+  "reference": null
+ }
+]

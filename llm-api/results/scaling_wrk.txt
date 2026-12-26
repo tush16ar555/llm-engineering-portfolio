@@ -1,0 +1,42 @@
+== replicas: 1 (simulated model, 0 ms; all questions distinct)
+Running 12s test @ http://127.0.0.1:8080
+  1 threads and 16 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    41.02ms    7.06ms 137.53ms   95.52%
+    Req/Sec   392.98     45.74   460.00     77.50%
+  Latency Distribution
+     50%   39.97ms
+     75%   41.55ms
+     90%   44.12ms
+     99%   53.89ms
+  4700 requests in 12.01s, 3.46MB read
+Requests/sec:    391.29
+Transfer/sec:    294.71KB
+== replicas: 2 (simulated model, 0 ms; all questions distinct)
+Running 12s test @ http://127.0.0.1:8080
+  1 threads and 16 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    20.27ms    8.29ms 170.41ms   97.00%
+    Req/Sec   807.98    116.10     0.99k    65.83%
+  Latency Distribution
+     50%   18.84ms
+     75%   21.73ms
+     90%   25.25ms
+     99%   36.74ms
+  9652 requests in 12.01s, 7.09MB read
+Requests/sec:    803.93
+Transfer/sec:    604.75KB
+== replicas: 3 (simulated model, 0 ms; all questions distinct)
+Running 12s test @ http://127.0.0.1:8080
+  1 threads and 16 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    15.95ms    6.49ms 140.76ms   91.47%
+    Req/Sec     1.02k   152.46     1.38k    65.83%
+  Latency Distribution
+     50%   14.97ms
+     75%   17.97ms
+     90%   21.01ms
+     99%   32.43ms
+  12213 requests in 12.00s, 8.97MB read
+Requests/sec:   1017.35
+Transfer/sec:    765.10KB

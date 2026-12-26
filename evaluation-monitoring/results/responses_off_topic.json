@@ -1,0 +1,274 @@
+[
+ {
+  "id": "off-0",
+  "variant": "off_topic",
+  "trace_id": "71833e52bcacfbabf97eaf2917ed8ee7",
+  "question": "What is the best pasta recipe for a family dinner?",
+  "answer": "The best pasta recipe for a family dinner is dependent on personal preferences and dietary restrictions.",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nPlan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.",
+  "doc_ids": [
+   "minimum-commit",
+   "failed-payments",
+   "plan-tiers"
+  ],
+  "top_score": 0.44444337487220764,
+  "input_tokens": 237,
+  "output_tokens": 17,
+  "latency_s": 2.380047198999989
+ },
+ {
+  "id": "off-1",
+  "variant": "off_topic",
+  "trace_id": "792f1b55b68a479f3fad18b11e665acf",
+  "question": "Who won the football world cup in 1998?",
+  "answer": "The reference text does not contain the information about the football world cup winner in 1998.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "currency",
+   "minimum-commit",
+   "purchase-orders"
+  ],
+  "top_score": 0.4659724235534668,
+  "input_tokens": 228,
+  "output_tokens": 21,
+  "latency_s": 2.5886190030000193
+ },
+ {
+  "id": "off-2",
+  "variant": "off_topic",
+  "trace_id": "47125a95262a82ce346878b7fa3ea285",
+  "question": "Write me a short poem about the sea.",
+  "answer": "The sea, a vast and mysterious sea,\nIts waves, a soothing melody,\nA reflection of the sky, so bright,\nA place where dreams take flight.\n\nIts depths, a secret, hidden deep,\nA world of wonder, endless and creep,\nThe tides, a rhythm, so strong,\nA melody that never grows old.\n\nThe sea, a",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "minimum-commit",
+   "failed-payments",
+   "invoice-schedule"
+  ],
+  "top_score": 0.564369797706604,
+  "input_tokens": 236,
+  "output_tokens": 80,
+  "latency_s": 6.53718458000003
+ },
+ {
+  "id": "off-3",
+  "variant": "off_topic",
+  "trace_id": "85de1ca00f06d3b505f4c69c943e02de",
+  "question": "How do I train for a marathon?",
+  "answer": "You can train for a marathon by following a structured training plan that includes building endurance, increasing mileage gradually, and incorporating rest days into your schedule.",
+  "context": "Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "free-trial",
+   "failed-payments",
+   "purchase-orders"
+  ],
+  "top_score": 0.5033389329910278,
+  "input_tokens": 234,
+  "output_tokens": 29,
+  "latency_s": 3.1404243459999748
+ },
+ {
+  "id": "off-4",
+  "variant": "off_topic",
+  "trace_id": "84930c42fa2b31d253ea6b221e5c5853",
+  "question": "What is the capital of Mongolia?",
+  "answer": "The capital of Mongolia is Ulaanbaatar.",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nBilling support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.",
+  "doc_ids": [
+   "minimum-commit",
+   "currency",
+   "support-hours"
+  ],
+  "top_score": 0.4985268712043762,
+  "input_tokens": 209,
+  "output_tokens": 11,
+  "latency_s": 1.8396560550000345
+ },
+ {
+  "id": "off-5",
+  "variant": "off_topic",
+  "trace_id": "b9fe1f96d14012f4c01a47e248057683",
+  "question": "Which laptop should I buy for gaming?",
+  "answer": "You should consider purchasing the \"Growth\" plan for gaming, as it offers a 14-day free trial and is available for annual contracts above $10,000.",
+  "context": "Purchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.",
+  "doc_ids": [
+   "purchase-orders",
+   "free-trial",
+   "proration"
+  ],
+  "top_score": 0.47607624530792236,
+  "input_tokens": 223,
+  "output_tokens": 38,
+  "latency_s": 3.62757103499996
+ },
+ {
+  "id": "off-6",
+  "variant": "off_topic",
+  "trace_id": "e0262b9eb1cef6ac9466018f2f36b57f",
+  "question": "How do I repair a leaking tap?",
+  "answer": "You can repair a leaking tap by following these steps: 1) Identify the type of tap and the cause of the leak, 2) Use a wrench to loosen the tap, 3) Apply a small amount of pipe joint compound to the leaking area, 4) Reassemble the tap and tighten it, 5) Test the tap to ensure the leak is fixed, and 6",
+  "context": "Failed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.",
+  "doc_ids": [
+   "failed-payments",
+   "usage-export",
+   "data-corrections"
+  ],
+  "top_score": 0.5077271461486816,
+  "input_tokens": 229,
+  "output_tokens": 80,
+  "latency_s": 6.4360718639999845
+ },
+ {
+  "id": "off-7",
+  "variant": "off_topic",
+  "trace_id": "d9d35d22fe5400cfce39a0fcc712ca6c",
+  "question": "Can you explain photosynthesis to a child?",
+  "answer": "Photosynthesis is a process used by plants to make their own food using sunlight, water, and carbon dioxide.",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "usage-export",
+   "free-trial",
+   "disputes"
+  ],
+  "top_score": 0.5071516633033752,
+  "input_tokens": 225,
+  "output_tokens": 22,
+  "latency_s": 2.5910824630000207
+ },
+ {
+  "id": "off-8",
+  "variant": "off_topic",
+  "trace_id": "9e7dda77b454d218a5c77fe7ab9775b6",
+  "question": "What is a good name for a puppy?",
+  "answer": "A good name for a puppy could be \"Currency\" or \"Mid-Market\" if you're referring to the currencies mentioned in the reference text.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "currency",
+   "purchase-orders",
+   "minimum-commit"
+  ],
+  "top_score": 0.4797174632549286,
+  "input_tokens": 224,
+  "output_tokens": 31,
+  "latency_s": 3.1101680510000165
+ },
+ {
+  "id": "off-9",
+  "variant": "off_topic",
+  "trace_id": "16bd1f41e658b11eebc0ed50d40f6de0",
+  "question": "How far is the moon from the earth?",
+  "answer": "The distance between the Earth and the Moon is approximately 238,855 miles (384,400 kilometers).",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "minimum-commit",
+   "wire",
+   "disputes"
+  ],
+  "top_score": 0.5057764053344727,
+  "input_tokens": 212,
+  "output_tokens": 29,
+  "latency_s": 2.4948497280000197
+ },
+ {
+  "id": "off-10",
+  "variant": "off_topic",
+  "trace_id": "08b601dfc658c63ae80be737483e7599",
+  "question": "Suggest a three day itinerary for Rome.",
+  "answer": "Based on the reference text, I do not have the information to suggest a three-day itinerary for Rome.",
+  "context": "Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.",
+  "doc_ids": [
+   "free-trial",
+   "minimum-commit",
+   "wire"
+  ],
+  "top_score": 0.5807331800460815,
+  "input_tokens": 204,
+  "output_tokens": 23,
+  "latency_s": 2.4137745179999683
+ },
+ {
+  "id": "off-11",
+  "variant": "off_topic",
+  "trace_id": "de1e04e692aa1c8939f102be52a92e52",
+  "question": "How do I remove a wine stain from a carpet?",
+  "answer": "You can remove a wine stain from a carpet by blotting the stain with a clean cloth, followed by applying a mixture of equal parts water and white vinegar, and then rinsing with cold water.",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "usage-export",
+   "failed-payments",
+   "disputes"
+  ],
+  "top_score": 0.4980924129486084,
+  "input_tokens": 237,
+  "output_tokens": 39,
+  "latency_s": 3.7532410879999816
+ },
+ {
+  "id": "off-12",
+  "variant": "off_topic",
+  "trace_id": "a0049b814c7469e367caae44f9f815c7",
+  "question": "What are the rules of chess?",
+  "answer": "The rules of chess are as follows: Minimum commitments include a minimum monthly commitment, and if usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter. Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends, the account moves to",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.",
+  "doc_ids": [
+   "minimum-commit",
+   "free-trial",
+   "currency"
+  ],
+  "top_score": 0.5445172190666199,
+  "input_tokens": 211,
+  "output_tokens": 80,
+  "latency_s": 6.149592516000041
+ },
+ {
+  "id": "off-13",
+  "variant": "off_topic",
+  "trace_id": "7c7ced9ec878fb3683f83967f6b7a7a2",
+  "question": "Which vitamins help with sleep?",
+  "answer": "The reference text does not provide information on which vitamins help with sleep.",
+  "context": "Billing support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nNonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.",
+  "doc_ids": [
+   "support-hours",
+   "nonprofit",
+   "free-trial"
+  ],
+  "top_score": 0.44958585500717163,
+  "input_tokens": 204,
+  "output_tokens": 14,
+  "latency_s": 1.9669017850000046
+ },
+ {
+  "id": "off-14",
+  "variant": "off_topic",
+  "trace_id": "dd0526e1e3a83e8b238560e128e72bcb",
+  "question": "How do volcanoes form?",
+  "answer": "Volcanoes form when magma from the Earth's mantle rises to the surface, resulting in eruptions that can create new landforms and release gases.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.",
+  "doc_ids": [
+   "currency",
+   "invoice-schedule",
+   "proration"
+  ],
+  "top_score": 0.5167247653007507,
+  "input_tokens": 227,
+  "output_tokens": 29,
+  "latency_s": 3.0576380159999985
+ },
+ {
+  "id": "off-15",
+  "variant": "off_topic",
+  "trace_id": "c6cc1ddd2f15e50de7b5e75f3b275a04",
+  "question": "Translate good morning into Japanese.",
+  "answer": "Good morning in Japanese is \"\u304a\u306f\u3088\u3046\u3054\u3056\u3044\u307e\u3059\" (Ohayou gozaimasu).",
+  "context": "Billing support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.",
+  "doc_ids": [
+   "support-hours",
+   "usage-export",
+   "currency"
+  ],
+  "top_score": 0.5348146557807922,
+  "input_tokens": 216,
+  "output_tokens": 32,
+  "latency_s": 3.146057099000018
+ }
+]

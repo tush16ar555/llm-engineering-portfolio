@@ -1,0 +1,747 @@
+{
+ "phases": {
+  "normal": 35,
+  "broken index": 40,
+  "restored": 45
+ },
+ "alerts": [
+  {
+   "rule": "retrieval_mismatch",
+   "severity": "critical",
+   "opened_at": 65,
+   "closed_at": 80,
+   "value": 0.1684126984126984,
+   "reference": 0.46972789115646263
+  },
+  {
+   "rule": "high_latency",
+   "severity": "warning",
+   "opened_at": 100,
+   "closed_at": 105,
+   "value": 3.34404079549995,
+   "reference": 2.291504939499987
+  }
+ ],
+ "requests": [
+  {
+   "phase": "normal",
+   "seconds": 6.726080571999773,
+   "id": "support-hours-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.6333662930001083,
+   "id": "invoice-contacts-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.3328785439998683,
+   "id": "invoice-contacts-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 3.140465511000002,
+   "id": "invoice-schedule-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 3.13449741300019,
+   "id": "disputes-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.441798306000237,
+   "id": "cancellation-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 3.2594114210000953,
+   "id": "roles-1",
+   "hit": false
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.9454439649998676,
+   "id": "wire-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 5.0567341219998525,
+   "id": "data-corrections-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.8230233580002277,
+   "id": "unanswerable-3",
+   "hit": null
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.7232405219997418,
+   "id": "wire-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 3.2246746390001135,
+   "id": "failed-payments-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.5490849190000517,
+   "id": "tax-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 3.394117222999739,
+   "id": "overage-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.26040091699997,
+   "id": "free-trial-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.9915463409997756,
+   "id": "disputes-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.7964251869998407,
+   "id": "wire-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.6576819689998956,
+   "id": "invoice-contacts-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.6799539539997568,
+   "id": "failed-payments-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.0072607940001035,
+   "id": "payment-methods-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.8156401259998347,
+   "id": "currency-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.7471488099999988,
+   "id": "proration-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.11476648200005,
+   "id": "tax-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.1768714009999712,
+   "id": "usage-export-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.8329395349996958,
+   "id": "credits-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.8910602930000096,
+   "id": "currency-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 3.8018700820002778,
+   "id": "late-fees-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.833746085000257,
+   "id": "tax-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.047683894000329,
+   "id": "invoice-schedule-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.7448150539999006,
+   "id": "annual-discount-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.613336597000398,
+   "id": "failed-payments-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.7309339580001506,
+   "id": "nonprofit-2",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 1.9470604240000284,
+   "id": "minimum-commit-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 3.359110363999662,
+   "id": "nonprofit-1",
+   "hit": true
+  },
+  {
+   "phase": "normal",
+   "seconds": 2.8772887700001775,
+   "id": "proration-1",
+   "hit": true
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.7498108310001044,
+   "id": "purchase-orders-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.717700706999949,
+   "id": "unanswerable-16",
+   "hit": null
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.3352319310001803,
+   "id": "invoice-contacts-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.3137066389999745,
+   "id": "late-fees-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.3189022720002868,
+   "id": "unanswerable-1",
+   "hit": null
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.3782102359996315,
+   "id": "payment-methods-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.396416054999918,
+   "id": "currency-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.7069279349998396,
+   "id": "late-fees-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.960166178000236,
+   "id": "proration-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.813232321999749,
+   "id": "minimum-commit-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.4694556489998831,
+   "id": "invoice-contacts-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 4.019363821999832,
+   "id": "free-trial-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.442739151999831,
+   "id": "usage-export-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.8492262569998275,
+   "id": "unanswerable-14",
+   "hit": null
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.6380076739997094,
+   "id": "currency-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.615968866000003,
+   "id": "plan-tiers-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 0.7093793999997615,
+   "id": "plan-tiers-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 4.270397168999807,
+   "id": "data-corrections-2",
+   "hit": true
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.7072523049996562,
+   "id": "purchase-orders-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.5767705240000396,
+   "id": "plan-tiers-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.367461476000244,
+   "id": "wire-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.7732100920002267,
+   "id": "purchase-orders-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.908097927000199,
+   "id": "purchase-orders-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.6473009520000232,
+   "id": "payment-methods-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.86514212100019,
+   "id": "late-fees-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.0781064279999555,
+   "id": "minimum-commit-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.2068106330002593,
+   "id": "usage-export-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.51995936000003,
+   "id": "annual-discount-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.444072509000307,
+   "id": "annual-discount-2",
+   "hit": true
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.8980405219999739,
+   "id": "annual-discount-1",
+   "hit": true
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.117805497000063,
+   "id": "invoice-contacts-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.5354362600000968,
+   "id": "plan-tiers-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 4.3873207159999765,
+   "id": "proration-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 1.701334283000051,
+   "id": "overage-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 2.0671371319999707,
+   "id": "currency-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.3600160789997062,
+   "id": "invoice-schedule-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.3334384479999244,
+   "id": "minimum-commit-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 4.448667234999903,
+   "id": "support-hours-2",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.0620291059999545,
+   "id": "usage-export-1",
+   "hit": false
+  },
+  {
+   "phase": "broken index",
+   "seconds": 3.122420079999756,
+   "id": "unanswerable-3",
+   "hit": null
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.2839543610002693,
+   "id": "invoice-schedule-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.0991786340000544,
+   "id": "wire-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.726372070999787,
+   "id": "purchase-orders-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 4.003327630000058,
+   "id": "payment-methods-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.366493403000277,
+   "id": "invoice-schedule-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.0317444199999954,
+   "id": "credits-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.5244359899998017,
+   "id": "currency-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.863597522999953,
+   "id": "unanswerable-4",
+   "hit": null
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.5747724670000025,
+   "id": "usage-export-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.808739648000028,
+   "id": "data-corrections-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 5.066195408999647,
+   "id": "annual-discount-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.7324481099999502,
+   "id": "currency-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.4419109469999967,
+   "id": "data-corrections-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.780688220000229,
+   "id": "failed-payments-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.5635339450000174,
+   "id": "plan-tiers-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 4.956717145999846,
+   "id": "unanswerable-8",
+   "hit": null
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.232532441999865,
+   "id": "currency-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.4948680940001395,
+   "id": "payment-methods-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.4513811120000355,
+   "id": "free-trial-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.131113017000189,
+   "id": "unanswerable-8",
+   "hit": null
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.354952963999949,
+   "id": "currency-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.860323802000039,
+   "id": "refunds-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 1.8273725200001536,
+   "id": "cancellation-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 4.600040557999819,
+   "id": "data-corrections-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.343605199999729,
+   "id": "refunds-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.325129317000119,
+   "id": "currency-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.0669242540002415,
+   "id": "roles-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.6598091219998423,
+   "id": "proration-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 1.7249980000001415,
+   "id": "late-fees-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.562984900000174,
+   "id": "unanswerable-4",
+   "hit": null
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.809319003999917,
+   "id": "minimum-commit-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.529806704999828,
+   "id": "unanswerable-12",
+   "hit": null
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.8605651850002687,
+   "id": "invoice-contacts-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.3412507530001676,
+   "id": "data-corrections-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.4250304249999317,
+   "id": "plan-tiers-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.1587941940001656,
+   "id": "credits-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.757039387000077,
+   "id": "payment-methods-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 1.930301302999851,
+   "id": "disputes-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.9792186119998405,
+   "id": "disputes-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.6489613979997557,
+   "id": "cancellation-2",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.7145531120004307,
+   "id": "cancellation-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.4250776419999056,
+   "id": "invoice-contacts-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 2.8957664469999145,
+   "id": "plan-tiers-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.149435576000087,
+   "id": "currency-1",
+   "hit": true
+  },
+  {
+   "phase": "restored",
+   "seconds": 3.025475686000391,
+   "id": "nonprofit-2",
+   "hit": true
+  }
+ ]
+}

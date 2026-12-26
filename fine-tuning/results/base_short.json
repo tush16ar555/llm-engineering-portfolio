@@ -1,0 +1,16 @@
+{
+  "name": "base_short",
+  "prompt": "short",
+  "constrained": true,
+  "four_bit": false,
+  "weights_mb": 495.155712,
+  "messages_per_second": 66.17375968000366,
+  "n": 3080,
+  "accuracy": 0.04025974025974026,
+  "accuracy_ci95": [
+    0.03344155844155844,
+    0.04707792207792208
+  ],
+  "macro_f1": 0.03501340898341556,
+  "valid_label_rate": 1.0
+}

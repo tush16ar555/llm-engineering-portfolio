@@ -1,0 +1,16 @@
+{
+  "name": "lora_on_4bit",
+  "prompt": "short",
+  "constrained": true,
+  "four_bit": true,
+  "weights_mb": 281.639424,
+  "messages_per_second": 17.961511653217478,
+  "n": 3080,
+  "accuracy": 0.9064935064935065,
+  "accuracy_ci95": [
+    0.8961038961038961,
+    0.9162337662337663
+  ],
+  "macro_f1": 0.9065769555663516,
+  "valid_label_rate": 1.0
+}

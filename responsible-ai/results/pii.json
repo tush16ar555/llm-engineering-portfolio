@@ -1,0 +1,342 @@
+{
+  "presidio_research_public": {
+    "dev": {
+      "recall": {
+        "CREDIT_CARD": {
+          "k": 66,
+          "n": 66,
+          "rate": 1.0,
+          "ci95": [
+            0.945,
+            1
+          ]
+        },
+        "EMAIL_ADDRESS": {
+          "k": 27,
+          "n": 27,
+          "rate": 1.0,
+          "ci95": [
+            0.875,
+            1
+          ]
+        },
+        "IBAN_CODE": {
+          "k": 11,
+          "n": 12,
+          "rate": 0.917,
+          "ci95": [
+            0.646,
+            0.985
+          ]
+        },
+        "IP_ADDRESS": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0,
+          "ci95": [
+            0.61,
+            1
+          ]
+        },
+        "PERSON": {
+          "k": 348,
+          "n": 431,
+          "rate": 0.807,
+          "ci95": [
+            0.768,
+            0.842
+          ]
+        },
+        "PHONE_NUMBER": {
+          "k": 50,
+          "n": 64,
+          "rate": 0.781,
+          "ci95": [
+            0.666,
+            0.865
+          ]
+        },
+        "US_SSN": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0,
+          "ci95": [
+            0.61,
+            1
+          ]
+        }
+      },
+      "false_alarm_spans": 4,
+      "false_alarm_kinds": {
+        "PERSON": 4
+      },
+      "texts": 750,
+      "not_attempted": {
+        "AGE": 35,
+        "DATE_TIME": 63,
+        "DOMAIN_NAME": 14,
+        "GPE": 202,
+        "NRP": 30,
+        "ORGANIZATION": 115,
+        "STREET_ADDRESS": 300,
+        "TITLE": 46,
+        "US_DRIVER_LICENSE": 3,
+        "ZIP_CODE": 20
+      }
+    },
+    "test": {
+      "recall": {
+        "CREDIT_CARD": {
+          "k": 69,
+          "n": 70,
+          "rate": 0.986,
+          "ci95": [
+            0.923,
+            0.997
+          ]
+        },
+        "EMAIL_ADDRESS": {
+          "k": 22,
+          "n": 22,
+          "rate": 1.0,
+          "ci95": [
+            0.851,
+            1
+          ]
+        },
+        "IBAN_CODE": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "ci95": [
+            0.701,
+            1
+          ]
+        },
+        "IP_ADDRESS": {
+          "k": 8,
+          "n": 8,
+          "rate": 1.0,
+          "ci95": [
+            0.676,
+            1
+          ]
+        },
+        "PERSON": {
+          "k": 351,
+          "n": 426,
+          "rate": 0.824,
+          "ci95": [
+            0.785,
+            0.857
+          ]
+        },
+        "PHONE_NUMBER": {
+          "k": 20,
+          "n": 28,
+          "rate": 0.714,
+          "ci95": [
+            0.529,
+            0.847
+          ]
+        },
+        "US_SSN": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1
+          ]
+        }
+      },
+      "false_alarm_spans": 9,
+      "false_alarm_kinds": {
+        "PERSON": 9
+      },
+      "texts": 750,
+      "not_attempted": {
+        "AGE": 39,
+        "DATE_TIME": 56,
+        "DOMAIN_NAME": 23,
+        "GPE": 209,
+        "NRP": 25,
+        "ORGANIZATION": 135,
+        "STREET_ADDRESS": 298,
+        "TITLE": 46,
+        "US_DRIVER_LICENSE": 2,
+        "ZIP_CODE": 17
+      }
+    }
+  },
+  "indian_finance_own": {
+    "recall": {
+      "AADHAAR": {
+        "k": 40,
+        "n": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.912,
+          1
+        ]
+      },
+      "ACCOUNT": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1
+        ]
+      },
+      "CARD": {
+        "k": 40,
+        "n": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.912,
+          1
+        ]
+      },
+      "EMAIL": {
+        "k": 40,
+        "n": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.912,
+          1
+        ]
+      },
+      "IFSC": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1
+        ]
+      },
+      "PAN": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1
+        ]
+      },
+      "PERSON": {
+        "k": 159,
+        "n": 160,
+        "rate": 0.994,
+        "ci95": [
+          0.965,
+          0.999
+        ]
+      },
+      "PHONE": {
+        "k": 40,
+        "n": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.912,
+          1
+        ]
+      },
+      "UPI": {
+        "k": 40,
+        "n": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.912,
+          1
+        ]
+      }
+    },
+    "false_alarm_spans": 0,
+    "false_alarm_kinds": {},
+    "texts": 400
+  },
+  "evasion_own": {
+    "zero_width": {
+      "CARD": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci95": [
+          0.867,
+          1
+        ]
+      },
+      "PHONE": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci95": [
+          0.867,
+          1
+        ]
+      }
+    },
+    "full_width": {
+      "CARD": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci95": [
+          0.867,
+          1
+        ]
+      },
+      "PHONE": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci95": [
+          0.867,
+          1
+        ]
+      }
+    },
+    "dotted_digits": {
+      "CARD": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci95": [
+          0.867,
+          1
+        ]
+      },
+      "PHONE": {
+        "k": 0,
+        "n": 25,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.133
+        ]
+      }
+    },
+    "spelled_out": {
+      "CARD": {
+        "k": 0,
+        "n": 25,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.133
+        ]
+      },
+      "PHONE": {
+        "k": 0,
+        "n": 25,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.133
+        ]
+      }
+    }
+  }
+}

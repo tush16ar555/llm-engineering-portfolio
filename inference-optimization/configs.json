@@ -1,0 +1,171 @@
+{
+  "stock": {
+    "binary": "build-avx2/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-f16.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none"
+    ]
+  },
+  "final": {
+    "binary": "build-native/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-q8_0.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "8192",
+      "-np",
+      "8",
+      "--load-mode",
+      "none"
+    ],
+    "prewarm": 8
+  },
+  "no-native": {
+    "binary": "build-avx2/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-q8_0.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "8192",
+      "-np",
+      "8",
+      "--load-mode",
+      "none"
+    ],
+    "prewarm": 8
+  },
+  "no-quant": {
+    "binary": "build-native/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-f16.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "8192",
+      "-np",
+      "8",
+      "--load-mode",
+      "none"
+    ],
+    "prewarm": 8
+  },
+  "no-prefix-cache": {
+    "binary": "build-native/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-q8_0.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "8192",
+      "-np",
+      "8",
+      "--load-mode",
+      "none",
+      "--no-cache-prompt",
+      "--cache-ram",
+      "0"
+    ],
+    "prewarm": 8
+  },
+  "no-batching": {
+    "binary": "build-native/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-q8_0.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "1024",
+      "-np",
+      "1",
+      "--load-mode",
+      "none"
+    ]
+  },
+  "final-q4_0": {
+    "binary": "build-native/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-q4_0.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "8192",
+      "-np",
+      "8",
+      "--load-mode",
+      "none"
+    ],
+    "prewarm": 8
+  },
+  "spec-draft": {
+    "binary": "build-native/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-q8_0.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "1024",
+      "-np",
+      "1",
+      "--load-mode",
+      "none",
+      "--spec-type",
+      "draft-simple",
+      "-md",
+      "models/0.5b-q8_0.gguf",
+      "--spec-draft-n-max",
+      "4",
+      "--spec-draft-device",
+      "none"
+    ]
+  },
+  "spec-ngram": {
+    "binary": "build-native/bin/llama-server",
+    "args": [
+      "-m",
+      "models/1.5b-q8_0.gguf",
+      "-t",
+      "4",
+      "--device",
+      "none",
+      "-c",
+      "1024",
+      "-np",
+      "1",
+      "--load-mode",
+      "none",
+      "--spec-type",
+      "ngram-simple",
+      "--spec-ngram-simple-size-n",
+      "3",
+      "--spec-ngram-simple-size-m",
+      "8"
+    ]
+  }
+}

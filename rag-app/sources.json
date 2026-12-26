@@ -1,0 +1,20 @@
+{
+  "documents": [
+    {"id": "mf", "title": "Master Circular for Mutual Funds", "date": "2026-03", "file": "mf.pdf",
+     "page_url": "https://www.sebi.gov.in/legal/master-circulars/mar-2026/master-circular-for-mutual-funds_100491.html",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774024028162.pdf"},
+    {"id": "rta", "title": "Master Circular for Registrars to an Issue and Share Transfer Agents", "date": "2026-02", "file": "rta.pdf",
+     "page_url": "https://www.sebi.gov.in/legal/master-circulars/feb-2026/master-circular-for-registrars-to-an-issue-and-share-transfer-agents_99567.html",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770374720586.pdf"},
+    {"id": "ia", "title": "Master Circular for Investment Advisers", "date": "2026-02", "file": "ia.pdf",
+     "page_url": "https://www.sebi.gov.in/legal/master-circulars/feb-2026/master-circular-for-investment-advisers_99569.html",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770375291405.pdf"},
+    {"id": "pms", "title": "Master Circular for Portfolio Managers", "date": "2025-07", "file": "pms.pdf",
+     "page_url": "https://www.sebi.gov.in/legal/master-circulars/jul-2025/master-circular-for-portfolio-managers_95347.html",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752664428748.pdf"}
+  ],
+  "models": [
+    {"file": "qwen3-4b.gguf", "image": "ai/qwen3", "tag": "4b-instruct-2507-q4_K_M", "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"},
+    {"file": "nomic.gguf", "image": "ai/nomic-embed-text-v1.5", "tag": "137M", "sha256": "f7af6f66802f4df86eda10fe9bbcfc75c39562bed48ef6ace719a251cf1c2fdb"}
+  ]
+}

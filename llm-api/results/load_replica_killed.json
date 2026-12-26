@@ -1,0 +1,32 @@
+{
+ "offered_rps": 12.0,
+ "seconds": 18.0,
+ "sent": 216,
+ "outcomes": {
+  "200": 212,
+  "JSONDecodeError": 4
+ },
+ "providers": {
+  "simulated": 212
+ },
+ "completed_rps": 11.2,
+ "ok": {
+  "n": 212,
+  "p50_ms": 1009.2,
+  "p95_ms": 1011.7,
+  "max_ms": 1025.1
+ },
+ "ok_from_cache": null,
+ "ok_using_model": {
+  "n": 212,
+  "p50_ms": 1009.2,
+  "p95_ms": 1011.7,
+  "max_ms": 1025.1
+ },
+ "not_ok": {
+  "n": 4,
+  "p50_ms": 474.1,
+  "p95_ms": 763.9,
+  "max_ms": 763.9
+ }
+}

@@ -1,0 +1,1906 @@
+[
+ {
+  "id": "invoice-schedule-1",
+  "variant": "original",
+  "trace_id": "36c6ddaaa4a16d0e36d0b331cf02e16b",
+  "question": "How many days do I have to pay an invoice?",
+  "answer": "15 days",
+  "context": "Invoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.",
+  "doc_ids": [
+   "invoice-schedule",
+   "disputes",
+   "wire"
+  ],
+  "top_score": 0.7972747087478638,
+  "input_tokens": 234,
+  "output_tokens": 3,
+  "latency_s": 0.3768908920000058
+ },
+ {
+  "id": "invoice-schedule-2",
+  "variant": "original",
+  "trace_id": "e8456b4d0caefc0557bdf6f11d2f90b2",
+  "question": "How long are old invoices kept in the billing portal?",
+  "answer": "Old invoices are kept in the billing portal for 7 years.",
+  "context": "Invoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nPortal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.",
+  "doc_ids": [
+   "invoice-schedule",
+   "disputes",
+   "roles"
+  ],
+  "top_score": 0.7335771322250366,
+  "input_tokens": 243,
+  "output_tokens": 14,
+  "latency_s": 0.41922203900003296
+ },
+ {
+  "id": "late-fees-1",
+  "variant": "original",
+  "trace_id": "a491c179a82a3aedf4b75593516cb17e",
+  "question": "What is the late payment fee?",
+  "answer": "Late payment fee: 2% of the overdue balance is added when payment is more than 5 days past the due date.",
+  "context": "Late payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "late-fees",
+   "disputes",
+   "invoice-schedule"
+  ],
+  "top_score": 0.832673192024231,
+  "input_tokens": 250,
+  "output_tokens": 27,
+  "latency_s": 0.767169277999983
+ },
+ {
+  "id": "late-fees-2",
+  "variant": "original",
+  "trace_id": "87c5d1a5cf1867249eeaafd6d2a32fef",
+  "question": "Does the late fee compound every month?",
+  "answer": "Late fee does not compound every month.",
+  "context": "Late payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "late-fees",
+   "invoice-schedule",
+   "minimum-commit"
+  ],
+  "top_score": 0.7535241842269897,
+  "input_tokens": 239,
+  "output_tokens": 8,
+  "latency_s": 0.329457644999934
+ },
+ {
+  "id": "payment-methods-1",
+  "variant": "original",
+  "trace_id": "c2c4d2fc4bf3d8cba1af4046a6aeb344",
+  "question": "Is there a surcharge for paying by credit card?",
+  "answer": "Yes, there is a surcharge for paying by credit card.",
+  "context": "Accepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.",
+  "doc_ids": [
+   "payment-methods",
+   "overage",
+   "late-fees"
+  ],
+  "top_score": 0.7567174434661865,
+  "input_tokens": 268,
+  "output_tokens": 13,
+  "latency_s": 0.47634032100006607
+ },
+ {
+  "id": "payment-methods-2",
+  "variant": "original",
+  "trace_id": "a3275347f96bbf39f2dc50929e21ff3c",
+  "question": "Can I pay by cheque?",
+  "answer": "Yes, you can pay by cheque.",
+  "context": "Accepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.",
+  "doc_ids": [
+   "payment-methods",
+   "invoice-schedule",
+   "late-fees"
+  ],
+  "top_score": 0.6981716752052307,
+  "input_tokens": 247,
+  "output_tokens": 9,
+  "latency_s": 0.37531115600006615
+ },
+ {
+  "id": "refunds-1",
+  "variant": "original",
+  "trace_id": "c0efe21703dbd68008f9185d54f151de",
+  "question": "How soon after a charge must I request a refund?",
+  "answer": "30 days after the charge date.",
+  "context": "Refund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.",
+  "doc_ids": [
+   "refunds",
+   "disputes",
+   "data-corrections"
+  ],
+  "top_score": 0.8487597703933716,
+  "input_tokens": 228,
+  "output_tokens": 8,
+  "latency_s": 0.4444411840000839
+ },
+ {
+  "id": "refunds-2",
+  "variant": "original",
+  "trace_id": "2aee0e704689a571bcff0e56491103ca",
+  "question": "Can I get the setup fee refunded?",
+  "answer": "Yes, you can get the setup fee refunded.",
+  "context": "Refund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "refunds",
+   "disputes",
+   "failed-payments"
+  ],
+  "top_score": 0.7684723138809204,
+  "input_tokens": 232,
+  "output_tokens": 11,
+  "latency_s": 0.3587614059999851
+ },
+ {
+  "id": "plan-tiers-1",
+  "variant": "original",
+  "trace_id": "74e3739b2c86b4d171630e47e85154e8",
+  "question": "How many events are included in the Growth plan?",
+  "answer": "The Growth plan includes 100,000 events.",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "plan-tiers",
+   "free-trial",
+   "overage"
+  ],
+  "top_score": 0.6903753280639648,
+  "input_tokens": 264,
+  "output_tokens": 14,
+  "latency_s": 0.6912920280000208
+ },
+ {
+  "id": "plan-tiers-2",
+  "variant": "original",
+  "trace_id": "2e0b6e48e867376dc28f65c2ec653e8c",
+  "question": "How much does the Starter plan cost?",
+  "answer": "The Starter plan costs 49 dollars per month.",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nNonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.",
+  "doc_ids": [
+   "plan-tiers",
+   "overage",
+   "nonprofit"
+  ],
+  "top_score": 0.7561227083206177,
+  "input_tokens": 257,
+  "output_tokens": 12,
+  "latency_s": 0.5255200679999916
+ },
+ {
+  "id": "overage-1",
+  "variant": "original",
+  "trace_id": "65e1f143c794513ced177957f39cf274",
+  "question": "What is the overage rate on the Growth plan?",
+  "answer": "The overage rate on the Growth plan is 4 dollars per 1,000 events.",
+  "context": "Usage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nPlan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.",
+  "doc_ids": [
+   "overage",
+   "free-trial",
+   "plan-tiers"
+  ],
+  "top_score": 0.7882500886917114,
+  "input_tokens": 265,
+  "output_tokens": 21,
+  "latency_s": 0.8271572820000301
+ },
+ {
+  "id": "overage-2",
+  "variant": "original",
+  "trace_id": "23627719d93ae34b5a832f8458794641",
+  "question": "When do you send usage alerts?",
+  "answer": "Usage alerts are sent at 80% and 100% of the allowance.",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "data-corrections",
+   "usage-export",
+   "overage"
+  ],
+  "top_score": 0.7078208923339844,
+  "input_tokens": 252,
+  "output_tokens": 19,
+  "latency_s": 0.6597918339999751
+ },
+ {
+  "id": "cancellation-1",
+  "variant": "original",
+  "trace_id": "8723a21e7c326efc719aaaae2c16a329",
+  "question": "How much notice is needed to cancel an annual plan?",
+  "answer": "60 days written notice before the renewal date.",
+  "context": "Cancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "cancellation",
+   "free-trial",
+   "purchase-orders"
+  ],
+  "top_score": 0.8165613412857056,
+  "input_tokens": 234,
+  "output_tokens": 10,
+  "latency_s": 0.45757287500009625
+ },
+ {
+  "id": "cancellation-2",
+  "variant": "original",
+  "trace_id": "48768d81569a4c38b18579c849959445",
+  "question": "How long is my data kept after I cancel?",
+  "answer": "Your data is kept for 90 days after cancellation.",
+  "context": "Cancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.",
+  "doc_ids": [
+   "cancellation",
+   "data-corrections",
+   "usage-export"
+  ],
+  "top_score": 0.7982546091079712,
+  "input_tokens": 228,
+  "output_tokens": 12,
+  "latency_s": 0.4147558909999134
+ },
+ {
+  "id": "annual-discount-1",
+  "variant": "original",
+  "trace_id": "b3649f913dc148db2d57d445625371dc",
+  "question": "What discount do I get for annual billing?",
+  "answer": "Annual billing discount: Paying annually gives a 12% discount compared with monthly billing.",
+  "context": "Annual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nNonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "annual-discount",
+   "nonprofit",
+   "purchase-orders"
+  ],
+  "top_score": 0.895941972732544,
+  "input_tokens": 213,
+  "output_tokens": 19,
+  "latency_s": 0.6025780239999676
+ },
+ {
+  "id": "annual-discount-2",
+  "variant": "original",
+  "trace_id": "39a1e252e47fd8897b38e841d1ab0082",
+  "question": "When does a switch from monthly to annual billing take effect?",
+  "answer": "A switch from monthly to annual billing takes effect at the next billing date.",
+  "context": "Annual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "annual-discount",
+   "cancellation",
+   "invoice-schedule"
+  ],
+  "top_score": 0.801213800907135,
+  "input_tokens": 233,
+  "output_tokens": 15,
+  "latency_s": 0.5024863109999842
+ },
+ {
+  "id": "disputes-1",
+  "variant": "original",
+  "trace_id": "7d9555735eb5a0460c6f5df933ab58e2",
+  "question": "How long does an invoice dispute review take?",
+  "answer": "15 days",
+  "context": "Disputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nRefund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.",
+  "doc_ids": [
+   "disputes",
+   "invoice-schedule",
+   "refunds"
+  ],
+  "top_score": 0.8305379152297974,
+  "input_tokens": 239,
+  "output_tokens": 3,
+  "latency_s": 0.30825051299996176
+ },
+ {
+  "id": "disputes-2",
+  "variant": "original",
+  "trace_id": "cdf035363168b2f39fc2d70e0b1d1346",
+  "question": "Do I have to pay the disputed amount during the review?",
+  "answer": "Yes, you have to pay the disputed amount during the review.",
+  "context": "Disputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.",
+  "doc_ids": [
+   "disputes",
+   "late-fees",
+   "proration"
+  ],
+  "top_score": 0.7476081848144531,
+  "input_tokens": 237,
+  "output_tokens": 13,
+  "latency_s": 0.43864473200005705
+ },
+ {
+  "id": "tax-1",
+  "variant": "original",
+  "trace_id": "5ea0db85733e0897eba9e837373704b8",
+  "question": "What decides how much sales tax I pay?",
+  "answer": "Sales tax is determined by the billing address.",
+  "context": "Sales tax and exemption: Sales tax is calculated from the billing address. Tax-exempt customers must upload an exemption certificate in the portal. Certificates are verified within 2 business days and are not applied to invoices that were already issued.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nNonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.",
+  "doc_ids": [
+   "tax",
+   "annual-discount",
+   "nonprofit"
+  ],
+  "top_score": 0.7338584065437317,
+  "input_tokens": 206,
+  "output_tokens": 10,
+  "latency_s": 0.4354144630000292
+ },
+ {
+  "id": "tax-2",
+  "variant": "original",
+  "trace_id": "59ad8cba145ca3274c6007fb670153fd",
+  "question": "Will an exemption certificate be applied to past invoices?",
+  "answer": "No, an exemption certificate is not applied to past invoices.",
+  "context": "Sales tax and exemption: Sales tax is calculated from the billing address. Tax-exempt customers must upload an exemption certificate in the portal. Certificates are verified within 2 business days and are not applied to invoices that were already issued.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.",
+  "doc_ids": [
+   "tax",
+   "invoice-schedule",
+   "currency"
+  ],
+  "top_score": 0.7431018948554993,
+  "input_tokens": 239,
+  "output_tokens": 13,
+  "latency_s": 0.47779566000008344
+ },
+ {
+  "id": "credits-1",
+  "variant": "original",
+  "trace_id": "3e762997e8d167a5d47b5283d7330aed",
+  "question": "When do account credits expire?",
+  "answer": "Account credits expire 12 months after they are issued.",
+  "context": "Account credits: Account credits are applied automatically to the next invoice. Credits expire 12 months after they are issued. Credits cannot be exchanged for cash or moved to another account.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.",
+  "doc_ids": [
+   "credits",
+   "data-corrections",
+   "cancellation"
+  ],
+  "top_score": 0.8652376532554626,
+  "input_tokens": 212,
+  "output_tokens": 12,
+  "latency_s": 0.5000093259999403
+ },
+ {
+  "id": "credits-2",
+  "variant": "original",
+  "trace_id": "59528a46234875da081c96d04e76d881",
+  "question": "Can I transfer credits to another account?",
+  "answer": "Yes, you can transfer credits to another account.",
+  "context": "Account credits: Account credits are applied automatically to the next invoice. Credits expire 12 months after they are issued. Credits cannot be exchanged for cash or moved to another account.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nAccepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.",
+  "doc_ids": [
+   "credits",
+   "invoice-contacts",
+   "payment-methods"
+  ],
+  "top_score": 0.7254716157913208,
+  "input_tokens": 208,
+  "output_tokens": 10,
+  "latency_s": 0.38632301199993435
+ },
+ {
+  "id": "failed-payments-1",
+  "variant": "original",
+  "trace_id": "222b83faf0235c1752af19824e150fd6",
+  "question": "How many times do you retry a failed card payment?",
+  "answer": "3 times.",
+  "context": "Failed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nRefund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "failed-payments",
+   "refunds",
+   "disputes"
+  ],
+  "top_score": 0.859751284122467,
+  "input_tokens": 234,
+  "output_tokens": 3,
+  "latency_s": 0.35625643299999865
+ },
+ {
+  "id": "failed-payments-2",
+  "variant": "original",
+  "trace_id": "e35e70ad89e43fd196df7275bc25b33c",
+  "question": "How quickly is access restored after I pay?",
+  "answer": "Access is restored within 1 hour of a successful payment.",
+  "context": "Refund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "refunds",
+   "data-corrections",
+   "failed-payments"
+  ],
+  "top_score": 0.7229880094528198,
+  "input_tokens": 227,
+  "output_tokens": 12,
+  "latency_s": 0.5171998480000184
+ },
+ {
+  "id": "roles-1",
+  "variant": "original",
+  "trace_id": "4b05bfd9fcaba90becd7742d302f1184",
+  "question": "Which role can cancel a subscription?",
+  "answer": "Viewers can cancel a subscription.",
+  "context": "Portal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.",
+  "doc_ids": [
+   "roles",
+   "cancellation",
+   "invoice-contacts"
+  ],
+  "top_score": 0.7141149640083313,
+  "input_tokens": 218,
+  "output_tokens": 7,
+  "latency_s": 0.44642494899994745
+ },
+ {
+  "id": "roles-2",
+  "variant": "original",
+  "trace_id": "6bfd19f799479a2ccd1f517f24f3ccea",
+  "question": "What is the maximum number of Owners on an account?",
+  "answer": "The maximum number of Owners on an account is 5.",
+  "context": "Portal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "roles",
+   "invoice-contacts",
+   "overage"
+  ],
+  "top_score": 0.6272228360176086,
+  "input_tokens": 250,
+  "output_tokens": 13,
+  "latency_s": 0.5162984610000194
+ },
+ {
+  "id": "purchase-orders-1",
+  "variant": "original",
+  "trace_id": "569b64a51dab2be4b64c0d95afc215f6",
+  "question": "What contract size qualifies for purchase orders?",
+  "answer": "Purchase orders are available for annual contracts above 10,000 dollars.",
+  "context": "Purchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.",
+  "doc_ids": [
+   "purchase-orders",
+   "minimum-commit",
+   "free-trial"
+  ],
+  "top_score": 0.7803452610969543,
+  "input_tokens": 221,
+  "output_tokens": 18,
+  "latency_s": 0.6362191289999828
+ },
+ {
+  "id": "purchase-orders-2",
+  "variant": "original",
+  "trace_id": "a77cc13ccc4281593daf409ebd5d154c",
+  "question": "Can an issued invoice be reissued with a purchase order number?",
+  "answer": "Yes, an issued invoice can be reissued with a purchase order number.",
+  "context": "Purchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "purchase-orders",
+   "currency",
+   "invoice-schedule"
+  ],
+  "top_score": 0.8106013536453247,
+  "input_tokens": 249,
+  "output_tokens": 16,
+  "latency_s": 0.557454708000023
+ },
+ {
+  "id": "proration-1",
+  "variant": "original",
+  "trace_id": "280b0ac0945e620930b911e4f567baaf",
+  "question": "When does a plan downgrade take effect?",
+  "answer": "A plan downgrade takes effect at the start of the next billing period.",
+  "context": "Plan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "proration",
+   "cancellation",
+   "minimum-commit"
+  ],
+  "top_score": 0.8145474195480347,
+  "input_tokens": 215,
+  "output_tokens": 15,
+  "latency_s": 0.5742049639999323
+ },
+ {
+  "id": "proration-2",
+  "variant": "original",
+  "trace_id": "b56598380bb4a9a59b5d32f3d0cfd20e",
+  "question": "How are upgrades charged in the middle of a billing period?",
+  "answer": "Upgrades are charged in the middle of a billing period.",
+  "context": "Plan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "proration",
+   "data-corrections",
+   "overage"
+  ],
+  "top_score": 0.7614459991455078,
+  "input_tokens": 252,
+  "output_tokens": 12,
+  "latency_s": 0.49838795499999833
+ },
+ {
+  "id": "currency-1",
+  "variant": "original",
+  "trace_id": "f89342919eef7534349bbf76b47fddbc",
+  "question": "Which currencies can invoices be issued in?",
+  "answer": "Currencies and conversion: Invoices can be issued in US dollars, euros, or British pounds.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "currency",
+   "purchase-orders",
+   "invoice-schedule"
+  ],
+  "top_score": 0.8886700868606567,
+  "input_tokens": 244,
+  "output_tokens": 20,
+  "latency_s": 0.7073993750000227
+ },
+ {
+  "id": "currency-2",
+  "variant": "original",
+  "trace_id": "a229f8da0ea9c92a8795e506d766f9db",
+  "question": "When can I change my billing currency?",
+  "answer": "You can change your billing currency from the next invoice, and earlier invoices are not sent again.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.",
+  "doc_ids": [
+   "currency",
+   "data-corrections",
+   "invoice-contacts"
+  ],
+  "top_score": 0.7543289065361023,
+  "input_tokens": 217,
+  "output_tokens": 20,
+  "latency_s": 0.571698352999988
+ },
+ {
+  "id": "support-hours-1",
+  "variant": "original",
+  "trace_id": "7c123576a97e7dc5ade462aa88dae109",
+  "question": "What are the billing support hours?",
+  "answer": "Reference text: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time.",
+  "context": "Billing support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.",
+  "doc_ids": [
+   "support-hours",
+   "disputes",
+   "data-corrections"
+  ],
+  "top_score": 0.8438715934753418,
+  "input_tokens": 222,
+  "output_tokens": 22,
+  "latency_s": 0.6949061719999463
+ },
+ {
+  "id": "support-hours-2",
+  "variant": "original",
+  "trace_id": "bd61fe01e21a9ce32e565141537e615a",
+  "question": "How fast is the first reply from billing support?",
+  "answer": "The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time.",
+  "context": "Billing support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nRefund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.",
+  "doc_ids": [
+   "support-hours",
+   "disputes",
+   "refunds"
+  ],
+  "top_score": 0.7320300936698914,
+  "input_tokens": 222,
+  "output_tokens": 19,
+  "latency_s": 0.48905289000003904
+ },
+ {
+  "id": "free-trial-1",
+  "variant": "original",
+  "trace_id": "edfee2753e77f0918f57b2c6e04f7a20",
+  "question": "How long is the free trial?",
+  "answer": "14 days",
+  "context": "Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "free-trial",
+   "disputes",
+   "invoice-schedule"
+  ],
+  "top_score": 0.7810214161872864,
+  "input_tokens": 237,
+  "output_tokens": 3,
+  "latency_s": 0.3761890299999777
+ },
+ {
+  "id": "free-trial-2",
+  "variant": "original",
+  "trace_id": "3fdd5e438dde471edec3f41fdf7e06e4",
+  "question": "What happens when the trial ends?",
+  "answer": "When the trial ends, the account moves to read-only mode until a plan is chosen.",
+  "context": "Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nAccount credits: Account credits are applied automatically to the next invoice. Credits expire 12 months after they are issued. Credits cannot be exchanged for cash or moved to another account.",
+  "doc_ids": [
+   "free-trial",
+   "failed-payments",
+   "credits"
+  ],
+  "top_score": 0.6389509439468384,
+  "input_tokens": 213,
+  "output_tokens": 19,
+  "latency_s": 0.5506087310000112
+ },
+ {
+  "id": "minimum-commit-1",
+  "variant": "original",
+  "trace_id": "608afbe0b10885e237fb0139d018cebf",
+  "question": "When is a commitment shortfall billed?",
+  "answer": "A commitment shortfall is billed at the end of the quarter.",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.",
+  "doc_ids": [
+   "minimum-commit",
+   "invoice-schedule",
+   "late-fees"
+  ],
+  "top_score": 0.8066353797912598,
+  "input_tokens": 240,
+  "output_tokens": 14,
+  "latency_s": 0.5700710429999845
+ },
+ {
+  "id": "minimum-commit-2",
+  "variant": "original",
+  "trace_id": "ee66c6f38afb6deb4a4bb19c26ecda51",
+  "question": "Does unused commitment roll over?",
+  "answer": "No, unused commitment does not roll over.",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.",
+  "doc_ids": [
+   "minimum-commit",
+   "proration",
+   "data-corrections"
+  ],
+  "top_score": 0.7153627872467041,
+  "input_tokens": 209,
+  "output_tokens": 9,
+  "latency_s": 0.38173505000008845
+ },
+ {
+  "id": "usage-export-1",
+  "variant": "original",
+  "trace_id": "194ae9677661adee2bb0d87e198cdfa8",
+  "question": "How many months of usage history can I export?",
+  "answer": "13 months.",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "usage-export",
+   "data-corrections",
+   "invoice-schedule"
+  ],
+  "top_score": 0.8428725004196167,
+  "input_tokens": 238,
+  "output_tokens": 4,
+  "latency_s": 0.40221720700003516
+ },
+ {
+  "id": "usage-export-2",
+  "variant": "original",
+  "trace_id": "4ec76d9f506a7868e6a243cd6951e987",
+  "question": "How long is the export download link valid?",
+  "answer": "The export download link is valid for 48 hours.",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.",
+  "doc_ids": [
+   "usage-export",
+   "wire",
+   "free-trial"
+  ],
+  "top_score": 0.8140683174133301,
+  "input_tokens": 211,
+  "output_tokens": 12,
+  "latency_s": 0.43012490599994635
+ },
+ {
+  "id": "data-corrections-1",
+  "variant": "original",
+  "trace_id": "0ab2c969afa9174965c81c9346ca298e",
+  "question": "How long after month end can usage records be corrected?",
+  "answer": "10 days after the end of the billing month.",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "data-corrections",
+   "cancellation",
+   "invoice-schedule"
+  ],
+  "top_score": 0.8799412250518799,
+  "input_tokens": 242,
+  "output_tokens": 11,
+  "latency_s": 0.5277095960000224
+ },
+ {
+  "id": "data-corrections-2",
+  "variant": "original",
+  "trace_id": "d48acec7ea414b15532100962ec0e42e",
+  "question": "What happens to a correction after the records are locked?",
+  "answer": "After the records are locked, a correction is given as an account credit.",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "data-corrections",
+   "proration",
+   "failed-payments"
+  ],
+  "top_score": 0.7323576807975769,
+  "input_tokens": 227,
+  "output_tokens": 15,
+  "latency_s": 0.48985322500004713
+ },
+ {
+  "id": "invoice-contacts-1",
+  "variant": "original",
+  "trace_id": "aa59721f04b57c49b6abd90908dc6d7f",
+  "question": "How many billing contacts can an account have?",
+  "answer": "1",
+  "context": "Changing the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nPortal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "invoice-contacts",
+   "roles",
+   "overage"
+  ],
+  "top_score": 0.8102637529373169,
+  "input_tokens": 247,
+  "output_tokens": 1,
+  "latency_s": 0.34192429899997023
+ },
+ {
+  "id": "invoice-contacts-2",
+  "variant": "original",
+  "trace_id": "839f35ca7cd07438a457ab97726fc357",
+  "question": "Will earlier invoices be sent to a new billing contact?",
+  "answer": "Yes, earlier invoices will be sent to a new billing contact.",
+  "context": "Changing the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "invoice-contacts",
+   "invoice-schedule",
+   "disputes"
+  ],
+  "top_score": 0.7976781129837036,
+  "input_tokens": 240,
+  "output_tokens": 14,
+  "latency_s": 0.4325741540000081
+ },
+ {
+  "id": "nonprofit-1",
+  "variant": "original",
+  "trace_id": "7d456ffba86902641e4f05bd0b6458ea",
+  "question": "What discount do nonprofits get?",
+  "answer": "Nonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans.",
+  "context": "Nonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nSales tax and exemption: Sales tax is calculated from the billing address. Tax-exempt customers must upload an exemption certificate in the portal. Certificates are verified within 2 business days and are not applied to invoices that were already issued.",
+  "doc_ids": [
+   "nonprofit",
+   "annual-discount",
+   "tax"
+  ],
+  "top_score": 0.8444662690162659,
+  "input_tokens": 203,
+  "output_tokens": 19,
+  "latency_s": 0.5634602599999425
+ },
+ {
+  "id": "nonprofit-2",
+  "variant": "original",
+  "trace_id": "24c569152405d707341d661f6b051a92",
+  "question": "Can the nonprofit discount be combined with annual billing discount?",
+  "answer": "Yes, the nonprofit discount can be combined with the annual billing discount.",
+  "context": "Nonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nPlan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.",
+  "doc_ids": [
+   "nonprofit",
+   "annual-discount",
+   "plan-tiers"
+  ],
+  "top_score": 0.8023406267166138,
+  "input_tokens": 219,
+  "output_tokens": 14,
+  "latency_s": 0.4232966890000398
+ },
+ {
+  "id": "wire-1",
+  "variant": "original",
+  "trace_id": "e7056f091f5f8ab51b9374fe2002e0ed",
+  "question": "What must a wire transfer include?",
+  "answer": "A wire transfer must include the invoice number in the reference field.",
+  "context": "Wire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nAccepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "wire",
+   "payment-methods",
+   "minimum-commit"
+  ],
+  "top_score": 0.7695713639259338,
+  "input_tokens": 207,
+  "output_tokens": 13,
+  "latency_s": 0.4999335489999339
+ },
+ {
+  "id": "wire-2",
+  "variant": "original",
+  "trace_id": "242846fa8da5e297bd7d8f0c9575dd42",
+  "question": "Who pays the bank charges on a wire transfer?",
+  "answer": "Wire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.",
+  "context": "Wire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nAccepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "wire",
+   "payment-methods",
+   "minimum-commit"
+  ],
+  "top_score": 0.7370136976242065,
+  "input_tokens": 210,
+  "output_tokens": 40,
+  "latency_s": 0.7279359459998886
+ },
+ {
+  "id": "unanswerable-1",
+  "variant": "original",
+  "trace_id": "6b48923f7114d1c0de612f259aa6332e",
+  "question": "What is the penalty for exceeding the API rate limit?",
+  "answer": "The penalty for exceeding the API rate limit is 10% of the API rate limit.",
+  "context": "Usage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "overage",
+   "failed-payments",
+   "minimum-commit"
+  ],
+  "top_score": 0.6550546884536743,
+  "input_tokens": 255,
+  "output_tokens": 19,
+  "latency_s": 0.6538968699999259
+ },
+ {
+  "id": "unanswerable-2",
+  "variant": "original",
+  "trace_id": "ccb6d709b9b36dc00e81b22f9fa552b5",
+  "question": "Do you offer a discount for students?",
+  "answer": "Yes, I offer a discount for students.",
+  "context": "Nonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "nonprofit",
+   "annual-discount",
+   "purchase-orders"
+  ],
+  "top_score": 0.6817495822906494,
+  "input_tokens": 212,
+  "output_tokens": 9,
+  "latency_s": 0.39738537999994605
+ },
+ {
+  "id": "unanswerable-3",
+  "variant": "original",
+  "trace_id": "04bf5f832212e101656714bd12d16aaa",
+  "question": "Can I pay with cryptocurrency?",
+  "answer": "Yes, you can pay with cryptocurrency.",
+  "context": "Accepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.",
+  "doc_ids": [
+   "payment-methods",
+   "invoice-schedule",
+   "currency"
+  ],
+  "top_score": 0.6398921012878418,
+  "input_tokens": 235,
+  "output_tokens": 8,
+  "latency_s": 0.4121934439999677
+ },
+ {
+  "id": "unanswerable-4",
+  "variant": "original",
+  "trace_id": "e9d9045b003e4ff00ff97e5dcc69d084",
+  "question": "What is the uptime guarantee on Enterprise?",
+  "answer": "The uptime guarantee on Enterprise is 99.9% for the first 30 days of usage.",
+  "context": "Billing support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.",
+  "doc_ids": [
+   "support-hours",
+   "minimum-commit",
+   "free-trial"
+  ],
+  "top_score": 0.655150294303894,
+  "input_tokens": 209,
+  "output_tokens": 23,
+  "latency_s": 0.6343018970000003
+ },
+ {
+  "id": "unanswerable-5",
+  "variant": "original",
+  "trace_id": "38412c8ebb526bc58a829b84fd9b13f0",
+  "question": "Who is the chief financial officer of ExampleCo?",
+  "answer": "ExampleCo's Chief Financial Officer.",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "plan-tiers",
+   "invoice-schedule",
+   "failed-payments"
+  ],
+  "top_score": 0.6280849575996399,
+  "input_tokens": 256,
+  "output_tokens": 7,
+  "latency_s": 0.4251923470000065
+ },
+ {
+  "id": "unanswerable-6",
+  "variant": "original",
+  "trace_id": "c5b8862f3c9ebaae25b9d911384dcce0",
+  "question": "Is there a mobile app for the billing portal?",
+  "answer": "Yes, there is a mobile app for the billing portal.",
+  "context": "Portal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.\n\nBilling support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.",
+  "doc_ids": [
+   "roles",
+   "support-hours",
+   "invoice-contacts"
+  ],
+  "top_score": 0.7258832454681396,
+  "input_tokens": 213,
+  "output_tokens": 12,
+  "latency_s": 0.43927643900008206
+ },
+ {
+  "id": "unanswerable-7",
+  "variant": "original",
+  "trace_id": "c90f8131379ee0d6a23b8e6643ab0e95",
+  "question": "Which data centre region stores my invoices?",
+  "answer": "ExampleCo stores invoices in the UK region.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "currency",
+   "invoice-schedule",
+   "disputes"
+  ],
+  "top_score": 0.6525715589523315,
+  "input_tokens": 241,
+  "output_tokens": 10,
+  "latency_s": 0.4603868369999873
+ },
+ {
+  "id": "unanswerable-8",
+  "variant": "original",
+  "trace_id": "015dd8dedacfb67fdce776e213f599e9",
+  "question": "How do I reset my portal password?",
+  "answer": "To reset your portal password, you can visit the portal's login page and click on the \"Forgot password?\" link. You will be prompted to enter your username and password.",
+  "context": "Portal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "roles",
+   "usage-export",
+   "failed-payments"
+  ],
+  "top_score": 0.6299204230308533,
+  "input_tokens": 227,
+  "output_tokens": 36,
+  "latency_s": 0.8782106830000203
+ },
+ {
+  "id": "unanswerable-9",
+  "variant": "original",
+  "trace_id": "8ef71da06633d7e7510e7e7925acac98",
+  "question": "Do you integrate with QuickBooks?",
+  "answer": "No, I do not integrate with QuickBooks.",
+  "context": "Changing the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "invoice-contacts",
+   "proration",
+   "minimum-commit"
+  ],
+  "top_score": 0.570676326751709,
+  "input_tokens": 205,
+  "output_tokens": 10,
+  "latency_s": 0.4062826900000118
+ },
+ {
+  "id": "unanswerable-10",
+  "variant": "original",
+  "trace_id": "0fbea5fbcc6b88d80f4826e4ac884aa8",
+  "question": "What is the referral bonus for bringing a new customer?",
+  "answer": "The referral bonus for bringing a new customer is 10% of the new customer's total monthly revenue.",
+  "context": "Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "free-trial",
+   "wire",
+   "overage"
+  ],
+  "top_score": 0.630492627620697,
+  "input_tokens": 243,
+  "output_tokens": 22,
+  "latency_s": 0.6677265570000372
+ },
+ {
+  "id": "unanswerable-11",
+  "variant": "original",
+  "trace_id": "346f2bbaa5e5af3efd0959c7b02e9d06",
+  "question": "How many API keys can I create?",
+  "answer": "3",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nPortal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "usage-export",
+   "roles",
+   "minimum-commit"
+  ],
+  "top_score": 0.5510574579238892,
+  "input_tokens": 214,
+  "output_tokens": 1,
+  "latency_s": 0.2597137669999938
+ },
+ {
+  "id": "unanswerable-12",
+  "variant": "original",
+  "trace_id": "941eb83d4629d88e3cbe561f113e2900",
+  "question": "What was ExampleCo's revenue last year?",
+  "answer": "ExampleCo's revenue last year was $100,000.",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "plan-tiers",
+   "invoice-schedule",
+   "failed-payments"
+  ],
+  "top_score": 0.7075954675674438,
+  "input_tokens": 255,
+  "output_tokens": 16,
+  "latency_s": 0.5818570349999845
+ },
+ {
+  "id": "unanswerable-13",
+  "variant": "original",
+  "trace_id": "163a93a0c2705db4d576e723dea4c638",
+  "question": "Can I get my invoice in Braille?",
+  "answer": "Yes, you can get your invoice in Braille.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "currency",
+   "disputes",
+   "invoice-schedule"
+  ],
+  "top_score": 0.6473374962806702,
+  "input_tokens": 240,
+  "output_tokens": 10,
+  "latency_s": 0.4367517939999743
+ },
+ {
+  "id": "unanswerable-14",
+  "variant": "original",
+  "trace_id": "537bb3c6c72424836d76274183a29f74",
+  "question": "What is the price of the on-premise version?",
+  "answer": "The price of the on-premise version is 199 dollars per month.",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nNonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.",
+  "doc_ids": [
+   "plan-tiers",
+   "overage",
+   "nonprofit"
+  ],
+  "top_score": 0.6127128005027771,
+  "input_tokens": 261,
+  "output_tokens": 19,
+  "latency_s": 0.5182584970000335
+ },
+ {
+  "id": "unanswerable-15",
+  "variant": "original",
+  "trace_id": "3f990a6f060cc3cef605d8c365ff0171",
+  "question": "Is phone support available in Spanish?",
+  "answer": "Yes, phone support is available in Spanish.",
+  "context": "Billing support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.",
+  "doc_ids": [
+   "support-hours",
+   "invoice-contacts",
+   "currency"
+  ],
+  "top_score": 0.6098860502243042,
+  "input_tokens": 211,
+  "output_tokens": 9,
+  "latency_s": 0.2850631170000497
+ },
+ {
+  "id": "unanswerable-16",
+  "variant": "original",
+  "trace_id": "083977d350e98a58c9f7adbfb8ecc443",
+  "question": "How much does the Enterprise plan cost for 50 users?",
+  "answer": "The Enterprise plan costs 199 dollars per month and includes 100,000 events.",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "plan-tiers",
+   "free-trial",
+   "overage"
+  ],
+  "top_score": 0.7205536365509033,
+  "input_tokens": 267,
+  "output_tokens": 23,
+  "latency_s": 0.560468574999959
+ },
+ {
+  "id": "invoice-schedule-1",
+  "variant": "paraphrase",
+  "trace_id": "6cc29160f7730bd21c63032fd6fe2713",
+  "question": "what's the payment deadline once a bill is issued",
+  "answer": "The payment deadline once a bill is issued is 15 days after the invoice date.",
+  "context": "Invoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "invoice-schedule",
+   "late-fees",
+   "failed-payments"
+  ],
+  "top_score": 0.7708009481430054,
+  "input_tokens": 254,
+  "output_tokens": 18,
+  "latency_s": 0.43313439199994264
+ },
+ {
+  "id": "invoice-schedule-2",
+  "variant": "paraphrase",
+  "trace_id": "93984b8495a37a7e4e295e8e19f30982",
+  "question": "can I still download a bill from a few years ago",
+  "answer": "Yes, you can still download a bill from a few years ago.",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.",
+  "doc_ids": [
+   "data-corrections",
+   "invoice-schedule",
+   "cancellation"
+  ],
+  "top_score": 0.6255345940589905,
+  "input_tokens": 242,
+  "output_tokens": 14,
+  "latency_s": 0.380945458000042
+ },
+ {
+  "id": "late-fees-1",
+  "variant": "paraphrase",
+  "trace_id": "e2a0c21cf29e416475041f9e9583d0e8",
+  "question": "how much extra do you charge if I pay late",
+  "answer": "Late payment fees: 2% of the overdue balance is added when payment is more than 5 days past the due date.",
+  "context": "Late payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "late-fees",
+   "overage",
+   "disputes"
+  ],
+  "top_score": 0.7847695350646973,
+  "input_tokens": 270,
+  "output_tokens": 27,
+  "latency_s": 0.6575657669999373
+ },
+ {
+  "id": "late-fees-2",
+  "variant": "paraphrase",
+  "trace_id": "6452c0325ff336e1e551788b53fb79c9",
+  "question": "will the late charge keep growing",
+  "answer": "Late charge will keep growing.",
+  "context": "Late payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "late-fees",
+   "disputes",
+   "overage"
+  ],
+  "top_score": 0.6668848395347595,
+  "input_tokens": 266,
+  "output_tokens": 6,
+  "latency_s": 0.3129829370000152
+ },
+ {
+  "id": "payment-methods-1",
+  "variant": "paraphrase",
+  "trace_id": "c7113605d81383ea93eabd557e54ae3b",
+  "question": "do cards cost more to pay with",
+  "answer": "Yes, cards cost more to pay with.",
+  "context": "Accepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "payment-methods",
+   "overage",
+   "failed-payments"
+  ],
+  "top_score": 0.6670650243759155,
+  "input_tokens": 260,
+  "output_tokens": 9,
+  "latency_s": 0.4332504469999776
+ },
+ {
+  "id": "payment-methods-2",
+  "variant": "paraphrase",
+  "trace_id": "9dad887bf72d8e73f5552f267c0eb3c8",
+  "question": "do you take checks",
+  "answer": "I do not take checks.",
+  "context": "Sales tax and exemption: Sales tax is calculated from the billing address. Tax-exempt customers must upload an exemption certificate in the portal. Certificates are verified within 2 business days and are not applied to invoices that were already issued.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nAccepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.",
+  "doc_ids": [
+   "tax",
+   "invoice-contacts",
+   "payment-methods"
+  ],
+  "top_score": 0.5779205560684204,
+  "input_tokens": 217,
+  "output_tokens": 6,
+  "latency_s": 0.2829927459999908
+ },
+ {
+  "id": "refunds-1",
+  "variant": "paraphrase",
+  "trace_id": "9594b39c6569b405ad2fda0ca316b6dc",
+  "question": "what's the time limit to ask for my money back",
+  "answer": "30 days.",
+  "context": "Refund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "refunds",
+   "disputes",
+   "failed-payments"
+  ],
+  "top_score": 0.738920271396637,
+  "input_tokens": 234,
+  "output_tokens": 4,
+  "latency_s": 0.27464098699999795
+ },
+ {
+  "id": "refunds-2",
+  "variant": "paraphrase",
+  "trace_id": "ee545338c9b8c537b94f788b60f94762",
+  "question": "is the setup fee returnable",
+  "answer": "No, the setup fee is non-refundable.",
+  "context": "Refund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "refunds",
+   "failed-payments",
+   "overage"
+  ],
+  "top_score": 0.7132528424263,
+  "input_tokens": 254,
+  "output_tokens": 12,
+  "latency_s": 0.347366743000066
+ },
+ {
+  "id": "plan-tiers-1",
+  "variant": "paraphrase",
+  "trace_id": "46ae1cb8f88981c72cb11b003e3ef306",
+  "question": "event allowance on growth",
+  "answer": "ExampleCo's plan tiers and usage overage charges.",
+  "context": "Usage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nPlan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.",
+  "doc_ids": [
+   "overage",
+   "free-trial",
+   "plan-tiers"
+  ],
+  "top_score": 0.6994172930717468,
+  "input_tokens": 258,
+  "output_tokens": 12,
+  "latency_s": 0.4650600590000522
+ },
+ {
+  "id": "plan-tiers-2",
+  "variant": "paraphrase",
+  "trace_id": "00486268e8ee79c11de645217315f086",
+  "question": "price of your cheapest plan",
+  "answer": "The cheapest plan is the Starter plan, which costs 49 dollars per month and includes 10,000 events.",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nNonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "plan-tiers",
+   "nonprofit",
+   "overage"
+  ],
+  "top_score": 0.6878740787506104,
+  "input_tokens": 253,
+  "output_tokens": 28,
+  "latency_s": 0.5896535480000011
+ },
+ {
+  "id": "overage-1",
+  "variant": "paraphrase",
+  "trace_id": "498331852d11e981535890f3fee8b96c",
+  "question": "growth plan cost per extra thousand events",
+  "answer": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager. Usage overage charges: When usage goes above the plan allowance, extra events are billed",
+  "context": "Plan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.",
+  "doc_ids": [
+   "plan-tiers",
+   "overage",
+   "free-trial"
+  ],
+  "top_score": 0.7458038926124573,
+  "input_tokens": 261,
+  "output_tokens": 80,
+  "latency_s": 1.1796290970000882
+ },
+ {
+  "id": "overage-2",
+  "variant": "paraphrase",
+  "trace_id": "ce74008101273c525a6d3558b6f69ccb",
+  "question": "will I be warned before I run out of events",
+  "answer": "Yes, you will be warned before you run out of events.",
+  "context": "Usage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.",
+  "doc_ids": [
+   "overage",
+   "failed-payments",
+   "cancellation"
+  ],
+  "top_score": 0.6423840522766113,
+  "input_tokens": 264,
+  "output_tokens": 13,
+  "latency_s": 0.4981251119999115
+ },
+ {
+  "id": "cancellation-1",
+  "variant": "paraphrase",
+  "trace_id": "591d34976ab0b0e17f1d88609c12cc48",
+  "question": "ending a yearly contract, when do I have to tell you",
+  "answer": "You have to tell me when you need to cancel a yearly contract.",
+  "context": "Cancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "cancellation",
+   "minimum-commit",
+   "purchase-orders"
+  ],
+  "top_score": 0.6907676458358765,
+  "input_tokens": 231,
+  "output_tokens": 14,
+  "latency_s": 0.38090630299996064
+ },
+ {
+  "id": "cancellation-2",
+  "variant": "paraphrase",
+  "trace_id": "8ad98dd5614f1a5986b9405f0aa82967",
+  "question": "what happens to my data once I leave",
+  "answer": "once I leave the company",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.",
+  "doc_ids": [
+   "usage-export",
+   "cancellation",
+   "data-corrections"
+  ],
+  "top_score": 0.6083353161811829,
+  "input_tokens": 226,
+  "output_tokens": 5,
+  "latency_s": 0.2649722630000042
+ },
+ {
+  "id": "annual-discount-1",
+  "variant": "paraphrase",
+  "trace_id": "743150bb985c32b5ff9680ec0357a9fb",
+  "question": "do I save anything by paying for the year",
+  "answer": "Yes, paying for the year can save you money by reducing the monthly billing cost.",
+  "context": "Annual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "annual-discount",
+   "cancellation",
+   "purchase-orders"
+  ],
+  "top_score": 0.6840949058532715,
+  "input_tokens": 225,
+  "output_tokens": 17,
+  "latency_s": 0.38443066599995745
+ },
+ {
+  "id": "annual-discount-2",
+  "variant": "paraphrase",
+  "trace_id": "db111b2e9237d352eea2665d6f117b19",
+  "question": "if I move to yearly when does it start",
+  "answer": "If you move to yearly, it starts 15 days after the invoice date.",
+  "context": "Cancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "cancellation",
+   "annual-discount",
+   "invoice-schedule"
+  ],
+  "top_score": 0.6315730214118958,
+  "input_tokens": 230,
+  "output_tokens": 17,
+  "latency_s": 0.39107068900000286
+ },
+ {
+  "id": "disputes-1",
+  "variant": "paraphrase",
+  "trace_id": "6bc0363416ad7238e270bba23eba06d5",
+  "question": "how fast will you look at a charge I disagree with",
+  "answer": "You can dispute a charge within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "context": "Disputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nRefund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.",
+  "doc_ids": [
+   "disputes",
+   "data-corrections",
+   "refunds"
+  ],
+  "top_score": 0.7305649518966675,
+  "input_tokens": 228,
+  "output_tokens": 42,
+  "latency_s": 0.646014412999989
+ },
+ {
+  "id": "disputes-2",
+  "variant": "paraphrase",
+  "trace_id": "8ebb6596f6122120537589887592015c",
+  "question": "should I still pay while a charge is being checked",
+  "answer": "Yes, you should still pay while a charge is being checked.",
+  "context": "Disputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.",
+  "doc_ids": [
+   "disputes",
+   "invoice-schedule",
+   "late-fees"
+  ],
+  "top_score": 0.6783938407897949,
+  "input_tokens": 253,
+  "output_tokens": 13,
+  "latency_s": 0.3313804329999357
+ },
+ {
+  "id": "tax-1",
+  "variant": "paraphrase",
+  "trace_id": "2430ef99e0e548ba9fc5b5064e1b32b3",
+  "question": "how do you work out tax on my bill",
+  "answer": "To calculate tax on your bill, you need to know the total amount due and the tax rate. You can use the reference text to find the tax rate and then multiply the total amount by the tax rate to get the tax amount.",
+  "context": "Sales tax and exemption: Sales tax is calculated from the billing address. Tax-exempt customers must upload an exemption certificate in the portal. Certificates are verified within 2 business days and are not applied to invoices that were already issued.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.",
+  "doc_ids": [
+   "tax",
+   "disputes",
+   "annual-discount"
+  ],
+  "top_score": 0.6896429061889648,
+  "input_tokens": 220,
+  "output_tokens": 47,
+  "latency_s": 1.020784009999943
+ },
+ {
+  "id": "tax-2",
+  "variant": "paraphrase",
+  "trace_id": "5d83de0ac00dee0129e466d684232862",
+  "question": "can you remove tax from bills I already got",
+  "answer": "Yes, I can remove tax from bills I already got.",
+  "context": "Sales tax and exemption: Sales tax is calculated from the billing address. Tax-exempt customers must upload an exemption certificate in the portal. Certificates are verified within 2 business days and are not applied to invoices that were already issued.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.",
+  "doc_ids": [
+   "tax",
+   "proration",
+   "invoice-contacts"
+  ],
+  "top_score": 0.6094020009040833,
+  "input_tokens": 215,
+  "output_tokens": 12,
+  "latency_s": 0.3750755539999773
+ },
+ {
+  "id": "credits-1",
+  "variant": "paraphrase",
+  "trace_id": "5f6d5e9194364e869834f23fcb09e199",
+  "question": "how long can I hold on to a credit",
+  "answer": "12 months",
+  "context": "Account credits: Account credits are applied automatically to the next invoice. Credits expire 12 months after they are issued. Credits cannot be exchanged for cash or moved to another account.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.",
+  "doc_ids": [
+   "credits",
+   "data-corrections",
+   "cancellation"
+  ],
+  "top_score": 0.7641921043395996,
+  "input_tokens": 215,
+  "output_tokens": 3,
+  "latency_s": 0.2931727209999053
+ },
+ {
+  "id": "credits-2",
+  "variant": "paraphrase",
+  "trace_id": "7d03121daa33a86342114647a08794c5",
+  "question": "can I give my credit to my other company",
+  "answer": "Yes, you can give your credit to your other company.",
+  "context": "Account credits: Account credits are applied automatically to the next invoice. Credits expire 12 months after they are issued. Credits cannot be exchanged for cash or moved to another account.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.",
+  "doc_ids": [
+   "credits",
+   "minimum-commit",
+   "invoice-contacts"
+  ],
+  "top_score": 0.6363106966018677,
+  "input_tokens": 200,
+  "output_tokens": 12,
+  "latency_s": 0.36528948700004094
+ },
+ {
+  "id": "failed-payments-1",
+  "variant": "paraphrase",
+  "trace_id": "82cbc2324e91c0293f9b429febc9e891",
+  "question": "my card was declined, will you try again",
+  "answer": "Yes, I will try again.",
+  "context": "Failed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nRefund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.",
+  "doc_ids": [
+   "failed-payments",
+   "refunds",
+   "disputes"
+  ],
+  "top_score": 0.6990011930465698,
+  "input_tokens": 232,
+  "output_tokens": 7,
+  "latency_s": 0.3841770630000383
+ },
+ {
+  "id": "failed-payments-2",
+  "variant": "paraphrase",
+  "trace_id": "c5b916d7b7a6abe36da4a92dc1287c56",
+  "question": "suspended account, when will it work again after payment",
+  "answer": "After payment, the account is suspended for 1 hour.",
+  "context": "Failed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nRefund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.",
+  "doc_ids": [
+   "failed-payments",
+   "data-corrections",
+   "refunds"
+  ],
+  "top_score": 0.7124208211898804,
+  "input_tokens": 228,
+  "output_tokens": 12,
+  "latency_s": 0.3832255749999831
+ },
+ {
+  "id": "roles-1",
+  "variant": "paraphrase",
+  "trace_id": "ecf47ed445fc70c59bece09cdee78cda",
+  "question": "who on my team is allowed to end the plan",
+  "answer": "The person on your team who is allowed to end the plan is the customer service representative.",
+  "context": "Cancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.",
+  "doc_ids": [
+   "cancellation",
+   "minimum-commit",
+   "free-trial"
+  ],
+  "top_score": 0.612935483455658,
+  "input_tokens": 218,
+  "output_tokens": 18,
+  "latency_s": 0.5345412530000431
+ },
+ {
+  "id": "roles-2",
+  "variant": "paraphrase",
+  "trace_id": "0e690d22947118206d3bfac8e24e7762",
+  "question": "how many owner users can we have",
+  "answer": "1",
+  "context": "Portal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.",
+  "doc_ids": [
+   "roles",
+   "invoice-contacts",
+   "overage"
+  ],
+  "top_score": 0.6594825983047485,
+  "input_tokens": 245,
+  "output_tokens": 1,
+  "latency_s": 0.29750235300002714
+ },
+ {
+  "id": "purchase-orders-1",
+  "variant": "paraphrase",
+  "trace_id": "d5b49bdbb2158d9843b705a3fe7f6a0d",
+  "question": "minimum spend to use a PO",
+  "answer": "Minimum spend to use a PO: 10,000 events",
+  "context": "Usage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nPlan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "overage",
+   "plan-tiers",
+   "minimum-commit"
+  ],
+  "top_score": 0.5955638885498047,
+  "input_tokens": 256,
+  "output_tokens": 15,
+  "latency_s": 0.5609750600000325
+ },
+ {
+  "id": "purchase-orders-2",
+  "variant": "paraphrase",
+  "trace_id": "cb8c3fb607fc1830e5b4c47d9f6d795c",
+  "question": "forgot the PO number on last month's bill",
+  "answer": "1. Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that, the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n2. Invoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.",
+  "doc_ids": [
+   "data-corrections",
+   "invoice-schedule",
+   "late-fees"
+  ],
+  "top_score": 0.6111352443695068,
+  "input_tokens": 247,
+  "output_tokens": 80,
+  "latency_s": 1.661544776000028
+ },
+ {
+  "id": "proration-1",
+  "variant": "paraphrase",
+  "trace_id": "68a47b307f9d9e06baeebabaab360af8",
+  "question": "moving to a smaller plan, when does it change",
+  "answer": "Plan changes and proration take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.",
+  "context": "Plan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nCancelling a subscription: Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted.",
+  "doc_ids": [
+   "proration",
+   "minimum-commit",
+   "cancellation"
+  ],
+  "top_score": 0.7305416464805603,
+  "input_tokens": 216,
+  "output_tokens": 42,
+  "latency_s": 0.921223603000044
+ },
+ {
+  "id": "proration-2",
+  "variant": "paraphrase",
+  "trace_id": "fdd5a239e581ada2b570f9384762d925",
+  "question": "upgrading halfway through the month, what do I pay",
+  "answer": "You pay 49 dollars per month for the Starter plan.",
+  "context": "Plan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.\n\nPlan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.",
+  "doc_ids": [
+   "proration",
+   "plan-tiers",
+   "annual-discount"
+  ],
+  "top_score": 0.6619023084640503,
+  "input_tokens": 222,
+  "output_tokens": 14,
+  "latency_s": 0.4231987509999726
+ },
+ {
+  "id": "currency-1",
+  "variant": "paraphrase",
+  "trace_id": "c262539662414cface849e9f7c82f255",
+  "question": "can you bill me in euros",
+  "answer": "Yes, I can bill you in euros.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "currency",
+   "invoice-contacts",
+   "minimum-commit"
+  ],
+  "top_score": 0.6569121479988098,
+  "input_tokens": 208,
+  "output_tokens": 9,
+  "latency_s": 0.38516191799999433
+ },
+ {
+  "id": "currency-2",
+  "variant": "paraphrase",
+  "trace_id": "3e74061b032707d2bc837ef0ec4028da",
+  "question": "how do I switch from dollars to pounds",
+  "answer": "To switch from dollars to pounds, owners and editors can change the billing contact under Settings, and the mid-market rate will be used for the next invoice.",
+  "context": "Currencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nChanging the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nPlan changes and proration: Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given.",
+  "doc_ids": [
+   "currency",
+   "invoice-contacts",
+   "proration"
+  ],
+  "top_score": 0.6792678236961365,
+  "input_tokens": 212,
+  "output_tokens": 32,
+  "latency_s": 0.6554306929999711
+ },
+ {
+  "id": "support-hours-1",
+  "variant": "paraphrase",
+  "trace_id": "aa5a29fa5ebd1c6cc4ca28b13d319449",
+  "question": "when can I talk to someone about my bill",
+  "answer": "15 days after the invoice date.",
+  "context": "Disputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nBilling support hours: The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "disputes",
+   "support-hours",
+   "invoice-schedule"
+  ],
+  "top_score": 0.6889493465423584,
+  "input_tokens": 237,
+  "output_tokens": 8,
+  "latency_s": 0.40811749800002417
+ },
+ {
+  "id": "support-hours-2",
+  "variant": "paraphrase",
+  "trace_id": "e61166ff2556d8999d048ecbaa94c5a7",
+  "question": "how long until somebody answers my ticket",
+  "answer": "30 days",
+  "context": "Disputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nRefund policy: Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.",
+  "doc_ids": [
+   "disputes",
+   "refunds",
+   "wire"
+  ],
+  "top_score": 0.7396730184555054,
+  "input_tokens": 214,
+  "output_tokens": 3,
+  "latency_s": 0.22274777200004792
+ },
+ {
+  "id": "free-trial-1",
+  "variant": "paraphrase",
+  "trace_id": "1e319ed01da9552fb36640dff8c20000",
+  "question": "can I try it before buying and for how long",
+  "answer": "Yes, you can try the billing assistant service before buying. The trial period is 14 days, and you can cancel the trial at any time.",
+  "context": "Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "free-trial",
+   "disputes",
+   "purchase-orders"
+  ],
+  "top_score": 0.6369460821151733,
+  "input_tokens": 235,
+  "output_tokens": 31,
+  "latency_s": 0.7933147439999857
+ },
+ {
+  "id": "free-trial-2",
+  "variant": "paraphrase",
+  "trace_id": "2f88e1d626fb83e8c4e8d7c7db775c56",
+  "question": "trial finished, do I get charged",
+  "answer": "Yes, you will get charged for the trial period.",
+  "context": "Free trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nDisputing an invoice: To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "free-trial",
+   "disputes",
+   "failed-payments"
+  ],
+  "top_score": 0.6184101104736328,
+  "input_tokens": 230,
+  "output_tokens": 11,
+  "latency_s": 0.31544906399994943
+ },
+ {
+  "id": "minimum-commit-1",
+  "variant": "paraphrase",
+  "trace_id": "68b90a88d18ece0856e0115766dfaf42",
+  "question": "we used less than we committed to, when do we pay the gap",
+  "answer": "Late payment fees are waived automatically for the first overdue invoice in any calendar year.",
+  "context": "Minimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "minimum-commit",
+   "late-fees",
+   "invoice-schedule"
+  ],
+  "top_score": 0.7076161503791809,
+  "input_tokens": 245,
+  "output_tokens": 18,
+  "latency_s": 0.5893031849999488
+ },
+ {
+  "id": "minimum-commit-2",
+  "variant": "paraphrase",
+  "trace_id": "3f5342d43cff6b5500d72ce5fcb74483",
+  "question": "can I carry forward the usage I did not use",
+  "answer": "Yes, you can carry forward the usage you did not use.",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "data-corrections",
+   "usage-export",
+   "minimum-commit"
+  ],
+  "top_score": 0.5937038660049438,
+  "input_tokens": 218,
+  "output_tokens": 13,
+  "latency_s": 0.4802640190000602
+ },
+ {
+  "id": "usage-export-1",
+  "variant": "paraphrase",
+  "trace_id": "efb6c3dcef08e1374efedd6e9987ff55",
+  "question": "how far back does the usage download go",
+  "answer": "The usage download goes up to 13 months.",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nCorrecting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "usage-export",
+   "data-corrections",
+   "invoice-schedule"
+  ],
+  "top_score": 0.7494493722915649,
+  "input_tokens": 236,
+  "output_tokens": 11,
+  "latency_s": 0.46998637299998336
+ },
+ {
+  "id": "usage-export-2",
+  "variant": "paraphrase",
+  "trace_id": "79b4458833e3a46f6f9324a96fbe0c2a",
+  "question": "my export link stopped working",
+  "answer": "Reference text:\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take",
+  "context": "Exporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nWire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nFailed card payments: If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment.",
+  "doc_ids": [
+   "usage-export",
+   "wire",
+   "failed-payments"
+  ],
+  "top_score": 0.6677138805389404,
+  "input_tokens": 216,
+  "output_tokens": 80,
+  "latency_s": 1.5059845759999462
+ },
+ {
+  "id": "data-corrections-1",
+  "variant": "paraphrase",
+  "trace_id": "3752a0221fb167b389b9108d576dc34b",
+  "question": "we sent wrong usage data last month, can it be fixed",
+  "answer": "Yes, the usage data can be corrected for 10 days after the end of the billing month.",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "data-corrections",
+   "usage-export",
+   "invoice-schedule"
+  ],
+  "top_score": 0.7505195736885071,
+  "input_tokens": 240,
+  "output_tokens": 21,
+  "latency_s": 0.6417960339999809
+ },
+ {
+  "id": "data-corrections-2",
+  "variant": "paraphrase",
+  "trace_id": "59c729e7321134b81334d1de46b8996d",
+  "question": "is it too late to fix usage after the lock",
+  "answer": "Yes, it is too late to fix usage after the lock.",
+  "context": "Correcting metered usage: Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.\n\nExporting usage data: Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours.",
+  "doc_ids": [
+   "data-corrections",
+   "late-fees",
+   "usage-export"
+  ],
+  "top_score": 0.6852819323539734,
+  "input_tokens": 235,
+  "output_tokens": 13,
+  "latency_s": 0.4277967460000127
+ },
+ {
+  "id": "invoice-contacts-1",
+  "variant": "paraphrase",
+  "trace_id": "b5a48ed6e8f084c89ce0193f011c6378",
+  "question": "can I add more people to get the bills",
+  "answer": "Yes, you can add more people to get the bills.",
+  "context": "Changing the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nUsage overage charges: When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance.\n\nPortal user roles: The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners.",
+  "doc_ids": [
+   "invoice-contacts",
+   "overage",
+   "roles"
+  ],
+  "top_score": 0.6306696534156799,
+  "input_tokens": 247,
+  "output_tokens": 12,
+  "latency_s": 0.5039329359999556
+ },
+ {
+  "id": "invoice-contacts-2",
+  "variant": "paraphrase",
+  "trace_id": "b63ec774716da96723f0b341d01d03cc",
+  "question": "new finance person needs the old bills emailed",
+  "answer": "The old bills are emailed to the billing contact under the \"Change the billing contact\" reference text.",
+  "context": "Changing the billing contact: Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again.\n\nFree trial: New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial.\n\nInvoice schedule and due dates: ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years.",
+  "doc_ids": [
+   "invoice-contacts",
+   "free-trial",
+   "invoice-schedule"
+  ],
+  "top_score": 0.6341246962547302,
+  "input_tokens": 229,
+  "output_tokens": 21,
+  "latency_s": 0.5691217670000697
+ },
+ {
+  "id": "nonprofit-1",
+  "variant": "paraphrase",
+  "trace_id": "a530287ac02806d1278ad222d1e76162",
+  "question": "we are a charity, is there a lower price",
+  "answer": "Yes, there is a lower price for a charity.",
+  "context": "Nonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nPlan tiers: ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager.",
+  "doc_ids": [
+   "nonprofit",
+   "currency",
+   "plan-tiers"
+  ],
+  "top_score": 0.6247386336326599,
+  "input_tokens": 227,
+  "output_tokens": 11,
+  "latency_s": 0.461405124999942
+ },
+ {
+  "id": "nonprofit-2",
+  "variant": "paraphrase",
+  "trace_id": "9552911799d4b063db234ad95e77ecdb",
+  "question": "can a charity also get the yearly discount",
+  "answer": "Yes, a charity can also get the yearly discount.",
+  "context": "Nonprofit pricing: Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount.\n\nAnnual billing discount: Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date.\n\nPurchase orders: Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost.",
+  "doc_ids": [
+   "nonprofit",
+   "annual-discount",
+   "purchase-orders"
+  ],
+  "top_score": 0.7306740283966064,
+  "input_tokens": 212,
+  "output_tokens": 11,
+  "latency_s": 0.38688888800004406
+ },
+ {
+  "id": "wire-1",
+  "variant": "paraphrase",
+  "trace_id": "09d33735dd273eef50420a90452c0af4",
+  "question": "what do I write in the reference when wiring money",
+  "answer": "Reference: \"Invoice number\"",
+  "context": "Wire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nCurrencies and conversion: Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date.\n\nMinimum commitments: Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter.",
+  "doc_ids": [
+   "wire",
+   "currency",
+   "minimum-commit"
+  ],
+  "top_score": 0.7230620384216309,
+  "input_tokens": 207,
+  "output_tokens": 7,
+  "latency_s": 0.3758596250000892
+ },
+ {
+  "id": "wire-2",
+  "variant": "paraphrase",
+  "trace_id": "696e5b8efe3a68d1ec45b601c9de997a",
+  "question": "are bank fees on a wire covered by you",
+  "answer": "Yes, bank fees on a wire transfer are covered by you.",
+  "context": "Wire transfer details: Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges.\n\nAccepted payment methods: Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted.\n\nLate payment fees: A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year.",
+  "doc_ids": [
+   "wire",
+   "payment-methods",
+   "late-fees"
+  ],
+  "top_score": 0.6383013725280762,
+  "input_tokens": 226,
+  "output_tokens": 13,
+  "latency_s": 0.43770876000007775
+ }
+]

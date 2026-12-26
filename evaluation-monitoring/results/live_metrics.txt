@@ -1,0 +1,56 @@
+# HELP llm_requests_total Requests by outcome
+# TYPE llm_requests_total counter
+llm_requests_total{outcome="ok"} 120.0
+# HELP llm_requests_created Requests by outcome
+# TYPE llm_requests_created gauge
+llm_requests_created{outcome="ok"} 1.7982543035913777e+09
+# HELP llm_request_seconds End to end latency
+# TYPE llm_request_seconds histogram
+llm_request_seconds_bucket{le="0.5"} 0.0
+llm_request_seconds_bucket{le="1.0"} 1.0
+llm_request_seconds_bucket{le="2.0"} 27.0
+llm_request_seconds_bucket{le="4.0"} 110.0
+llm_request_seconds_bucket{le="6.0"} 119.0
+llm_request_seconds_bucket{le="8.0"} 120.0
+llm_request_seconds_bucket{le="12.0"} 120.0
+llm_request_seconds_bucket{le="20.0"} 120.0
+llm_request_seconds_bucket{le="40.0"} 120.0
+llm_request_seconds_bucket{le="+Inf"} 120.0
+llm_request_seconds_count 120.0
+llm_request_seconds_sum 333.97900530899915
+# HELP llm_request_seconds_created End to end latency
+# TYPE llm_request_seconds_created gauge
+llm_request_seconds_created 1.7982542959485905e+09
+# HELP llm_tokens_total Tokens by direction
+# TYPE llm_tokens_total counter
+llm_tokens_total{direction="input"} 27460.0
+llm_tokens_total{direction="output"} 2559.0
+# HELP llm_tokens_created Tokens by direction
+# TYPE llm_tokens_created gauge
+llm_tokens_created{direction="input"} 1.79825430359141e+09
+llm_tokens_created{direction="output"} 1.7982543035914214e+09
+# HELP llm_judged_answers_total Sampled answers by judge verdict
+# TYPE llm_judged_answers_total counter
+llm_judged_answers_total{verdict="unsupported"} 30.0
+llm_judged_answers_total{verdict="supported"} 13.0
+# HELP llm_judged_answers_created Sampled answers by judge verdict
+# TYPE llm_judged_answers_created gauge
+llm_judged_answers_created{verdict="unsupported"} 1.7982543106616957e+09
+llm_judged_answers_created{verdict="supported"} 1.7982543139885764e+09
+# HELP llm_refusals_total Answers that declined
+# TYPE llm_refusals_total counter
+llm_refusals_total 8.0
+# HELP llm_refusals_created Answers that declined
+# TYPE llm_refusals_created gauge
+llm_refusals_created 1.7982542959486449e+09
+# HELP llm_alert_open 1 while the alert is open
+# TYPE llm_alert_open gauge
+llm_alert_open{rule="high_latency",severity="warning"} 0.0
+llm_alert_open{rule="unusually_fast",severity="warning"} 0.0
+llm_alert_open{rule="error_rate",severity="critical"} 0.0
+llm_alert_open{rule="long_answers",severity="warning"} 0.0
+llm_alert_open{rule="retrieval_mismatch",severity="critical"} 0.0
+llm_alert_open{rule="topic_drift",severity="warning"} 0.0
+llm_alert_open{rule="retrieval_drift",severity="warning"} 0.0
+llm_alert_open{rule="groundedness_drop",severity="critical"} 0.0
+llm_alert_open{rule="refusal_spike",severity="warning"} 0.0

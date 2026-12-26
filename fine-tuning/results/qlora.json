@@ -1,0 +1,16 @@
+{
+  "name": "qlora",
+  "prompt": "short",
+  "constrained": true,
+  "four_bit": true,
+  "weights_mb": 281.639424,
+  "messages_per_second": 15.479576639930059,
+  "n": 3080,
+  "accuracy": 0.9116883116883117,
+  "accuracy_ci95": [
+    0.900974025974026,
+    0.9217532467532468
+  ],
+  "macro_f1": 0.9118525071148115,
+  "valid_label_rate": 1.0
+}

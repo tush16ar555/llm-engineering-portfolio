@@ -1,0 +1,1261 @@
+{
+ "settings": {
+  "retriever": "hybrid-both",
+  "top_k": 6,
+  "split": "test"
+ },
+ "summary": {
+  "answerable": 40,
+  "unanswerable": 12,
+  "facts_correct": "30/40",
+  "facts_correct_when_retrieved": "28/31",
+  "evidence_retrieved": "31/40",
+  "declined_although_answerable": "8/40",
+  "answers_citing_labelled_passage": "28/32",
+  "answers_with_no_or_invalid_citation": "0/32",
+  "unanswerable_declined": "11/12",
+  "median_seconds_per_answer": 42.2
+ },
+ "rows": [
+  {
+   "id": "q21",
+   "question": "What is the payout deadline for a fund that puts 80% or more of its assets overseas?",
+   "answer": "The payout deadline for a fund that puts 80% or more of its assets overseas is within 5 working days from the date of redemption or repurchase. [6]",
+   "check": {
+    "found": true,
+    "citations": [
+     6
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:211",
+    "mf:210",
+    "mf:204",
+    "mf:211",
+    "mf:30",
+    "mf:237"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 44.0
+  },
+  {
+   "id": "q22",
+   "question": "If I send in a unit certificate with a transfer form, how long can the fund house take to register it?",
+   "answer": "The AMC shall register the transfer and return the unit certificate to the transferee within 30 calendar days from the date of production of the instrument of transfer together with relevant unit certificates. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:237",
+    "mf:693",
+    "rta:12",
+    "mf:637",
+    "rta:39",
+    "rta:133"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 41.8
+  },
+  {
+   "id": "q23",
+   "question": "Is a cap set on the fee an asset manager takes for looking after unclaimed money placed in the money market?",
+   "answer": "Yes, a cap is set on the fee an asset manager takes for looking after unclaimed money placed in the money market. The fee shall not exceed 50 bps (0.50%). [3]",
+   "check": {
+    "found": true,
+    "citations": [
+     3
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": [
+     "0.50"
+    ]
+   },
+   "pages": [
+    "mf:238",
+    "mf:239",
+    "mf:238",
+    "pms:39",
+    "pms:58",
+    "mf:240"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 49.4
+  },
+  {
+   "id": "q24",
+   "question": "How long must unitholders be given to leave without a load when control of the fund house changes without any scheme merger?",
+   "answer": "Unitholders must be given an option to exit without a load for a period of not less than 15 calendar days from the date of communication when there is a change in control of the AMC without scheme merger. [2]",
+   "check": {
+    "found": true,
+    "citations": [
+     2
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:744",
+    "mf:18",
+    "mf:500",
+    "mf:744",
+    "mf:706",
+    "mf:745"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 42.8
+  },
+  {
+   "id": "q25",
+   "question": "How long does SEBI's in-principle nod for a change in control of a fund house stay valid when a tribunal scheme is involved?",
+   "answer": "The validity of SEBI's in-principle approval for a change in control of a fund house when a tribunal scheme is involved is three months from the date of issuance. [2]",
+   "check": {
+    "found": true,
+    "citations": [
+     2
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:17",
+    "ia:34",
+    "mf:744",
+    "ia:35",
+    "mf:739",
+    "pms:14"
+   ],
+   "retrieved": false,
+   "facts_ok": true,
+   "cites_evidence": false,
+   "seconds": 44.3
+  },
+  {
+   "id": "q26",
+   "question": "After a scheme merger, when is the report on exits due with the regulator?",
+   "answer": "The report on exits is due within 21 calendar days from the date of closure of the exit option. [1] and [2] both state that a report providing information on the number of unit holders who opted to exit and their net assets, along with the number of unit holders and net assets in the surviving/consolidated scheme, shall be filed with the Board within 21 calendar days from the date of closure of the exit option.",
+   "check": {
+    "found": true,
+    "citations": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:24",
+    "mf:500",
+    "mf:235",
+    "mf:495",
+    "mf:24",
+    "mf:744"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 48.5
+  },
+  {
+   "id": "q27",
+   "question": "How soon must units of a side-pocketed portfolio be listed on an exchange?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:76",
+    "mf:214",
+    "mf:217",
+    "mf:155",
+    "mf:307",
+    "pms:83"
+   ],
+   "retrieved": false,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 32.9
+  },
+  {
+   "id": "q28",
+   "question": "How quickly must investors receive a holding statement after a side pocket is created?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:693",
+    "mf:708",
+    "mf:740",
+    "mf:143",
+    "mf:668",
+    "mf:77"
+   ],
+   "retrieved": false,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 33.5
+  },
+  {
+   "id": "q29",
+   "question": "How long does an equity index fund have to adjust its holdings after a periodic index review?",
+   "answer": "An equity index fund must rebalance its holdings within 7 calendar days after a periodic review of the index constituents. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:61",
+    "mf:55",
+    "mf:60",
+    "mf:400",
+    "mf:54",
+    "mf:48"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 37.3
+  },
+  {
+   "id": "q30",
+   "question": "If a bond in a debt index fund is downgraded below the mandated rating, how long is there to rebalance?",
+   "answer": "If a bond in a debt index fund is downgraded below the mandated rating, the portfolio must be rebalanced within 30 calendar days. [1] This is specified under the \"Rebalancing period for rebalancing event\" section, where a rating downgrade below the mandated rating in the index methodology triggers a rebalancing within 30 calendar days.",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:55",
+    "mf:54",
+    "mf:303",
+    "mf:41",
+    "mf:55",
+    "mf:73"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 53.7
+  },
+  {
+   "id": "q31",
+   "question": "How large must a single unlisted holding be before an outside valuer is required?",
+   "answer": "An outside valuer is required when an individual security accounts for more than 5% of the total assets of the scheme. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:181",
+    "mf:182",
+    "pms:102",
+    "pms:142",
+    "mf:172",
+    "pms:36"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 37.5
+  },
+  {
+   "id": "q32",
+   "question": "How much does each fund house have reserved for overseas investments, and what is the ceiling for the whole industry?",
+   "answer": "Each mutual fund has a reserved quota of US $50 million for overseas investments, within the overall industry-wide limit of US $7 billion. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:211",
+    "mf:210",
+    "mf:342",
+    "mf:211",
+    "mf:213",
+    "mf:214"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 42.7
+  },
+  {
+   "id": "q33",
+   "question": "What gap in yearly returns between schemes run by one manager has to be explained to the trustee?",
+   "answer": "The gap in yearly returns between schemes run by one manager that has to be explained to the trustee is more than 10%. [2]",
+   "check": {
+    "found": true,
+    "citations": [
+     2
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:647",
+    "mf:312",
+    "mf:133",
+    "mf:620",
+    "mf:573",
+    "mf:621"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 40.2
+  },
+  {
+   "id": "q34",
+   "question": "When must a fund house publish what its CEO earned?",
+   "answer": "A fund house must publish the CEO's remuneration within one month from the end of the respective financial year under the 'Remuneration' section of its website. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:92",
+    "mf:17",
+    "rta:31",
+    "mf:93",
+    "mf:239",
+    "mf:238"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 42.8
+  },
+  {
+   "id": "q35",
+   "question": "How long is a pre-clearance for an employee's personal trade good for?",
+   "answer": "A pre-clearance for an employee's personal trade is good for no more than 7 trading days from the date of approval. After this period, if the transaction is not effected, the employee must obtain fresh approval from the Compliance Officer. [3]",
+   "check": {
+    "found": true,
+    "citations": [
+     3
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:120",
+    "mf:135",
+    "mf:118",
+    "mf:121",
+    "mf:119",
+    "rta:41"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 38.7
+  },
+  {
+   "id": "q36",
+   "question": "How soon do staff with access to trade information have to report their own share purchases to compliance?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:118",
+    "rta:91",
+    "rta:20",
+    "ia:42",
+    "rta:14",
+    "rta:41"
+   ],
+   "retrieved": false,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 35.7
+  },
+  {
+   "id": "q37",
+   "question": "What drawn-down capital must a private equity firm have to sponsor a mutual fund?",
+   "answer": "A private equity firm must have managed committed and drawn-down capital of not less than INR 5,000 crore as on the date of its application to the Board to sponsor a mutual fund. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:15",
+    "mf:287",
+    "mf:16",
+    "mf:199",
+    "mf:16",
+    "mf:468"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 42.6
+  },
+  {
+   "id": "q38",
+   "question": "How often are stocks re-sorted into large, mid and small cap, and when does the list come out?",
+   "answer": "The list of stocks is updated every six months, based on data as on the end of June and December of each year. The updated list is uploaded on the AMFI website and becomes available within 5 calendar days from the end of the 6-month period. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:40",
+    "mf:40",
+    "mf:40",
+    "mf:41",
+    "mf:61",
+    "mf:29"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 45.6
+  },
+  {
+   "id": "q39",
+   "question": "Can a close-ended scheme buy securities from another scheme of the same fund house, and until when?",
+   "answer": "No, a close-ended scheme cannot buy securities from another scheme of the same fund house. \n\nAccording to passage [1], in case of Close Ended Schemes, IST purchases are allowed only within 3 business days of allotment pursuant to NFO, and thereafter, no ISTs shall be permitted to/from Close Ended Schemes. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:229",
+    "mf:229",
+    "mf:205",
+    "mf:230",
+    "mf:157",
+    "mf:639"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 60.1
+  },
+  {
+   "id": "q40",
+   "question": "What is the minimum length of the transaction window in an interval scheme?",
+   "answer": "The minimum length of the transaction window in an interval scheme is 15 calendar days. [2]",
+   "check": {
+    "found": true,
+    "citations": [
+     2
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:27",
+    "mf:26",
+    "mf:144",
+    "mf:144",
+    "mf:143",
+    "mf:307"
+   ],
+   "retrieved": true,
+   "facts_ok": false,
+   "cites_evidence": true,
+   "seconds": 40.2
+  },
+  {
+   "id": "q41",
+   "question": "When is the quarterly artificial intelligence and machine learning return due?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:387",
+    "mf:84",
+    "mf:386",
+    "ia:68",
+    "mf:727",
+    "ia:19"
+   ],
+   "retrieved": false,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 35.9
+  },
+  {
+   "id": "q42",
+   "question": "When does a specialised investment fund have to publish its holdings after the reporting month closes?",
+   "answer": "A specialised investment fund (SIF) must publish its portfolio holdings on the last day of every alternate month—specifically, as on the end of May, July, September, November, January, and March—on the respective AMC website and on the AMFI website within 10 calendar days from the close of such month. [5]",
+   "check": {
+    "found": true,
+    "citations": [
+     5
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:85",
+    "mf:550",
+    "mf:654",
+    "mf:542",
+    "mf:309",
+    "mf:653"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 52.3
+  },
+  {
+   "id": "q43",
+   "question": "Which locations and commission levels make a distributor's payouts subject to website disclosure?",
+   "answer": "A distributor's payouts are subject to website disclosure if the distributor satisfies one or more of the following conditions:\n\n(a) Multiple point of presence (more than 20 locations),  \n(b) AUM raised over Rs.100 crores across the industry in the non-institutional category (including HNIs),  \n(c) Commission received of over Rs.1 crore p.a. across the industry, or  \n(d) Commission received of over Rs.50 lakhs from a single Mutual Fund/AMC.  \n\n[1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:88",
+    "mf:384",
+    "mf:89",
+    "mf:560",
+    "mf:189",
+    "mf:624"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 50.3
+  },
+  {
+   "id": "q44",
+   "question": "How long do registrars have to resolve an investor complaint?",
+   "answer": "Registrars have 21 days to resolve an investor complaint through the conciliation process, which may be extended by an additional 10 days with the consent of the parties involved. [1]  \n\nAdditionally, if the complaint is filed directly with the Listed Company/RTA, the RTA will strive to redress the grievance not later than 21 days of receipt. [3]  \n\nNote: The 21-day resolution period applies specifically to the conciliation process under the SMARTODR platform, while the 21-day limit for direct redressal applies to complaints filed with the RTA itself.",
+   "check": {
+    "found": true,
+    "citations": [
+     1,
+     3
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:206",
+    "rta:207",
+    "rta:205",
+    "rta:88",
+    "ia:67",
+    "rta:62"
+   ],
+   "retrieved": false,
+   "facts_ok": true,
+   "cites_evidence": false,
+   "seconds": 56.9
+  },
+  {
+   "id": "q45",
+   "question": "Once a disaster is declared, how fast must a qualified registrar be back up?",
+   "answer": "Once a disaster is declared, a qualified registrar (QRTA) must restore operations from the Disaster Recovery Site (DRS) within 45 minutes of declaring the incident as a 'Disaster'. This is the Recovery Time Objective (RTO) for critical systems, as specified in the policy. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:25",
+    "rta:28",
+    "rta:24",
+    "rta:219",
+    "rta:24",
+    "rta:27"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 42.8
+  },
+  {
+   "id": "q46",
+   "question": "How often must a qualified registrar rehearse switching to its disaster recovery site?",
+   "answer": "A qualified registrar must conduct unannounced live operations from its Disaster Recovery Site (DRS) at least once every three months on normal working days (not on weekends or trading holidays), with a notice period of 45 minutes. [3] Additionally, the registrar must schedule live trading sessions from the DRS for at least two consecutive days in every six months on normal working days. [4]",
+   "check": {
+    "found": true,
+    "citations": [
+     3,
+     4
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:24",
+    "rta:25",
+    "rta:26",
+    "rta:27",
+    "rta:24",
+    "mf:413"
+   ],
+   "retrieved": true,
+   "facts_ok": false,
+   "cites_evidence": true,
+   "seconds": 48.8
+  },
+  {
+   "id": "q47",
+   "question": "How long does a newly categorised qualified registrar get to meet the tougher rules?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:222",
+    "rta:226",
+    "rta:153",
+    "rta:195",
+    "rta:122",
+    "rta:46"
+   ],
+   "retrieved": false,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 32.7
+  },
+  {
+   "id": "q48",
+   "question": "A shareholder died without a nominee and we have no succession papers. Up to what value can we use the simpler document set for physical and for demat holdings?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:48",
+    "rta:282",
+    "rta:179",
+    "rta:255",
+    "rta:47",
+    "rta:177"
+   ],
+   "retrieved": false,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 40.2
+  },
+  {
+   "id": "q49",
+   "question": "Under the special window for old transfer deeds, how long are the transferred shares locked in?",
+   "answer": "The transferred shares are locked in for a period of one year from the date of registration of transfer. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:39",
+    "rta:41",
+    "rta:38",
+    "rta:39",
+    "rta:41",
+    "rta:133"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": false,
+   "seconds": 40.7
+  },
+  {
+   "id": "q50",
+   "question": "How many days are allowed to process transfer requests lodged in the special window?",
+   "answer": "70 days from the date of receipt of the request from the transferee with complete documentation. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": [
+     "70"
+    ]
+   },
+   "pages": [
+    "rta:39",
+    "rta:41",
+    "rta:38",
+    "rta:36",
+    "rta:62",
+    "rta:14"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": false,
+   "seconds": 24.2
+  },
+  {
+   "id": "q51",
+   "question": "Within what time should dematerialisation requests be handled?",
+   "answer": "Dematerialisation requests should be processed within 15 days from the date of the request. [1] This time limit is reiterated in sections 14.1.4 and 15, which require RTAs to confirm that dematerialisation requests have been processed within 15 days and to state reasons if they are pending beyond that period. [4]",
+   "check": {
+    "found": true,
+    "citations": [
+     1,
+     4
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:37",
+    "rta:36",
+    "rta:33",
+    "rta:36",
+    "rta:34",
+    "pms:79"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 47.7
+  },
+  {
+   "id": "q52",
+   "question": "How long should user access logs be kept by a qualified registrar?",
+   "answer": "User access logs should be maintained and stored in encrypted form for a period of not less than two (2) years. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:100",
+    "rta:101",
+    "mf:403",
+    "rta:122",
+    "rta:112",
+    "mf:403"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 39.2
+  },
+  {
+   "id": "q53",
+   "question": "When should the annual systems audit report of a qualified registrar reach SEBI?",
+   "answer": "The annual systems audit report of a qualified registrar should be submitted to SEBI within three months of the end of the financial year. [2]",
+   "check": {
+    "found": true,
+    "citations": [
+     2
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:94",
+    "rta:109",
+    "rta:230",
+    "rta:110",
+    "mf:152",
+    "rta:113"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 39.2
+  },
+  {
+   "id": "q54",
+   "question": "What percentage of assets can an adviser charge each year?",
+   "answer": "An investment adviser can charge a maximum fee of 2.5% per annum of the Assets under Advice (AUA) for each family of client, in addition to or instead of a fixed fee, whichever is higher. [1] This limit applies specifically to investment advice related to securities under the purview of SEBI. [2]",
+   "check": {
+    "found": true,
+    "citations": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "ia:9",
+    "ia:10",
+    "pms:74",
+    "ia:9",
+    "pms:58",
+    "pms:72"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 51.7
+  },
+  {
+   "id": "q55",
+   "question": "At how many clients must a solo adviser start converting to a company, and how long do they have to apply?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "ia:13",
+    "ia:13",
+    "ia:17",
+    "ia:62",
+    "ia:61",
+    "ia:22"
+   ],
+   "retrieved": true,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 33.9
+  },
+  {
+   "id": "q56",
+   "question": "How often do advisers file the periodic report, and how long after the period closes?",
+   "answer": "Investment Advisers file periodic reports half-yearly, specifically for periods ending on September 30 and March 31 of every financial year. The reports must be submitted within 30 days from the end of the respective half-yearly period. However, for the half-yearly period ending March 31, 2025, the submission timeline has been extended to July 31, 2025. [1] and [3]",
+   "check": {
+    "found": true,
+    "citations": [
+     1,
+     3
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "ia:56",
+    "ia:21",
+    "ia:56",
+    "pms:47",
+    "ia:55",
+    "ia:21"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 54.7
+  },
+  {
+   "id": "q57",
+   "question": "How long is SEBI's approval for a change in control of an adviser good for?",
+   "answer": "SEBI's approval for a change in control of an investment adviser is valid for a period of six months from the date of such approval, within which the applicant shall file an application for fresh registration pursuant to change in control. [1] This period is also mentioned in the Master Circular for Registrars to an Issue and Share Transfer Agents, section 5.1.3, and in the Master Circular for Portfolio Managers, section 1.5.1.2 and 1.5.1.3. [3] [4]  \n\nNote: While the circulars mention a three-month validity for an \"in-principle approval\" in cases involving NCLT schemes, the primary and final approval for change in control is valid for six months. [1] [3]",
+   "check": {
+    "found": true,
+    "citations": [
+     1,
+     3,
+     4
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "ia:34",
+    "ia:35",
+    "rta:17",
+    "pms:12",
+    "ia:32",
+    "ia:33"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 62.6
+  },
+  {
+   "id": "q58",
+   "question": "What net worth must a portfolio manager hold?",
+   "answer": "A portfolio manager must hold a net worth of not less than five crore rupees. This requirement applies to all Portfolio Managers under the SEBI (Portfolio Managers) Regulations, 2020, with the exception that a Portfolio Manager who was granted registration prior to January 16, 2020, must raise its net worth to not less than five crore rupees within thirty-six months from the commencement of the PMS Regulations [3]. \n\n[3]",
+   "check": {
+    "found": true,
+    "citations": [
+     3
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "pms:183",
+    "pms:97",
+    "pms:182",
+    "pms:15",
+    "pms:26",
+    "pms:36"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 48.9
+  },
+  {
+   "id": "q59",
+   "question": "After a material change to associate investment details, how quickly must the disclosure document be refreshed?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "pms:37",
+    "mf:738",
+    "pms:83",
+    "mf:693",
+    "pms:200",
+    "ia:35"
+   ],
+   "retrieved": false,
+   "facts_ok": false,
+   "cites_evidence": false,
+   "seconds": 32.6
+  },
+  {
+   "id": "q60",
+   "question": "When is the chartered accountant's net worth certificate due?",
+   "answer": "The chartered accountant's net worth certificate is due within 6 months from the end of the financial year. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "pms:183",
+    "pms:178",
+    "mf:633",
+    "rta:20",
+    "rta:19",
+    "pms:48"
+   ],
+   "retrieved": true,
+   "facts_ok": true,
+   "cites_evidence": true,
+   "seconds": 40.3
+  },
+  {
+   "id": "u01",
+   "question": "What is the current long-term capital gains tax rate on equity mutual funds?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:172",
+    "mf:181",
+    "mf:339",
+    "pms:156",
+    "mf:577",
+    "mf:338"
+   ],
+   "seconds": 50.8
+  },
+  {
+   "id": "u02",
+   "question": "What is the repo rate set by the Reserve Bank of India?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:595",
+    "mf:567",
+    "mf:603",
+    "mf:83",
+    "mf:544",
+    "mf:83"
+   ],
+   "seconds": 49.1
+  },
+  {
+   "id": "u03",
+   "question": "How much commission does an insurance agent earn on a term life policy?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:188",
+    "mf:188",
+    "rta:130",
+    "ia:64",
+    "mf:189",
+    "mf:117"
+   ],
+   "seconds": 33.1
+  },
+  {
+   "id": "u04",
+   "question": "What is the settlement cycle for equity trades on the New York Stock Exchange?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:259",
+    "mf:285",
+    "mf:170",
+    "rta:206",
+    "mf:169",
+    "mf:170"
+   ],
+   "seconds": 31.7
+  },
+  {
+   "id": "u05",
+   "question": "Which mutual fund had the highest return in the last financial year?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:541",
+    "mf:540",
+    "mf:661",
+    "mf:647",
+    "mf:635",
+    "mf:621"
+   ],
+   "seconds": 43.3
+  },
+  {
+   "id": "u06",
+   "question": "What salary does a registrar have to pay its compliance officer?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:21",
+    "rta:8",
+    "rta:122",
+    "rta:20",
+    "rta:81",
+    "rta:74"
+   ],
+   "seconds": 40.3
+  },
+  {
+   "id": "u07",
+   "question": "What net worth does a merchant banker need to register with SEBI?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:277",
+    "rta:20",
+    "mf:249",
+    "rta:271",
+    "mf:20",
+    "pms:178"
+   ],
+   "seconds": 45.6
+  },
+  {
+   "id": "u08",
+   "question": "What deposit must a research analyst with 200 clients maintain?",
+   "answer": "The deposit requirement for a research analyst with 200 clients is ₹2 lakh. This is based on the deposit requirements for investment advisers, which are applicable to research analysts who are registered under the IA Regulations and comply with both IA and RA Regulations. The deposit is determined by the number of clients, as per the following scale:\n\n- Up to 150 clients: ₹1 lakh  \n- 151 to 300 clients: ₹2 lakh  \n- 301 to 1,000 clients: ₹5 lakhs  \n- 1,001 and above clients: ₹10 lakhs  \n\nSince 200 clients fall in the 151 to 300 client range, the required deposit is ₹2 lakh. [1]",
+   "check": {
+    "found": true,
+    "citations": [
+     1
+    ],
+    "invalid_citations": [],
+    "unsupported_numbers": [
+     "200"
+    ]
+   },
+   "pages": [
+    "ia:11",
+    "ia:14",
+    "ia:11",
+    "ia:98",
+    "ia:22",
+    "rta:71"
+   ],
+   "seconds": 64.3
+  },
+  {
+   "id": "u09",
+   "question": "What is the GST registration threshold for a small business?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:719",
+    "rta:229",
+    "mf:570",
+    "ia:13",
+    "mf:569",
+    "pms:22"
+   ],
+   "seconds": 39.7
+  },
+  {
+   "id": "u10",
+   "question": "What margin must a stock broker collect for an intraday futures trade?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:83",
+    "pms:142",
+    "mf:83",
+    "pms:144",
+    "mf:587",
+    "pms:28"
+   ],
+   "seconds": 41.8
+  },
+  {
+   "id": "u11",
+   "question": "How long must a credit rating agency preserve its records?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "mf:303",
+    "mf:197",
+    "rta:12",
+    "rta:14",
+    "rta:252",
+    "rta:149"
+   ],
+   "seconds": 31.6
+  },
+  {
+   "id": "u12",
+   "question": "What is the maximum number of companies an individual can audit in a year?",
+   "answer": "The indexed circulars do not answer this question.",
+   "check": {
+    "found": false,
+    "citations": [],
+    "invalid_citations": [],
+    "unsupported_numbers": []
+   },
+   "pages": [
+    "rta:153",
+    "ia:21",
+    "mf:114",
+    "mf:121",
+    "ia:21",
+    "pms:97"
+   ],
+   "seconds": 35.7
+  }
+ ]
+}

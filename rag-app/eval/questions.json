@@ -1,0 +1,709 @@
+[
+ {
+  "id": "q01",
+  "split": "dev",
+  "doc": "mf",
+  "question": "If an investor redeems units, how soon does the money have to reach them?",
+  "evidence": "shall be made within 3 working days from the date of redemption",
+  "facts": [
+   "\\b(3|three)\\b.{0,10}working days"
+  ]
+ },
+ {
+  "id": "q02",
+  "split": "dev",
+  "doc": "mf",
+  "question": "What notice do we owe unitholders before raising a scheme's base expense ratio, and through which channels?",
+  "evidence": "at least three working days prior to effecting such change",
+  "facts": [
+   "(3|three) working days",
+   "e-?mail",
+   "sms"
+  ]
+ },
+ {
+  "id": "q03",
+  "split": "dev",
+  "doc": "mf",
+  "question": "After how many days do uncollected payouts move to the unclaimed dividend scheme?",
+  "evidence": "after 90 calendar days and not beyond 105",
+  "facts": [
+   "\\b90\\b",
+   "\\b105\\b"
+  ]
+ },
+ {
+  "id": "q04",
+  "split": "dev",
+  "doc": "mf",
+  "question": "What is the shortest gap allowed between transaction windows in an interval fund?",
+  "evidence": "interval scheme/plan shall be 15",
+  "facts": [
+   "\\b15\\b"
+  ]
+ },
+ {
+  "id": "q05",
+  "split": "dev",
+  "doc": "mf",
+  "question": "How big does a trade by an asset manager's board member have to be before it is reported to the trustees?",
+  "evidence": "on a quarterly basis details of transactions in securities exceeding INR 1 lakh",
+  "facts": [
+   "1 lakh|1,00,000"
+  ]
+ },
+ {
+  "id": "q06",
+  "split": "dev",
+  "doc": "mf",
+  "question": "How long can an independent trustee serve in total before taking a break?",
+  "evidence": "maximum of 2 terms with each term not exceeding a period of 5",
+  "facts": [
+   "\\b(2|two)\\b.{0,20}terms",
+   "\\b(5|five)\\b"
+  ]
+ },
+ {
+  "id": "q07",
+  "split": "dev",
+  "doc": "mf",
+  "question": "How quickly must money raised in a new fund offer be put to work?",
+  "evidence": "garnered in an NFO within 30 business days",
+  "facts": [
+   "\\b30\\b.{0,5}business days"
+  ]
+ },
+ {
+  "id": "q08",
+  "split": "dev",
+  "doc": "mf",
+  "question": "When valuing unlisted shares, what happens if the company has negative net worth?",
+  "evidence": "the share shall be marked down to zero",
+  "facts": [
+   "zero"
+  ]
+ },
+ {
+  "id": "q09",
+  "split": "dev",
+  "doc": "rta",
+  "question": "How long must a registrar keep its records and documents?",
+  "evidence": "minimum period of 8 years in terms of regulation 18",
+  "facts": [
+   "\\b(8|eight) years"
+  ]
+ },
+ {
+  "id": "q10",
+  "split": "dev",
+  "doc": "rta",
+  "question": "How fast must a large registrar declare a disaster once a critical system goes down?",
+  "evidence": "within 30 minutes of the incident, declare",
+  "facts": [
+   "\\b(30|thirty) minutes"
+  ]
+ },
+ {
+  "id": "q11",
+  "split": "dev",
+  "doc": "rta",
+  "question": "How long may the same firm act as the registrar's internal auditor, and what gap is needed afterwards?",
+  "evidence": "appointed for a maximum term of five years",
+  "facts": [
+   "\\b(5|five)\\b",
+   "\\b(2|two)\\b"
+  ]
+ },
+ {
+  "id": "q12",
+  "split": "dev",
+  "doc": "rta",
+  "question": "How soon must a registrar acknowledge a request to transmit or consolidate shares?",
+  "evidence": "within 7 days of the date of receipt of such requests",
+  "facts": [
+   "\\b(7|seven) days"
+  ]
+ },
+ {
+  "id": "q13",
+  "split": "dev",
+  "doc": "rta",
+  "question": "What is the deadline for issuing demat securities once an investor's service request has been received?",
+  "evidence": "within 30 days of its receipt of such request after removing objections",
+  "facts": [
+   "\\b30 days"
+  ]
+ },
+ {
+  "id": "q14",
+  "split": "dev",
+  "doc": "ia",
+  "question": "What is the most an adviser can charge a family on a flat fee?",
+  "evidence": "shall not exceed ₹1,51,000",
+  "facts": [
+   "1,?51,?000"
+  ]
+ },
+ {
+  "id": "q15",
+  "split": "dev",
+  "doc": "ia",
+  "question": "What deposit does an adviser with 200 clients need?",
+  "evidence": "151 to 300 clients ₹ 2 lakh",
+  "facts": [
+   "\\b2 lakh"
+  ]
+ },
+ {
+  "id": "q16",
+  "split": "dev",
+  "doc": "ia",
+  "question": "By when must an adviser finish its yearly compliance audit?",
+  "evidence": "complete the annual compliance audit within six months",
+  "facts": [
+   "\\b(6|six) months"
+  ]
+ },
+ {
+  "id": "q17",
+  "split": "dev",
+  "doc": "pms",
+  "question": "What is the smallest first cheque a portfolio manager can accept from a client?",
+  "evidence": "should not be less than ₹50 Lakh",
+  "facts": [
+   "\\b50 ?lakh"
+  ]
+ },
+ {
+  "id": "q18",
+  "split": "dev",
+  "doc": "pms",
+  "question": "How long does a portfolio manager have to fix an accidental breach of investment limits?",
+  "evidence": "completed by Portfolio Managers within a period of 90",
+  "facts": [
+   "\\b90\\b"
+  ]
+ },
+ {
+  "id": "q19",
+  "split": "dev",
+  "doc": "pms",
+  "question": "What font size is needed in the fees annexure?",
+  "evidence": "at least in size 11 font",
+  "facts": [
+   "\\b11\\b"
+  ]
+ },
+ {
+  "id": "q20",
+  "split": "dev",
+  "doc": "pms",
+  "question": "When is the monthly report due on the intermediaries portal?",
+  "evidence": "within 7 working days of the end of each month",
+  "facts": [
+   "\\b(7|seven) working days"
+  ]
+ },
+ {
+  "id": "q21",
+  "split": "test",
+  "doc": "mf",
+  "question": "What is the payout deadline for a fund that puts 80% or more of its assets overseas?",
+  "evidence": "shall be made within 5 working days form the date of redemption",
+  "facts": [
+   "\\b(5|five) working days"
+  ]
+ },
+ {
+  "id": "q22",
+  "split": "test",
+  "doc": "mf",
+  "question": "If I send in a unit certificate with a transfer form, how long can the fund house take to register it?",
+  "evidence": "return the unit certificate to the transferee within 30 calendar days",
+  "facts": [
+   "\\b30\\b"
+  ]
+ },
+ {
+  "id": "q23",
+  "split": "test",
+  "doc": "mf",
+  "question": "Is a cap set on the fee an asset manager takes for looking after unclaimed money placed in the money market?",
+  "evidence": "managing unclaimed amounts shall not exceed 50 bps",
+  "facts": [
+   "\\b50 (bps|basis points)"
+  ]
+ },
+ {
+  "id": "q24",
+  "split": "test",
+  "doc": "mf",
+  "question": "How long must unitholders be given to leave without a load when control of the fund house changes without any scheme merger?",
+  "evidence": "time period not less than 15 calendar days from the date of communication",
+  "facts": [
+   "\\b15\\b"
+  ]
+ },
+ {
+  "id": "q25",
+  "split": "test",
+  "doc": "mf",
+  "question": "How long does SEBI's in-principle nod for a change in control of a fund house stay valid when a tribunal scheme is involved?",
+  "evidence": "in-principle approval shall be three months from the date of issuance",
+  "facts": [
+   "\\b(3|three) months"
+  ]
+ },
+ {
+  "id": "q26",
+  "split": "test",
+  "doc": "mf",
+  "question": "After a scheme merger, when is the report on exits due with the regulator?",
+  "evidence": "within 21 calendar days from the date of closure of the exit option",
+  "facts": [
+   "\\b21\\b"
+  ]
+ },
+ {
+  "id": "q27",
+  "split": "test",
+  "doc": "mf",
+  "question": "How soon must units of a side-pocketed portfolio be listed on an exchange?",
+  "evidence": "within 10 business days of creation of segregated portfolio",
+  "facts": [
+   "\\b(10|ten)\\b.{0,5}business days"
+  ]
+ },
+ {
+  "id": "q28",
+  "split": "test",
+  "doc": "mf",
+  "question": "How quickly must investors receive a holding statement after a side pocket is created?",
+  "evidence": "within 5 business days of creation of the segregated portfolio",
+  "facts": [
+   "\\b(5|five) business days"
+  ]
+ },
+ {
+  "id": "q29",
+  "split": "test",
+  "doc": "mf",
+  "question": "How long does an equity index fund have to adjust its holdings after a periodic index review?",
+  "evidence": "shall be rebalanced within 7",
+  "facts": [
+   "\\b(7|seven)\\b"
+  ]
+ },
+ {
+  "id": "q30",
+  "split": "test",
+  "doc": "mf",
+  "question": "If a bond in a debt index fund is downgraded below the mandated rating, how long is there to rebalance?",
+  "evidence": "rebalance within 30",
+  "facts": [
+   "\\b30\\b"
+  ]
+ },
+ {
+  "id": "q31",
+  "split": "test",
+  "doc": "mf",
+  "question": "How large must a single unlisted holding be before an outside valuer is required?",
+  "evidence": "more than 5% of the total assets of the scheme, an independent valuer",
+  "facts": [
+   "\\b5 ?(%|per ?cent)"
+  ]
+ },
+ {
+  "id": "q32",
+  "split": "test",
+  "doc": "mf",
+  "question": "How much does each fund house have reserved for overseas investments, and what is the ceiling for the whole industry?",
+  "evidence": "reserved quota of US $50 million individually",
+  "facts": [
+   "\\b50 million",
+   "\\b7 billion"
+  ]
+ },
+ {
+  "id": "q33",
+  "split": "test",
+  "doc": "mf",
+  "question": "What gap in yearly returns between schemes run by one manager has to be explained to the trustee?",
+  "evidence": "managed by the same fund manager is more than 10%",
+  "facts": [
+   "\\b10 ?(%|per ?cent)"
+  ]
+ },
+ {
+  "id": "q34",
+  "split": "test",
+  "doc": "mf",
+  "question": "When must a fund house publish what its CEO earned?",
+  "evidence": "under a separate head – 'Remuneration', within one month",
+  "facts": [
+   "\\b(1|one) month"
+  ]
+ },
+ {
+  "id": "q35",
+  "split": "test",
+  "doc": "mf",
+  "question": "How long is a pre-clearance for an employee's personal trade good for?",
+  "evidence": "not been effected within 7 trading days from the date of its approval",
+  "facts": [
+   "\\b(7|seven) trading days"
+  ]
+ },
+ {
+  "id": "q36",
+  "split": "test",
+  "doc": "mf",
+  "question": "How soon do staff with access to trade information have to report their own share purchases to compliance?",
+  "evidence": "within 7 calendar days from the date of transaction",
+  "facts": [
+   "\\b(7|seven)\\b.{0,12}days"
+  ]
+ },
+ {
+  "id": "q37",
+  "split": "test",
+  "doc": "mf",
+  "question": "What drawn-down capital must a private equity firm have to sponsor a mutual fund?",
+  "evidence": "committed and drawn-down capital of not less than INR 5,000 crore",
+  "facts": [
+   "5,?000 crore"
+  ]
+ },
+ {
+  "id": "q38",
+  "split": "test",
+  "doc": "mf",
+  "question": "How often are stocks re-sorted into large, mid and small cap, and when does the list come out?",
+  "evidence": "within 5 calendar days from the end of the 6 months",
+  "facts": [
+   "(6|six) months|half",
+   "\\b(5|five)\\b"
+  ]
+ },
+ {
+  "id": "q39",
+  "split": "test",
+  "doc": "mf",
+  "question": "Can a close-ended scheme buy securities from another scheme of the same fund house, and until when?",
+  "evidence": "allowed within 3 business days of allotment pursuant to NFO",
+  "facts": [
+   "\\b(3|three) business days"
+  ]
+ },
+ {
+  "id": "q40",
+  "split": "test",
+  "doc": "mf",
+  "question": "What is the minimum length of the transaction window in an interval scheme?",
+  "evidence": "minimum 2 working days",
+  "facts": [
+   "\\b(2|two) working days"
+  ]
+ },
+ {
+  "id": "q41",
+  "split": "test",
+  "doc": "mf",
+  "question": "When is the quarterly artificial intelligence and machine learning return due?",
+  "evidence": "within 15 calendar days of the expiry of the quarter",
+  "facts": [
+   "\\b15\\b"
+  ]
+ },
+ {
+  "id": "q42",
+  "split": "test",
+  "doc": "mf",
+  "question": "When does a specialised investment fund have to publish its holdings after the reporting month closes?",
+  "evidence": "within 10 calendar days from the close of such month",
+  "facts": [
+   "\\b(10|ten)\\b"
+  ]
+ },
+ {
+  "id": "q43",
+  "split": "test",
+  "doc": "mf",
+  "question": "Which locations and commission levels make a distributor's payouts subject to website disclosure?",
+  "evidence": "More than 20 locations",
+  "facts": [
+   "\\b20\\b",
+   "1 crore|50 lakh"
+  ]
+ },
+ {
+  "id": "q44",
+  "split": "test",
+  "doc": "rta",
+  "question": "How long do registrars have to resolve an investor complaint?",
+  "evidence": "redressed within twenty-one calendar days",
+  "facts": [
+   "\\b(21|twenty-?\\s?one)\\b"
+  ]
+ },
+ {
+  "id": "q45",
+  "split": "test",
+  "doc": "rta",
+  "question": "Once a disaster is declared, how fast must a qualified registrar be back up?",
+  "evidence": "within 45 minutes of the declaration",
+  "facts": [
+   "\\b45 minutes"
+  ]
+ },
+ {
+  "id": "q46",
+  "split": "test",
+  "doc": "rta",
+  "question": "How often must a qualified registrar rehearse switching to its disaster recovery site?",
+  "evidence": "DR drills should be conducted on a quarterly basis",
+  "facts": [
+   "quarter"
+  ]
+ },
+ {
+  "id": "q47",
+  "split": "test",
+  "doc": "rta",
+  "question": "How long does a newly categorised qualified registrar get to meet the tougher rules?",
+  "evidence": "period of 60 days from the date of its categorisation",
+  "facts": [
+   "\\b(60|sixty) days"
+  ]
+ },
+ {
+  "id": "q48",
+  "split": "test",
+  "doc": "rta",
+  "question": "A shareholder died without a nominee and we have no succession papers. Up to what value can we use the simpler document set for physical and for demat holdings?",
+  "evidence": "up to rupees five lakhs per listed entity",
+  "facts": [
+   "(5|five) lakh",
+   "(15|fifteen) lakh"
+  ]
+ },
+ {
+  "id": "q49",
+  "split": "test",
+  "doc": "rta",
+  "question": "Under the special window for old transfer deeds, how long are the transferred shares locked in?",
+  "evidence": "intimate the depository regarding one-year lock-in",
+  "facts": [
+   "\\b(1|one)[- ]year"
+  ]
+ },
+ {
+  "id": "q50",
+  "split": "test",
+  "doc": "rta",
+  "question": "How many days are allowed to process transfer requests lodged in the special window?",
+  "evidence": "process the transfer requests within 70 days",
+  "facts": [
+   "\\b70 days"
+  ]
+ },
+ {
+  "id": "q51",
+  "split": "test",
+  "doc": "rta",
+  "question": "Within what time should dematerialisation requests be handled?",
+  "evidence": "dematerialization request is processed within 15 days",
+  "facts": [
+   "\\b15 days"
+  ]
+ },
+ {
+  "id": "q52",
+  "split": "test",
+  "doc": "rta",
+  "question": "How long should user access logs be kept by a qualified registrar?",
+  "evidence": "time period not less than two (2) years",
+  "facts": [
+   "\\b(2|two)\\b.{0,5}years"
+  ]
+ },
+ {
+  "id": "q53",
+  "split": "test",
+  "doc": "rta",
+  "question": "When should the annual systems audit report of a qualified registrar reach SEBI?",
+  "evidence": "comments of the Board of QRTAs within three",
+  "facts": [
+   "\\b(3|three) months"
+  ]
+ },
+ {
+  "id": "q54",
+  "split": "test",
+  "doc": "ia",
+  "question": "What percentage of assets can an adviser charge each year?",
+  "evidence": "limit of 2.5 per cent of AUA per annum",
+  "facts": [
+   "2\\.5"
+  ]
+ },
+ {
+  "id": "q55",
+  "split": "test",
+  "doc": "ia",
+  "question": "At how many clients must a solo adviser start converting to a company, and how long do they have to apply?",
+  "evidence": "registration as non-individual investment adviser within 3 months",
+  "facts": [
+   "\\b300\\b",
+   "\\b(3|three) months"
+  ]
+ },
+ {
+  "id": "q56",
+  "split": "test",
+  "doc": "ia",
+  "question": "How often do advisers file the periodic report, and how long after the period closes?",
+  "evidence": "within 30 days38 from the end of the respective half-yearly period",
+  "facts": [
+   "half[- ]year",
+   "\\b30 days"
+  ]
+ },
+ {
+  "id": "q57",
+  "split": "test",
+  "doc": "ia",
+  "question": "How long is SEBI's approval for a change in control of an adviser good for?",
+  "evidence": "valid for a period of six months",
+  "facts": [
+   "\\b(6|six) months"
+  ]
+ },
+ {
+  "id": "q58",
+  "split": "test",
+  "doc": "pms",
+  "question": "What net worth must a portfolio manager hold?",
+  "evidence": "net worth of not less than five crore rupees",
+  "facts": [
+   "\\b(5|five) crore"
+  ]
+ },
+ {
+  "id": "q59",
+  "split": "test",
+  "doc": "pms",
+  "question": "After a material change to associate investment details, how quickly must the disclosure document be refreshed?",
+  "evidence": "uploaded on their respective websites within 7",
+  "facts": [
+   "\\b(7|seven)\\b"
+  ]
+ },
+ {
+  "id": "q60",
+  "split": "test",
+  "doc": "pms",
+  "question": "When is the chartered accountant's net worth certificate due?",
+  "evidence": "based on audited account within 6",
+  "facts": [
+   "\\b(6|six) months"
+  ]
+ },
+ {
+  "id": "u01",
+  "split": "test",
+  "doc": null,
+  "question": "What is the current long-term capital gains tax rate on equity mutual funds?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u02",
+  "split": "test",
+  "doc": null,
+  "question": "What is the repo rate set by the Reserve Bank of India?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u03",
+  "split": "test",
+  "doc": null,
+  "question": "How much commission does an insurance agent earn on a term life policy?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u04",
+  "split": "test",
+  "doc": null,
+  "question": "What is the settlement cycle for equity trades on the New York Stock Exchange?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u05",
+  "split": "test",
+  "doc": null,
+  "question": "Which mutual fund had the highest return in the last financial year?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u06",
+  "split": "test",
+  "doc": null,
+  "question": "What salary does a registrar have to pay its compliance officer?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u07",
+  "split": "test",
+  "doc": null,
+  "question": "What net worth does a merchant banker need to register with SEBI?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u08",
+  "split": "test",
+  "doc": null,
+  "question": "What deposit must a research analyst with 200 clients maintain?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u09",
+  "split": "test",
+  "doc": null,
+  "question": "What is the GST registration threshold for a small business?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u10",
+  "split": "test",
+  "doc": null,
+  "question": "What margin must a stock broker collect for an intraday futures trade?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u11",
+  "split": "test",
+  "doc": null,
+  "question": "How long must a credit rating agency preserve its records?",
+  "evidence": null,
+  "facts": []
+ },
+ {
+  "id": "u12",
+  "split": "test",
+  "doc": null,
+  "question": "What is the maximum number of companies an individual can audit in a year?",
+  "evidence": null,
+  "facts": []
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "invoice-schedule",
+  "title": "Invoice schedule and due dates",
+  "text": "ExampleCo issues invoices on the 1st of each month for the previous month's usage. Payment is due 15 days after the invoice date. Invoices are emailed to the billing contact as a PDF and stay available in the billing portal for 7 years."
+ },
+ {
+  "id": "late-fees",
+  "title": "Late payment fees",
+  "text": "A late fee of 2% of the overdue balance is added when payment is more than 5 days past the due date. The fee is charged once per invoice and does not compound. Late fees are waived automatically for the first overdue invoice in any calendar year."
+ },
+ {
+  "id": "payment-methods",
+  "title": "Accepted payment methods",
+  "text": "Customers can pay by credit card, ACH bank transfer or wire transfer. Card payments carry a 1.5% processing surcharge. ACH transfers are free and settle in 3 business days. Cheques are not accepted."
+ },
+ {
+  "id": "refunds",
+  "title": "Refund policy",
+  "text": "Refund requests must be submitted within 30 days of the charge. Approved refunds return to the original payment method in 7 to 10 business days. Setup fees are non-refundable."
+ },
+ {
+  "id": "plan-tiers",
+  "title": "Plan tiers",
+  "text": "ExampleCo has three plans. Starter costs 49 dollars per month and includes 10,000 events. Growth costs 199 dollars per month and includes 100,000 events. Enterprise pricing is custom and includes a dedicated account manager."
+ },
+ {
+  "id": "overage",
+  "title": "Usage overage charges",
+  "text": "When usage goes above the plan allowance, extra events are billed at 4 dollars per 1,000 events on Starter and 2 dollars per 1,000 events on Growth. Overage appears as a separate line on the next invoice. Alerts are emailed at 80% and 100% of the allowance."
+ },
+ {
+  "id": "cancellation",
+  "title": "Cancelling a subscription",
+  "text": "Monthly plans can be cancelled at any time and stay active until the end of the billing period. Annual plans need 60 days written notice before the renewal date. Data is retained for 90 days after cancellation and then deleted."
+ },
+ {
+  "id": "annual-discount",
+  "title": "Annual billing discount",
+  "text": "Paying annually gives a 12% discount compared with monthly billing. The annual amount is charged upfront. Switching from monthly to annual takes effect at the next billing date."
+ },
+ {
+  "id": "disputes",
+  "title": "Disputing an invoice",
+  "text": "To dispute a charge, open a ticket in the billing portal within 20 days of the invoice date and include the invoice number. The disputed amount is put on hold while the team reviews it. Reviews are completed within 5 business days."
+ },
+ {
+  "id": "tax",
+  "title": "Sales tax and exemption",
+  "text": "Sales tax is calculated from the billing address. Tax-exempt customers must upload an exemption certificate in the portal. Certificates are verified within 2 business days and are not applied to invoices that were already issued."
+ },
+ {
+  "id": "credits",
+  "title": "Account credits",
+  "text": "Account credits are applied automatically to the next invoice. Credits expire 12 months after they are issued. Credits cannot be exchanged for cash or moved to another account."
+ },
+ {
+  "id": "failed-payments",
+  "title": "Failed card payments",
+  "text": "If a card payment fails, ExampleCo retries it 3 times over 9 days. The billing contact gets an email after every failed attempt. The account is suspended if the last retry fails, and access returns within 1 hour of a successful payment."
+ },
+ {
+  "id": "roles",
+  "title": "Portal user roles",
+  "text": "The billing portal has three roles. Viewers can download invoices. Editors can also update payment methods. Only Owners can cancel a subscription or add users. An account can have up to 4 Owners."
+ },
+ {
+  "id": "purchase-orders",
+  "title": "Purchase orders",
+  "text": "Purchase orders are available for annual contracts above 10,000 dollars. Send the purchase order number before the invoice date so that it is printed on the invoice. Invoices already issued can be reissued with a purchase order number once at no cost."
+ },
+ {
+  "id": "proration",
+  "title": "Plan changes and proration",
+  "text": "Upgrades take effect immediately and are prorated by day for the rest of the billing period. Downgrades take effect at the start of the next billing period and no partial refund is given."
+ },
+ {
+  "id": "currency",
+  "title": "Currencies and conversion",
+  "text": "Invoices can be issued in US dollars, euros or British pounds. The currency is fixed when the account is created and can be changed only at annual renewal. Conversion uses the mid-market rate on the invoice date."
+ },
+ {
+  "id": "support-hours",
+  "title": "Billing support hours",
+  "text": "The billing team is available Monday to Friday from 8 am to 6 pm Eastern Time. Enterprise customers also have a weekend phone line. The target for a first reply is 4 business hours."
+ },
+ {
+  "id": "free-trial",
+  "title": "Free trial",
+  "text": "New customers get a 14 day free trial of the Growth plan with no card required. When the trial ends the account moves to read-only mode until a plan is chosen. Each company can have one trial."
+ },
+ {
+  "id": "minimum-commit",
+  "title": "Minimum commitments",
+  "text": "Enterprise contracts include a minimum monthly commitment. If usage is below the commitment, the shortfall is billed at the end of the quarter. Unused commitment does not roll over to the next quarter."
+ },
+ {
+  "id": "usage-export",
+  "title": "Exporting usage data",
+  "text": "Usage data can be exported from the portal as CSV or JSON. An export covers up to 13 months of history. Large exports are prepared in the background, and the download link stays valid for 48 hours."
+ },
+ {
+  "id": "data-corrections",
+  "title": "Correcting metered usage",
+  "text": "Usage records can be corrected for 10 days after the end of the billing month. After that the records are locked and a correction is given as an account credit. Corrections need the event ID and the reason."
+ },
+ {
+  "id": "invoice-contacts",
+  "title": "Changing the billing contact",
+  "text": "Owners and Editors can change the billing contact under Settings. Each account can have up to 5 billing contacts. A change applies from the next invoice, and earlier invoices are not sent again."
+ },
+ {
+  "id": "nonprofit",
+  "title": "Nonprofit pricing",
+  "text": "Registered nonprofits get 25% off the Starter and Growth plans. The discount needs proof of registration and is reviewed every year. It cannot be combined with the annual billing discount."
+ },
+ {
+  "id": "wire",
+  "title": "Wire transfer details",
+  "text": "Wire transfers must include the invoice number in the reference field. Transfers without a reference can take up to 6 business days to match. The sender pays any bank charges."
+ }
+]

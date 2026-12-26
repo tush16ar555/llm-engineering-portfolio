@@ -1,0 +1,26 @@
+{
+ "offered_rps": 18.0,
+ "seconds": 15.0,
+ "sent": 270,
+ "outcomes": {
+  "200": 270
+ },
+ "providers": {
+  "simulated": 270
+ },
+ "completed_rps": 16.92,
+ "ok": {
+  "n": 270,
+  "p50_ms": 1009.8,
+  "p95_ms": 1012.4,
+  "max_ms": 1035.6
+ },
+ "ok_from_cache": null,
+ "ok_using_model": {
+  "n": 270,
+  "p50_ms": 1009.8,
+  "p95_ms": 1012.4,
+  "max_ms": 1035.6
+ },
+ "not_ok": null
+}
